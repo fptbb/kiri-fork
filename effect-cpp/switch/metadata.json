@@ -1,0 +1,22 @@
+{
+    "KPlugin": {
+        "Authors": [
+            { "Name": "Senior Matthew" }
+        ],
+        "Category": "Virtual Desktop Switching Animation",
+        "Description": "Switches vertical desktops by following the touchpad swipe and settling fast, never blocking the next switch",
+        "Description[zh_CN]": "跟随触摸板滑动手势切换垂直桌面，并快速停稳，绝不阻塞下一次切换",
+        "Description[ru]": "Переключает вертикально расположенные рабочие столы вслед за жестом тачпада и быстро доводит анимацию, не мешая следующему переключению",
+        "Description[uk]": "Перемикає вертикально розташовані стільниці за жестом тачпада й швидко завершує анімацію, не заважаючи наступному перемиканню",
+        "Description[de]": "Wechselt vertikal angeordnete Arbeitsflächen entsprechend der Touchpad-Wischgeste und kommt schnell zur Ruhe, ohne den nächsten Wechsel zu blockieren",
+        "EnabledByDefault": false,
+        "License": "GPL-3.0",
+        "Name": "Kiri desktop switch",
+        "Name[zh_CN]": "Kiri 桌面切换",
+        "Name[ru]": "Kiri: переключение рабочих столов",
+        "Name[uk]": "Kiri: перемикання стільниць",
+        "Name[de]": "Kiri-Arbeitsflächenwechsel",
+        "Version": "1.6",
+        "Website": "https://github.com/SeniorMatt/kiri"
+    }
+}

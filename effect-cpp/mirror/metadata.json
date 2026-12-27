@@ -1,0 +1,20 @@
+{
+    "KPlugin": {
+        "Authors": [ { "Name": "Senior Matthew" } ],
+        "Category": "Tests",
+        "Description": "Gives a whole-output screen recording the frame the screen already shows instead of rendering the scene (and its blur) a second time",
+        "Description[zh_CN]": "将屏幕已显示的画面直接提供给整屏录屏，而不再把场景（及其模糊）重复渲染一次",
+        "Description[ru]": "Отдаёт записи всего экрана уже показанный кадр вместо повторной отрисовки сцены (и размытия)",
+        "Description[uk]": "Віддає запису всього екрана вже показаний кадр замість повторного малювання сцени (та розмиття)",
+        "Description[de]": "Gibt einer Aufnahme des ganzen Bildschirms das bereits angezeigte Bild, statt die Szene (und ihre Unschärfe) ein zweites Mal zu rendern",
+        "EnabledByDefault": false,
+        "License": "GPL-3.0",
+        "Name": "Kiri screencast mirror",
+        "Name[zh_CN]": "Kiri 录屏镜像",
+        "Name[ru]": "Kiri: зеркало для записи экрана",
+        "Name[uk]": "Kiri: дзеркало для запису екрана",
+        "Name[de]": "Kiri-Bildschirmaufnahme-Spiegel",
+        "Version": "1.6",
+        "Website": "https://github.com/SeniorMatt/kiri"
+    }
+}

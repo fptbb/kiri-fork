@@ -1,0 +1,2921 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0 http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+    <kcfgfile name="kwinrc" />
+    <group name="">
+        <entry name="gapsOuterTop" type="UInt">
+            <default>16</default>
+        </entry>
+        <entry name="gapsOuterBottom" type="UInt">
+            <default>16</default>
+        </entry>
+        <entry name="gapsOuterLeft" type="UInt">
+            <default>16</default>
+        </entry>
+        <entry name="gapsOuterRight" type="UInt">
+            <default>16</default>
+        </entry>
+        <entry name="gapsInnerHorizontal" type="UInt">
+            <default>16</default>
+        </entry>
+        <entry name="gapsInnerVertical" type="UInt">
+            <default>16</default>
+        </entry>
+        <entry name="manualScrollStep" type="UInt">
+            <default>200</default>
+        </entry>
+        <entry name="presetWidths" type="String">
+            <default>33.333%, 50%, 66.667%</default>
+        </entry>
+        <entry name="columnWidthStep" type="UInt">
+            <default>10</default>
+        </entry>
+        <entry name="windowHeightStep" type="UInt">
+            <default>10</default>
+        </entry>
+        <entry name="verticalResizeStep" type="UInt">
+            <default>32</default>
+        </entry>
+        <entry name="offScreenOpacity" type="UInt">
+            <default>100</default>
+        </entry>
+        <entry name="untileOnDrag" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="dropToTile" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="focusFollowsMouse" type="Bool">
+            <default>false</default>
+        </entry>
+        <entry name="focusFollowsMouseModifier" type="Enum">
+            <choices>
+                <choice name="off"/>
+                <choice name="Meta"/>
+                <choice name="Alt"/>
+                <choice name="Ctrl"/>
+                <choice name="Shift"/>
+            </choices>
+            <default>off</default>
+        </entry>
+        <entry name="focusFollowsMouseMaxScroll" type="UInt">
+            <default>100</default>
+        </entry>
+        <entry name="followMinVisiblePercent" type="UInt">
+            <default>0</default>
+        </entry>
+        <entry name="edgeScroll" type="Bool">
+            <default>false</default>
+        </entry>
+        <entry name="edgeScrollInner" type="Bool">
+            <default>false</default>
+        </entry>
+        <entry name="edgeScrollDelay" type="UInt">
+            <default>250</default>
+        </entry>
+        <entry name="edgeScrollRepeat" type="UInt">
+            <default>450</default>
+        </entry>
+        <entry name="cursorFollowsFocus" type="Bool">
+            <default>false</default>
+        </entry>
+        <entry name="hotCorner" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="hotCornerTopLeft" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="hotCornerTopRight" type="Bool">
+            <default>false</default>
+        </entry>
+        <entry name="hotCornerBottomLeft" type="Bool">
+            <default>false</default>
+        </entry>
+        <entry name="hotCornerBottomRight" type="Bool">
+            <default>false</default>
+        </entry>
+        <entry name="overviewZoom" type="Double">
+            <default>0.5</default>
+        </entry>
+        <entry name="overviewBackdropColor" type="String">
+            <default>#262626</default>
+        </entry>
+        <entry name="overviewBackdropBlur" type="Bool">
+            <default>false</default>
+        </entry>
+        <entry name="overviewBackdropBlurRadius" type="UInt">
+            <default>48</default>
+        </entry>
+        <entry name="overviewDesktopCornerRadius" type="UInt">
+            <default>0</default>
+        </entry>
+        <entry name="overviewWindowIcons" type="Bool">
+            <default>false</default>
+        </entry>
+        <entry name="overviewWindowTitles" type="Enum">
+            <choices>
+                <choice name="off"/>
+                <choice name="hover"/>
+                <choice name="always"/>
+            </choices>
+            <default>off</default>
+        </entry>
+        <entry name="overviewMinimap" type="Bool">
+            <default>false</default>
+        </entry>
+        <entry name="overviewShadowEnabled" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="overviewShadowOffsetX" type="Double">
+            <default>0</default>
+        </entry>
+        <entry name="overviewShadowOffsetY" type="Double">
+            <default>10</default>
+        </entry>
+        <entry name="overviewShadowSoftness" type="Double">
+            <default>40</default>
+        </entry>
+        <entry name="overviewShadowSpread" type="Double">
+            <default>10</default>
+        </entry>
+        <entry name="overviewShadowColor" type="String">
+            <default>#00000050</default>
+        </entry>
+        <entry name="dndEdgeViewScrollTriggerWidth" type="Double">
+            <default>30</default>
+        </entry>
+        <entry name="dndEdgeViewScrollDelay" type="UInt">
+            <default>100</default>
+        </entry>
+        <entry name="dndEdgeViewScrollMaxSpeed" type="Double">
+            <default>1500</default>
+        </entry>
+        <entry name="dndEdgeWorkspaceSwitchTriggerHeight" type="Double">
+            <default>50</default>
+        </entry>
+        <entry name="dndEdgeWorkspaceSwitchDelay" type="UInt">
+            <default>100</default>
+        </entry>
+        <entry name="dndEdgeWorkspaceSwitchMaxSpeed" type="Double">
+            <default>1500</default>
+        </entry>
+        <entry name="tabbedColumnsByDefault" type="Bool">
+            <default>false</default>
+        </entry>
+        <entry name="tabIndicatorEnabled" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="tabIndicatorWheelSwitches" type="Bool">
+            <default>false</default>
+        </entry>
+        <entry name="tabIndicatorStyle" type="Enum">
+            <choices>
+                <choice name="indicator"/>
+                <choice name="tabs"/>
+                <choice name="attached"/>
+            </choices>
+            <default>indicator</default>
+        </entry>
+        <entry name="tabIndicatorBarHeight" type="UInt">
+            <default>28</default>
+        </entry>
+        <entry name="tabIndicatorBarPosition" type="Enum">
+            <choices>
+                <choice name="top"/>
+                <choice name="left"/>
+            </choices>
+            <default>top</default>
+        </entry>
+        <entry name="tabIndicatorBarColors" type="Enum">
+            <choices>
+                <choice name="window"/>
+                <choice name="header"/>
+            </choices>
+            <default>window</default>
+        </entry>
+        <entry name="tabIndicatorWidth" type="UInt">
+            <default>4</default>
+        </entry>
+        <entry name="tabIndicatorGap" type="Int">
+            <default>5</default>
+        </entry>
+        <entry name="tabIndicatorLength" type="Double">
+            <default>0.5</default>
+        </entry>
+        <entry name="tabIndicatorPosition" type="Enum">
+            <choices>
+                <choice name="left"/>
+                <choice name="right"/>
+                <choice name="top"/>
+                <choice name="bottom"/>
+            </choices>
+            <default>left</default>
+        </entry>
+        <entry name="tabIndicatorHideWhenSingleTab" type="Bool">
+            <default>false</default>
+        </entry>
+        <entry name="tabIndicatorPlaceWithinColumn" type="Bool">
+            <default>false</default>
+        </entry>
+        <entry name="tabIndicatorGapsBetweenTabs" type="UInt">
+            <default>0</default>
+        </entry>
+        <entry name="tabIndicatorCornerRadius" type="UInt">
+            <default>0</default>
+        </entry>
+        <entry name="tabIndicatorActiveColor" type="String">
+            <default></default>
+        </entry>
+        <entry name="tabIndicatorInactiveColor" type="String">
+            <default></default>
+        </entry>
+        <entry name="tabIndicatorTitleActiveColor" type="String">
+            <default></default>
+        </entry>
+        <entry name="tabIndicatorTitleInactiveColor" type="String">
+            <default></default>
+        </entry>
+        <entry name="tabIndicatorUrgentColor" type="String">
+            <default></default>
+        </entry>
+        <entry name="tabIndicatorActiveGradient" type="String">
+            <default></default>
+        </entry>
+        <entry name="tabIndicatorInactiveGradient" type="String">
+            <default></default>
+        </entry>
+        <entry name="tabIndicatorUrgentGradient" type="String">
+            <default></default>
+        </entry>
+        <entry name="resizeNeighborColumn" type="Bool">
+            <default>false</default>
+        </entry>
+        <entry name="reMaximize" type="Bool">
+            <default>false</default>
+        </entry>
+        <entry name="tileMaximized" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="tileFullScreen" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="hideTitlebars" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="tiledState" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="skipSwitcher" type="Bool">
+            <default>false</default>
+        </entry>
+        <entry name="scrollingLazy" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="scrollingCentered" type="Bool">
+            <default>false</default>
+        </entry>
+        <entry name="scrollingGrouped" type="Bool">
+            <default>false</default>
+        </entry>
+        <entry name="scrollingOnOverflow" type="Bool">
+            <default>false</default>
+        </entry>
+        <entry name="centerGridWhenFits" type="Bool">
+            <default>false</default>
+        </entry>
+        <entry name="alwaysCenterSingleColumn" type="Bool">
+            <default>false</default>
+        </entry>
+        <entry name="maximizeSingleColumn" type="Bool">
+            <default>false</default>
+        </entry>
+        <entry name="defaultColumnWidth" type="String">
+            <default>50%</default>
+        </entry>
+        <entry name="presetHeights" type="String">
+            <default>33.333%, 50%, 66.667%</default>
+        </entry>
+        <entry name="columnWidthSet" type="String">
+            <default></default>
+        </entry>
+        <entry name="windowHeightSet" type="String">
+            <default></default>
+        </entry>
+        <entry name="middleDragScroll" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="touchscreenGestures" type="Bool">
+            <default>false</default>
+        </entry>
+        <entry name="pointerBinds" type="String">
+            <default>Meta+WheelScrollDown=desktop-next@150
+Meta+WheelScrollUp=desktop-previous@150
+Meta+Ctrl+WheelScrollDown=column-move-to-next-desktop@150
+Meta+Ctrl+WheelScrollUp=column-move-to-previous-desktop@150
+Meta+WheelScrollRight=focus-right
+Meta+WheelScrollLeft=focus-left
+Meta+Ctrl+WheelScrollRight=column-move-right
+Meta+Ctrl+WheelScrollLeft=column-move-left
+Meta+Shift+WheelScrollDown=focus-right
+Meta+Shift+WheelScrollUp=focus-left
+Meta+Ctrl+Shift+WheelScrollDown=column-move-right
+Meta+Ctrl+Shift+WheelScrollUp=column-move-left</default>
+        </entry>
+        <entry name="gestureBinds" type="String">
+            <default>3+SwipeHorizontal=view-scroll
+3+SwipeVertical=desktop-switch
+4+SwipeVertical=overview</default>
+        </entry>
+        <entry name="gestureDiscreteThreshold" type="UInt">
+            <default>100</default>
+        </entry>
+        <entry name="gestureScroll" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="gestureScrollInvert" type="Bool">
+            <default>false</default>
+        </entry>
+        <entry name="gestureScrollStep" type="UInt">
+            <default>1920</default>
+        </entry>
+        <entry name="gestureSettleDuration" type="UInt">
+            <default>250</default>
+        </entry>
+        <entry name="gestureDesktopSwitch" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="gestureOverview" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="closeRelayoutDelay" type="UInt">
+            <default>0</default>
+        </entry>
+        <entry name="animationsOff" type="Bool">
+            <default>false</default>
+        </entry>
+        <entry name="animationsSlowdown" type="Double">
+            <default>1</default>
+        </entry>
+        <entry name="animWindowOpen" type="String">
+            <default>ease-out-expo 150</default>
+        </entry>
+        <entry name="animWindowClose" type="String">
+            <default>ease-out-quad 150</default>
+        </entry>
+        <entry name="animWindowMovement" type="String">
+            <default>spring 1 800 0.0001</default>
+        </entry>
+        <entry name="animWindowResize" type="String">
+            <default>spring 1 800 0.0001</default>
+        </entry>
+        <entry name="animHorizontalViewMovement" type="String">
+            <default>spring 1 800 0.0001</default>
+        </entry>
+        <entry name="animWorkspaceSwitch" type="String">
+            <default>spring 1 1000 0.0001</default>
+        </entry>
+        <entry name="desktopSwitchSlideWallpaper" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="animOverviewOpenClose" type="String">
+            <default>spring 1 800 0.0001</default>
+        </entry>
+        <entry name="tiledKeepBelow" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="floatingKeepAbove" type="Bool">
+            <default>false</default>
+        </entry>
+        <entry name="noLayering" type="Bool">
+            <default>false</default>
+        </entry>
+        <entry name="rememberColumnWidth" type="Bool">
+            <default>false</default>
+        </entry>
+        <entry name="cornerRadius" type="UInt">
+            <default>0</default>
+        </entry>
+        <entry name="focusRingEnabled" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="focusRingWidth" type="UInt">
+            <default>4</default>
+        </entry>
+        <entry name="focusRingUseAccent" type="Bool">
+            <default>false</default>
+        </entry>
+        <entry name="focusRingActiveColor" type="String">
+            <default>#7fc8ff</default>
+        </entry>
+        <entry name="focusRingInactiveColor" type="String">
+            <default>#505050</default>
+        </entry>
+        <entry name="focusRingUrgentColor" type="String">
+            <default>#9b0000</default>
+        </entry>
+        <entry name="focusRingActiveGradient" type="String">
+            <default></default>
+        </entry>
+        <entry name="focusRingInactiveGradient" type="String">
+            <default></default>
+        </entry>
+        <entry name="focusRingUrgentGradient" type="String">
+            <default></default>
+        </entry>
+        <entry name="borderEnabled" type="Bool">
+            <default>false</default>
+        </entry>
+        <entry name="borderWidth" type="UInt">
+            <default>4</default>
+        </entry>
+        <entry name="borderUseAccent" type="Bool">
+            <default>false</default>
+        </entry>
+        <entry name="borderActiveColor" type="String">
+            <default>#ffc87f</default>
+        </entry>
+        <entry name="borderInactiveColor" type="String">
+            <default>#505050</default>
+        </entry>
+        <entry name="borderUrgentColor" type="String">
+            <default>#9b0000</default>
+        </entry>
+        <entry name="borderActiveGradient" type="String">
+            <default></default>
+        </entry>
+        <entry name="borderInactiveGradient" type="String">
+            <default></default>
+        </entry>
+        <entry name="borderUrgentGradient" type="String">
+            <default></default>
+        </entry>
+        <entry name="shadowEnabled" type="Bool">
+            <default>false</default>
+        </entry>
+        <entry name="shadowOffsetX" type="Int">
+            <default>0</default>
+        </entry>
+        <entry name="shadowOffsetY" type="Int">
+            <default>5</default>
+        </entry>
+        <entry name="shadowSoftness" type="UInt">
+            <default>30</default>
+        </entry>
+        <entry name="shadowSpread" type="Int">
+            <default>5</default>
+        </entry>
+        <entry name="shadowDrawBehindWindow" type="Bool">
+            <default>false</default>
+        </entry>
+        <entry name="shadowUnderTiled" type="Bool">
+            <default>false</default>
+        </entry>
+        <entry name="shadowColor" type="String">
+            <default>#00000077</default>
+        </entry>
+        <entry name="shadowInactiveColor" type="String">
+            <default></default>
+        </entry>
+        <entry name="insertHintEnabled" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="insertHintUseAccent" type="Bool">
+            <default>false</default>
+        </entry>
+        <entry name="insertHintColor" type="String">
+            <default>#7fc8ff80</default>
+        </entry>
+        <entry name="insertHintGradient" type="String">
+            <default></default>
+        </entry>
+        <entry name="fullscreenBackdropColor" type="String">
+            <default>#000000</default>
+        </entry>
+        <entry name="backgroundColor" type="String">
+            <default></default>
+        </entry>
+        <entry name="floatClasses" type="String">
+            <default></default>
+        </entry>
+        <entry name="tileClasses" type="String">
+            <default></default>
+        </entry>
+        <entry name="columnWidthRules" type="String">
+            <default></default>
+        </entry>
+        <entry name="windowRules" type="String">
+            <default>[
+    {
+        "class": "(org\\.kde\\.)?plasmashell",
+        "tile": false
+    },
+    {
+        "class": "(org\\.kde\\.)?polkit-kde-authentication-agent-1",
+        "tile": false
+    },
+    {
+        "class": "(org\\.kde\\.)?kded6",
+        "tile": false
+    },
+    {
+        "class": "(org\\.kde\\.)?kcalc",
+        "tile": false
+    },
+    {
+        "class": "(org\\.kde\\.)?kfind",
+        "tile": true
+    },
+    {
+        "class": "(org\\.kde\\.)?kruler",
+        "tile": false
+    },
+    {
+        "class": "(org\\.kde\\.)?krunner",
+        "tile": false
+    },
+    {
+        "class": "(org\\.kde\\.)?yakuake",
+        "tile": false
+    },
+    {
+        "class": "(org\\.kde\\.)?spectacle",
+        "tile": false
+    },
+    {
+        "class": "wl-copy|wl-paste",
+        "caption": "wl-clipboard",
+        "tile": false
+    },
+    {
+        "class": "steam",
+        "caption": "Steam Big Picture Mode",
+        "tile": false
+    },
+    {
+        "class": "zoom",
+        "caption": "Zoom Cloud Meetings|zoom|zoom &lt;2&gt;",
+        "tile": false
+    },
+    {
+        "class": "(org\\.mozilla\\.)?(firefox|firefox-esr|librewolf|zen|floorp|waterfox)",
+        "caption": "Picture-in-Picture",
+        "tile": false
+    },
+    {
+        "class": "(org\\.chromium\\.Chromium|com\\.google\\.Chrome|com\\.brave\\.Browser|chromium|chromium-browser|[Gg]oogle-chrome|brave-browser|vivaldi-stable|microsoft-edge|opera)",
+        "caption": "Picture in picture",
+        "tile": false
+    },
+    {
+        "class": "jetbrains-.*",
+        "caption": "splash",
+        "tile": false
+    },
+    {
+        "class": "jetbrains-.*",
+        "caption": "Unstash Changes|Paths Affected by stash@.*",
+        "tile": true
+    }
+]</default>
+        </entry>
+        <entry name="dynamicDesktops" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="emptyDesktopAboveFirst" type="Bool">
+            <default>false</default>
+        </entry>
+        <entry name="desktopAutoBackAndForth" type="Bool">
+            <default>false</default>
+        </entry>
+        <entry name="namedDesktops" type="String">
+            <default></default>
+        </entry>
+        <entry name="desktopLayouts" type="String">
+            <default></default>
+        </entry>
+        <entry name="outputOverrides" type="String">
+            <default></default>
+        </entry>
+        <entry name="desktopBindNames" type="String">
+            <default></default>
+        </entry>
+        <entry name="tiledDesktops" type="String">
+            <default>.*</default>
+        </entry>
+        <entry name="hotkeyOverlaySkipAtStartup" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="hotkeyOverlayHideNotBound" type="Bool">
+            <default>false</default>
+        </entry>
+        <entry name="hotkeyOverlayEntries" type="String">
+            <default></default>
+        </entry>
+        <entry name="niriConfigEnabled" type="Bool">
+            <default>false</default>
+        </entry>
+        <entry name="niriConfig" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_toggle_floating" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_toggle_floating" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_gesture_hint_consume_left" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_gesture_hint_consume_left" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_gesture_hint_consume_right" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_gesture_hint_consume_right" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_gesture_hint_move_up" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_gesture_hint_move_up" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_gesture_hint_move_down" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_gesture_hint_move_down" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_gesture_hint_clear" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_gesture_hint_clear" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_drag_toggle_floating" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_drag_toggle_floating" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_output_at_pointer" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_output_at_pointer" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_view_scroll_pointer" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_view_scroll_pointer" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_switch_focus_floating_tiling" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_switch_focus_floating_tiling" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_left" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_left" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_right" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_right" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_up" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_up" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_down" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_down" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_next" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_next" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_previous" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_previous" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_start" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_start" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_end" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_end" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_column_right_or_first" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_column_right_or_first" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_column_left_or_last" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_column_left_or_last" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_window_down_or_column_left" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_window_down_or_column_left" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_window_down_or_column_right" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_window_down_or_column_right" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_window_up_or_column_left" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_window_up_or_column_left" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_window_up_or_column_right" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_window_up_or_column_right" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_window_top" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_window_top" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_window_bottom" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_window_bottom" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_window_down_or_top" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_window_down_or_top" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_window_up_or_bottom" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_window_up_or_bottom" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_window_or_desktop_down" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_window_or_desktop_down" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_window_or_desktop_up" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_window_or_desktop_up" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_window_previous" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_window_previous" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_window_previous_workspace" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_window_previous_workspace" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_window_previous_output" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_window_previous_output" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_window_previous_app" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_window_previous_app" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_window_previous_workspace_app" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_window_previous_workspace_app" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_window_previous_output_app" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_window_previous_output_app" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_toggle_mark" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_toggle_mark" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_focus_next_mark" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_focus_next_mark" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_focus_previous_mark" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_focus_previous_mark" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_floating" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_floating" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_tiling" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_tiling" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_left" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_left" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_right" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_right" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_consume_or_expel_left" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_consume_or_expel_left" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_consume_or_expel_right" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_consume_or_expel_right" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_consume_into_column" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_consume_into_column" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_expel_from_column" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_expel_from_column" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_up" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_up" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_down" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_down" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_up_no_focus" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_up_no_focus" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_down_no_focus" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_down_no_focus" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_down_or_to_desktop_down" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_down_or_to_desktop_down" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_up_or_to_desktop_up" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_up_or_to_desktop_up" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_swap_left" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_swap_left" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_swap_right" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_swap_right" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_swap_left_no_focus" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_swap_left_no_focus" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_swap_right_no_focus" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_swap_right_no_focus" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_floating" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_floating" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_tiling" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_tiling" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_display_normal" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_display_normal" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_display_tabbed" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_display_tabbed" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_center_visible" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_center_visible" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_height_increase" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_height_increase" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_height_decrease" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_height_decrease" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_desktop_previous_used" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_desktop_previous_used" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_next" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_next" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_previous" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_previous" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_start" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_start" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_end" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_end" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_height_increase_up" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_height_increase_up" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_height_increase_down" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_height_increase_down" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_toggle_tabbed" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_toggle_tabbed" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_toggle_pin_start" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_toggle_pin_start" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_toggle_pin_end" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_toggle_pin_end" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_left" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_left" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_right" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_right" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_start" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_start" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_end" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_end" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_left_no_focus" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_left_no_focus" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_right_no_focus" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_right_no_focus" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_start_no_focus" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_start_no_focus" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_end_no_focus" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_end_no_focus" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_next_desktop" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_next_desktop" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_previous_desktop" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_previous_desktop" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_next_desktop_no_focus" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_next_desktop_no_focus" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_previous_desktop_no_focus" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_previous_desktop_no_focus" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_next_desktop" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_next_desktop" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_previous_desktop" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_previous_desktop" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_next_desktop_no_focus" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_next_desktop_no_focus" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_previous_desktop_no_focus" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_previous_desktop_no_focus" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_width_increase" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_width_increase" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_width_decrease" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_width_decrease" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_width_fit_increase" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_width_fit_increase" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_width_fit_decrease" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_width_fit_decrease" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_width_maximize" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_width_maximize" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_tile_left" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_tile_left" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_tile_right" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_tile_right" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_tile_up" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_tile_up" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_tile_down" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_tile_down" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_maximize_to_edges" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_maximize_to_edges" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_width_minimize" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_width_minimize" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_cycle_preset_widths" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_cycle_preset_widths" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_cycle_preset_widths_reverse" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_cycle_preset_widths_reverse" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_width_expand" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_width_expand" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_height_cycle_presets" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_height_cycle_presets" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_height_cycle_presets_reverse" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_height_cycle_presets_reverse" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_height_reset" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_height_reset" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_columns_width_equalize" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_columns_width_equalize" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_columns_width_fit_visible_proportional" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_columns_width_fit_visible_proportional" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_columns_squeeze_left" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_columns_squeeze_left" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_columns_squeeze_right" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_columns_squeeze_right" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_grid_scroll_focused" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_grid_scroll_focused" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_grid_scroll_left_column" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_grid_scroll_left_column" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_grid_scroll_right_column" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_grid_scroll_right_column" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_grid_scroll_left" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_grid_scroll_left" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_grid_scroll_right" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_grid_scroll_right" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_grid_scroll_start" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_grid_scroll_start" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_grid_scroll_end" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_grid_scroll_end" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_screen_switch" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_screen_switch" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_monitor_left" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_monitor_left" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_monitor_left" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_monitor_left" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_monitor_left" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_monitor_left" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_monitor_right" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_monitor_right" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_monitor_right" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_monitor_right" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_monitor_right" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_monitor_right" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_monitor_up" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_monitor_up" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_monitor_up" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_monitor_up" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_monitor_up" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_monitor_up" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_monitor_down" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_monitor_down" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_monitor_down" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_monitor_down" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_monitor_down" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_monitor_down" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_monitor_next" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_monitor_next" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_monitor_next" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_monitor_next" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_monitor_next" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_monitor_next" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_monitor_previous" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_monitor_previous" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_monitor_previous" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_monitor_previous" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_monitor_previous" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_monitor_previous" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_tail_move_to_next_desktop" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_tail_move_to_next_desktop" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_tail_move_to_previous_desktop" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_tail_move_to_previous_desktop" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_desktop_next" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_desktop_next" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_desktop_previous" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_desktop_previous" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_desktop_move_down" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_desktop_move_down" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_desktop_move_up" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_desktop_move_up" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_new_desktop_below" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_new_desktop_below" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_new_desktop_above" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_new_desktop_above" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_new_desktop_below" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_new_desktop_below" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_new_desktop_above" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_new_desktop_above" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_new_desktop_below_no_focus" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_new_desktop_below_no_focus" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_new_desktop_above_no_focus" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_new_desktop_above_no_focus" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_new_desktop_below_no_focus" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_new_desktop_below_no_focus" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_new_desktop_above_no_focus" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_new_desktop_above_no_focus" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_unset_desktop_name" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_unset_desktop_name" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_close" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_close" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_toggle_rule_opacity" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_toggle_rule_opacity" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_toggle_fullscreen" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_toggle_fullscreen" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_toggle_windowed_fullscreen" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_toggle_windowed_fullscreen" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_set_fullscreen" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_set_fullscreen" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_unset_fullscreen" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_unset_fullscreen" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_set_windowed_fullscreen" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_set_windowed_fullscreen" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_unset_windowed_fullscreen" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_unset_windowed_fullscreen" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_set_maximized_to_edges" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_set_maximized_to_edges" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_unset_maximized_to_edges" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_unset_maximized_to_edges" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_overview" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_overview" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_settings_toggle" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_settings_toggle" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_show_hotkey_overlay" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_show_hotkey_overlay" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_overview_open" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_overview_open" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_overview_close" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_overview_close" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_desktop_1" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_desktop_1" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_desktop_2" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_desktop_2" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_desktop_3" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_desktop_3" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_desktop_4" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_desktop_4" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_desktop_5" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_desktop_5" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_desktop_6" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_desktop_6" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_desktop_7" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_desktop_7" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_desktop_8" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_desktop_8" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_desktop_9" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_desktop_9" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_desktop_10" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_desktop_10" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_desktop_11" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_desktop_11" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_desktop_12" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_desktop_12" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_1" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_1" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_2" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_2" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_3" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_3" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_4" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_4" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_5" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_5" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_6" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_6" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_7" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_7" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_8" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_8" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_9" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_9" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_10" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_10" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_11" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_11" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_12" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_12" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_window_in_column_1" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_window_in_column_1" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_window_in_column_2" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_window_in_column_2" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_window_in_column_3" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_window_in_column_3" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_window_in_column_4" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_window_in_column_4" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_window_in_column_5" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_window_in_column_5" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_window_in_column_6" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_window_in_column_6" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_window_in_column_7" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_window_in_column_7" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_window_in_column_8" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_window_in_column_8" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_window_in_column_9" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_window_in_column_9" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_window_in_column_10" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_window_in_column_10" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_window_in_column_11" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_window_in_column_11" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_focus_window_in_column_12" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_focus_window_in_column_12" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_column_1" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_column_1" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_column_2" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_column_2" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_column_3" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_column_3" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_column_4" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_column_4" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_column_5" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_column_5" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_column_6" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_column_6" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_column_7" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_column_7" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_column_8" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_column_8" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_column_9" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_column_9" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_column_10" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_column_10" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_column_11" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_column_11" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_column_12" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_column_12" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_column_1" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_column_1" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_column_2" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_column_2" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_column_3" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_column_3" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_column_4" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_column_4" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_column_5" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_column_5" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_column_6" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_column_6" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_column_7" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_column_7" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_column_8" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_column_8" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_column_9" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_column_9" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_column_10" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_column_10" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_column_11" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_column_11" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_column_12" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_column_12" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_desktop_1" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_desktop_1" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_desktop_2" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_desktop_2" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_desktop_3" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_desktop_3" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_desktop_4" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_desktop_4" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_desktop_5" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_desktop_5" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_desktop_6" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_desktop_6" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_desktop_7" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_desktop_7" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_desktop_8" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_desktop_8" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_desktop_9" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_desktop_9" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_desktop_10" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_desktop_10" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_desktop_11" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_desktop_11" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_desktop_12" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_desktop_12" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_desktop_1" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_desktop_1" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_desktop_2" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_desktop_2" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_desktop_3" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_desktop_3" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_desktop_4" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_desktop_4" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_desktop_5" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_desktop_5" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_desktop_6" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_desktop_6" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_desktop_7" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_desktop_7" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_desktop_8" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_desktop_8" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_desktop_9" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_desktop_9" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_desktop_10" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_desktop_10" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_desktop_11" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_desktop_11" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_desktop_12" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_desktop_12" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_width_set_1" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_width_set_1" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_width_set_2" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_width_set_2" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_width_set_3" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_width_set_3" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_width_set_4" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_width_set_4" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_width_set_5" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_width_set_5" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_width_set_6" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_width_set_6" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_width_set_7" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_width_set_7" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_width_set_8" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_width_set_8" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_width_set_9" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_width_set_9" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_width_set_10" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_width_set_10" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_width_set_11" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_width_set_11" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_width_set_12" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_width_set_12" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_height_set_1" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_height_set_1" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_height_set_2" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_height_set_2" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_height_set_3" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_height_set_3" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_height_set_4" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_height_set_4" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_height_set_5" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_height_set_5" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_height_set_6" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_height_set_6" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_height_set_7" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_height_set_7" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_height_set_8" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_height_set_8" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_height_set_9" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_height_set_9" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_height_set_10" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_height_set_10" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_height_set_11" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_height_set_11" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_height_set_12" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_height_set_12" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_column_no_focus_1" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_column_no_focus_1" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_column_no_focus_2" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_column_no_focus_2" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_column_no_focus_3" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_column_no_focus_3" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_column_no_focus_4" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_column_no_focus_4" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_column_no_focus_5" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_column_no_focus_5" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_column_no_focus_6" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_column_no_focus_6" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_column_no_focus_7" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_column_no_focus_7" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_column_no_focus_8" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_column_no_focus_8" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_column_no_focus_9" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_column_no_focus_9" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_column_no_focus_10" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_column_no_focus_10" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_column_no_focus_11" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_column_no_focus_11" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_column_no_focus_12" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_column_no_focus_12" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_desktop_no_focus_1" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_desktop_no_focus_1" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_desktop_no_focus_2" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_desktop_no_focus_2" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_desktop_no_focus_3" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_desktop_no_focus_3" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_desktop_no_focus_4" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_desktop_no_focus_4" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_desktop_no_focus_5" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_desktop_no_focus_5" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_desktop_no_focus_6" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_desktop_no_focus_6" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_desktop_no_focus_7" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_desktop_no_focus_7" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_desktop_no_focus_8" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_desktop_no_focus_8" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_desktop_no_focus_9" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_desktop_no_focus_9" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_desktop_no_focus_10" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_desktop_no_focus_10" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_desktop_no_focus_11" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_desktop_no_focus_11" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_desktop_no_focus_12" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_desktop_no_focus_12" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_desktop_no_focus_1" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_desktop_no_focus_1" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_desktop_no_focus_2" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_desktop_no_focus_2" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_desktop_no_focus_3" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_desktop_no_focus_3" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_desktop_no_focus_4" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_desktop_no_focus_4" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_desktop_no_focus_5" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_desktop_no_focus_5" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_desktop_no_focus_6" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_desktop_no_focus_6" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_desktop_no_focus_7" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_desktop_no_focus_7" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_desktop_no_focus_8" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_desktop_no_focus_8" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_desktop_no_focus_9" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_desktop_no_focus_9" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_desktop_no_focus_10" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_desktop_no_focus_10" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_desktop_no_focus_11" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_desktop_no_focus_11" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_desktop_no_focus_12" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_desktop_no_focus_12" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_tail_move_to_desktop_1" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_tail_move_to_desktop_1" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_tail_move_to_desktop_2" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_tail_move_to_desktop_2" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_tail_move_to_desktop_3" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_tail_move_to_desktop_3" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_tail_move_to_desktop_4" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_tail_move_to_desktop_4" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_tail_move_to_desktop_5" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_tail_move_to_desktop_5" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_tail_move_to_desktop_6" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_tail_move_to_desktop_6" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_tail_move_to_desktop_7" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_tail_move_to_desktop_7" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_tail_move_to_desktop_8" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_tail_move_to_desktop_8" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_tail_move_to_desktop_9" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_tail_move_to_desktop_9" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_tail_move_to_desktop_10" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_tail_move_to_desktop_10" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_tail_move_to_desktop_11" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_tail_move_to_desktop_11" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_tail_move_to_desktop_12" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_tail_move_to_desktop_12" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_move_desktop_to_index_1" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_move_desktop_to_index_1" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_move_desktop_to_index_2" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_move_desktop_to_index_2" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_move_desktop_to_index_3" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_move_desktop_to_index_3" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_move_desktop_to_index_4" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_move_desktop_to_index_4" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_move_desktop_to_index_5" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_move_desktop_to_index_5" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_move_desktop_to_index_6" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_move_desktop_to_index_6" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_move_desktop_to_index_7" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_move_desktop_to_index_7" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_move_desktop_to_index_8" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_move_desktop_to_index_8" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_move_desktop_to_index_9" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_move_desktop_to_index_9" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_move_desktop_to_index_10" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_move_desktop_to_index_10" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_move_desktop_to_index_11" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_move_desktop_to_index_11" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_move_desktop_to_index_12" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_move_desktop_to_index_12" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_desktop_named_1" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_desktop_named_1" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_desktop_named_2" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_desktop_named_2" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_desktop_named_3" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_desktop_named_3" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_desktop_named_4" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_desktop_named_4" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_desktop_named_5" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_desktop_named_5" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_desktop_named_6" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_desktop_named_6" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_desktop_named_7" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_desktop_named_7" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_desktop_named_8" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_desktop_named_8" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_desktop_named_9" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_desktop_named_9" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_desktop_named_10" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_desktop_named_10" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_desktop_named_11" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_desktop_named_11" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_desktop_named_12" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_desktop_named_12" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_desktop_named_1" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_desktop_named_1" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_desktop_named_2" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_desktop_named_2" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_desktop_named_3" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_desktop_named_3" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_desktop_named_4" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_desktop_named_4" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_desktop_named_5" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_desktop_named_5" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_desktop_named_6" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_desktop_named_6" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_desktop_named_7" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_desktop_named_7" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_desktop_named_8" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_desktop_named_8" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_desktop_named_9" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_desktop_named_9" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_desktop_named_10" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_desktop_named_10" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_desktop_named_11" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_desktop_named_11" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_column_move_to_desktop_named_12" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_column_move_to_desktop_named_12" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_desktop_named_1" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_desktop_named_1" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_desktop_named_2" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_desktop_named_2" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_desktop_named_3" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_desktop_named_3" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_desktop_named_4" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_desktop_named_4" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_desktop_named_5" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_desktop_named_5" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_desktop_named_6" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_desktop_named_6" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_desktop_named_7" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_desktop_named_7" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_desktop_named_8" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_desktop_named_8" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_desktop_named_9" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_desktop_named_9" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_desktop_named_10" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_desktop_named_10" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_desktop_named_11" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_desktop_named_11" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_window_move_to_desktop_named_12" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_window_move_to_desktop_named_12" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_set_desktop_name_1" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_set_desktop_name_1" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_set_desktop_name_2" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_set_desktop_name_2" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_set_desktop_name_3" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_set_desktop_name_3" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_set_desktop_name_4" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_set_desktop_name_4" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_set_desktop_name_5" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_set_desktop_name_5" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_set_desktop_name_6" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_set_desktop_name_6" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_set_desktop_name_7" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_set_desktop_name_7" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_set_desktop_name_8" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_set_desktop_name_8" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_set_desktop_name_9" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_set_desktop_name_9" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_set_desktop_name_10" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_set_desktop_name_10" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_set_desktop_name_11" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_set_desktop_name_11" type="String">
+            <default></default>
+        </entry>
+        <entry name="key1_set_desktop_name_12" type="String">
+            <default></default>
+        </entry>
+        <entry name="key2_set_desktop_name_12" type="String">
+            <default></default>
+        </entry>
+        <entry name="installFullRequest" type="Bool">
+            <default>false</default>
+        </entry>
+    </group>
+</kcfg>

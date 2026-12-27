@@ -1,0 +1,20 @@
+{
+    "KPlugin": {
+        "Authors": [ { "Name": "Senior Matthew" } ],
+        "Category": "Window Management",
+        "Description": "niri's overview: every desktop zoomed out and stacked, with its windows where Kiri placed them",
+        "Description[zh_CN]": "niri 的概览：所有桌面缩小并堆叠显示，窗口位于 Kiri 放置的位置",
+        "Description[ru]": "Обзор как в niri: все рабочие столы уменьшены и поставлены друг под другом, окна там, где их разместил Kiri",
+        "Description[uk]": "Огляд, як у niri: усі стільниці зменшено й розташовано одна під одною, вікна там, де їх розмістив Kiri",
+        "Description[de]": "Die Übersicht wie in niri: alle Arbeitsflächen verkleinert untereinander, die Fenster dort, wo Kiri sie platziert hat",
+        "EnabledByDefault": false,
+        "License": "GPL-3.0",
+        "Name": "Kiri overview",
+        "Name[zh_CN]": "Kiri 概览",
+        "Name[ru]": "Kiri: обзор",
+        "Name[uk]": "Kiri: огляд",
+        "Name[de]": "Kiri-Übersicht",
+        "Version": "1.6",
+        "Website": "https://github.com/SeniorMatt/kiri"
+    }
+}

@@ -1,0 +1,4410 @@
+# Simplified Chinese (zh_CN) translation for Kiri.
+# This file is distributed under the same license as the kiri package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kiri 1.5\n"
+"Report-Msgid-Bugs-To: https://github.com/SeniorMatt/kiri/issues\n"
+"PO-Revision-Date: 2026-12-13 16:50+0800\n"
+"Last-Translator: C-Fuego <C-Fuego@users.noreply.github.com>\n"
+"Language-Team: Chinese (Simplified)\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: JsonEditCommon.h:428 JsonEditCommon.h:611
+#: effect-cpp/config/JsonEditCommon.h:396
+msgid "Remove"
+msgstr "移除"
+
+#: KiriConfig.cpp:444 effect-cpp/config/KiriConfig.cpp:410
+msgid "Error loading the settings page: %1"
+msgstr "加载设置页面出错: %1"
+
+#: PointerBindEditor.h:368 effect-cpp/config/GestureEditor.h:325
+msgid "This row could not be written as a valid line (%1), so Kiri ignores it."
+msgstr "这一行无法写成有效内容（%1），因此 Kiri 会忽略它。"
+
+#: PointerBindEditor.h:400 effect-cpp/config/AnimationEditor.h:517
+msgid " ms"
+msgstr " 毫秒"
+
+#: SimpleRuleEditors.h:254 effect-cpp/config/SimpleRuleEditors.h:100
+msgid "Window class or regular expression"
+msgstr "窗口类名或正则表达式"
+
+#: WindowRulesEditor.h:82 effect-cpp/config/WindowRulesEditor.h:70
+msgid "Enabled"
+msgstr "启用"
+
+#: WindowRulesEditor.h:239 effect-cpp/config/WindowRulesEditor.h:168
+msgid "Add match"
+msgstr "添加匹配"
+
+#: WindowRulesEditor.h:309 effect-cpp/config/OverridesEditor.h:70
+msgid "nothing set"
+msgstr "未设置"
+
+#: WindowRulesEditor.h:332 effect-cpp/config/SimpleRuleEditors.h:164
+msgid "Add rule"
+msgstr "添加规则"
+
+#: effect-cpp/config/AnimationEditor.h:170
+msgid "Click to play the animation again"
+msgstr "点击再次播放动画"
+
+#: effect-cpp/config/AnimationEditor.h:271
+msgid "No animation: it ends at once"
+msgstr "无动画: 立即结束"
+
+#: effect-cpp/config/AnimationEditor.h:294
+msgid "%1 ms"
+msgstr "%1 毫秒"
+
+#: effect-cpp/config/AnimationEditor.h:497
+msgid "Custom curve"
+msgstr "自定义曲线"
+
+#: effect-cpp/config/AnimationEditor.h:497
+msgid "Ease out (cubic)"
+msgstr "缓出（三次）"
+
+#: effect-cpp/config/AnimationEditor.h:497
+msgid "Ease out (expo)"
+msgstr "缓出（指数）"
+
+#: effect-cpp/config/AnimationEditor.h:497
+msgid "Ease out (quad)"
+msgstr "缓出（二次）"
+
+#: effect-cpp/config/AnimationEditor.h:497
+msgid "Linear"
+msgstr "线性"
+
+#: effect-cpp/config/AnimationEditor.h:497
+msgid "Off"
+msgstr "关闭"
+
+#: effect-cpp/config/AnimationEditor.h:497
+msgid "Spring"
+msgstr "弹簧"
+
+#: effect-cpp/config/AnimationEditor.h:502
+msgid "Bounciness"
+msgstr "弹性"
+
+#: effect-cpp/config/AnimationEditor.h:506
+msgid "The damping ratio: 1 is no bounce at all, lower values bounce more"
+msgstr "阻尼比: 1 表示完全不回弹，值越小回弹越强"
+
+#: effect-cpp/config/AnimationEditor.h:507
+msgid "Stiffness"
+msgstr "刚度"
+
+#: effect-cpp/config/AnimationEditor.h:512
+msgid "How fast the spring pulls: higher is quicker"
+msgstr "弹簧的拉动速度: 越大越快"
+
+#: effect-cpp/config/AnimationEditor.h:513
+msgid "Duration"
+msgstr "时长"
+
+#: effect-cpp/config/AnimationEditor.h:544
+msgid "This is not an animation in niri's format, so the default is used. Edit it here (off, spring 1 800 0.0001, ease-out-expo 150, cubic-bezier 200 0.25 0.1 0.25 1) or use Reset."
+msgstr "这不是 niri 格式的动画，因此使用默认值。可在此编辑（off, spring 1 800 0.0001, ease-out-expo 150, cubic-bezier 200 0.25 0.1 0.25 1）或使用“重置”。"
+
+#: effect-cpp/config/GestureEditor.h:31
+msgid "Swipe down"
+msgstr "向下滑动"
+
+#: effect-cpp/config/GestureEditor.h:31
+msgid "Swipe left"
+msgstr "向左滑动"
+
+#: effect-cpp/config/GestureEditor.h:31
+msgid "Swipe right"
+msgstr "向右滑动"
+
+#: effect-cpp/config/GestureEditor.h:31
+msgid "Swipe up"
+msgstr "向上滑动"
+
+#: effect-cpp/config/GestureEditor.h:32
+msgid "Swipe any direction"
+msgstr "向任意方向滑动"
+
+#: effect-cpp/config/GestureEditor.h:32
+msgid "Swipe left or right"
+msgstr "向左或向右滑动"
+
+#: effect-cpp/config/GestureEditor.h:32
+msgid "Swipe up or down"
+msgstr "向上或向下滑动"
+
+#: effect-cpp/config/GestureEditor.h:33
+msgid "Pinch in"
+msgstr "双指捏合"
+
+#: effect-cpp/config/GestureEditor.h:33
+msgid "Pinch out"
+msgstr "双指张开"
+
+#: effect-cpp/config/GestureEditor.h:238
+msgid "Add gesture"
+msgstr "添加手势"
+
+#: effect-cpp/config/GestureEditor.h:238
+msgid "Each row binds a touchpad gesture to an action."
+msgstr "每一行将一个触摸板手势绑定到一个操作。"
+
+#: effect-cpp/config/GestureEditor.h:326
+msgid "Same fingers, gesture and modifiers as a bind above: only the first one works."
+msgstr "与上方某个绑定相同的指法、手势和修饰键: 只有第一个生效。"
+
+#: effect-cpp/config/GestureEditor.h:343
+msgid "This line is not a valid gesture bind, so it does nothing. Edit it here or remove it; it is kept as it is."
+msgstr "这一行不是有效的手势绑定，因此不起作用。可在此编辑或删除；它会按原样保留。"
+
+#: effect-cpp/config/GestureEditor.h:382
+msgid "%1 fingers"
+msgstr "%1 根手指"
+
+#: effect-cpp/config/GestureEditor.h:385
+msgid "Keys or mouse buttons that must be held while you swipe"
+msgstr "滑动时必须按住的按键或鼠标键"
+
+#: effect-cpp/config/GestureEditor.h:398
+msgid "The action runs again for every this many units of travel"
+msgstr "每移动这么多单位，操作就会再次执行"
+
+#: effect-cpp/config/GestureEditor.h:400
+msgid "Remove this gesture"
+msgstr "删除此手势"
+
+#: effect-cpp/config/GestureEditor.h:502
+msgid "Follows fingers"
+msgstr "跟随手指"
+
+#: effect-cpp/config/GestureEditor.h:505
+msgid "On release"
+msgstr "松开时"
+
+#: effect-cpp/config/GestureEditor.h:506
+msgid "At threshold"
+msgstr "达到阈值时"
+
+#: effect-cpp/config/GestureEditor.h:507
+msgid "Every..."
+msgstr "每隔..."
+
+#: effect-cpp/config/GestureEditor.h:515
+msgid "The action follows your fingers; letting go early cancels it"
+msgstr "操作跟随你的手指；提前松开会取消它。"
+
+#: effect-cpp/config/GestureEditor.h:516
+msgid "On release: the action runs when you let go past the threshold. At the threshold: it runs as soon as the travel passes it. Every: it runs again for every this many units of travel."
+msgstr "松开时: 当你在超过阈值后松开时执行操作。达到阈值时: 一旦移动超过阈值就执行。每隔: 每移动这么多单位就再次执行。"
+
+#: effect-cpp/config/JsonEditCommon.h:365
+msgid "(everything is set)"
+msgstr "（已全部设置）"
+
+#: effect-cpp/config/JsonEditCommon.h:391
+msgid "kept: %1 = %2"
+msgstr "保留: %1 = %2"
+
+#: effect-cpp/config/JsonEditCommon.h:393
+msgid "Kiri does not edit this value here; it stays as it is"
+msgstr "Kiri 不会在此编辑此值；它会按原样保留。"
+
+#: effect-cpp/config/JsonEditCommon.h:476
+msgid "no"
+msgstr "否"
+
+#: effect-cpp/config/JsonEditCommon.h:476
+msgid "yes"
+msgstr "是"
+
+#: effect-cpp/config/JsonEditCommon.h:521
+msgid "Pick a color"
+msgstr "选择颜色"
+
+#: effect-cpp/config/JsonEditCommon.h:566
+msgid "Add"
+msgstr "添加"
+
+#: effect-cpp/config/JsonEditCommon.h:601
+msgid "Show or hide the details"
+msgstr "显示或隐藏详细信息"
+
+#: effect-cpp/config/JsonEditCommon.h:610
+msgid "Duplicate"
+msgstr "复制"
+
+#: effect-cpp/config/JsonEditCommon.h:683
+msgid "The saved text is not valid here, so it cannot be shown as cards. It is kept as it is, shown below. Starting over clears it."
+msgstr "已保存的文本在此无效，因此无法以卡片形式显示。它会按原样保留并显示在下方。重新开始会清除它。"
+
+#: effect-cpp/config/JsonEditCommon.h:691
+msgid "Start over (clears it)"
+msgstr "重新开始（会清除它）"
+
+#: effect-cpp/config/JsonEditCommon.h:745
+msgid "kept: "
+msgstr "保留: "
+
+#: effect-cpp/config/KiriConfig.cpp:386
+msgid "Could not locate the Kiri package"
+msgstr "无法找到 Kiri 软件包"
+
+#: effect-cpp/config/KiriConfig.cpp:393
+msgid ""
+"Could not read %1\n"
+"\n"
+"This happens when Kiri is installed from the source code instead of a release.\n"
+"Install kiri_<version>.tar.gz from https://github.com/SeniorMatt/kiri/releases with ./install.sh."
+msgstr ""
+"无法读取 %1\n"
+"\n"
+"当 Kiri 从源码而非发布版安装时会出现这种情况。\n"
+"请用 ./install.sh 安装来自 https://github.com/SeniorMatt/kiri/releases 的 kiri_<version>.tar.gz。"
+
+#: effect-cpp/config/KiriConfig.cpp:938
+msgid "No shortcut matches"
+msgstr "没有匹配的快捷键"
+
+#: effect-cpp/config/KiriConfig.cpp:940
+msgid "%1 more matches, type more to narrow them down"
+msgstr "还有 %1 个匹配，输入更多内容以缩小范围"
+
+#: effect-cpp/config/KiriConfig.cpp:1123
+msgid "Programs with a shortcut in System Settings. The hotkey overlay lists the ones with a Meta key as \"Spawn <name>\"; tick or untick one to change that."
+msgstr "在系统设置中设有快捷键的程序。快捷键浮层会把带 Meta 键的项列为 \"Spawn <name>\"；勾选或取消勾选某项即可改变这一点。"
+
+#: effect-cpp/config/KiriConfig.cpp:1128
+msgid "Program"
+msgstr "程序"
+
+#: effect-cpp/config/KiriConfig.cpp:1153
+msgid "Programs"
+msgstr "程序"
+
+#: effect-cpp/config/KiriConfig.cpp:1223
+msgid "Windows of these classes are never tiled."
+msgstr "这些类的窗口永不平铺。"
+
+#: effect-cpp/config/KiriConfig.cpp:1226
+msgid "Windows of these classes are always tiled."
+msgstr "这些类的窗口始终平铺。"
+
+#: effect-cpp/config/KiriConfig.cpp:1230
+msgid "Desktops that always exist, at the top, in this order."
+msgstr "始终存在的桌面，位于最上方，按此顺序。"
+
+#: effect-cpp/config/KiriConfig.cpp:1233
+msgid "The first name is what \"Desktop: focus named 1\" goes to, the second is for 2, and so on."
+msgstr "第一个名称对应 \"Desktop: focus named 1\"，第二个对应 2，依此类推。"
+
+#: effect-cpp/config/KiriConfig.cpp:1309
+msgid "Import niri config..."
+msgstr "导入 niri 配置..."
+
+#: effect-cpp/config/KiriConfig.cpp:1310
+msgid "Convert a niri config.kdl into this dialog's settings, shortcuts and window rules, once. Nothing is saved until you press Apply. Things Kiri has no use for are listed afterwards."
+msgstr "将 niri 的 config.kdl 一次性转换为本对话框的设置、快捷键和窗口规则。在你按下“应用”之前不会保存任何内容。Kiri 用不到的内容会在之后列出。"
+
+#: effect-cpp/config/KiriConfig.cpp:1345
+msgid "The converter niri2kiri was not found. It is installed by Kiri's install.sh (as ~/.local/bin/niri2kiri); run ./install.sh again from the release, or copy tools/niri2kiri.py to ~/.local/bin/niri2kiri."
+msgstr "未找到转换器 niri2kiri。它由 Kiri 的 install.sh 安装（位于 ~/.local/bin/niri2kiri）；请从发布版重新运行 ./install.sh，或将 tools/niri2kiri.py 复制到 ~/.local/bin/niri2kiri。"
+
+#: effect-cpp/config/KiriConfig.cpp:1353
+msgid "Import the config pasted in the box below (Yes), or choose a file (No)?"
+msgstr "导入粘贴在下方框中的配置（是），还是选择文件（否）？"
+
+#: effect-cpp/config/KiriConfig.cpp:1362
+msgid "Choose a niri config"
+msgstr "选择 niri 配置"
+
+#: effect-cpp/config/KiriConfig.cpp:1363
+msgid "niri config (*.kdl);;All files (*)"
+msgstr "niri 配置 (*.kdl);;所有文件 (*)"
+
+#: effect-cpp/config/KiriConfig.cpp:1371
+msgid ""
+"niri2kiri failed:\n"
+"%1"
+msgstr ""
+"niri2kiri 失败:\n"
+"%1"
+
+#: effect-cpp/config/KiriConfig.cpp:1377
+msgid "niri2kiri printed something unexpected (%1)."
+msgstr "niri2kiri 输出了意料之外的内容（%1）。"
+
+#: effect-cpp/config/KiriConfig.cpp:1454
+msgid "Filled in %1 settings and %2 shortcut keys in this dialog (%3 of them already had that value). Press Apply to save them."
+msgstr "已在此对话框中填入 %1 项设置和 %2 个快捷键（其中 %3 项已有该值）。按下“应用”以保存。"
+
+#: effect-cpp/config/KiriConfig.cpp:1457
+msgid ""
+"\n"
+"\n"
+"%1 binds that start programs were not imported. To turn them into Plasma shortcuts, run: niri2kiri --apply <your config.kdl>"
+msgstr ""
+"\n"
+"\n"
+"%1 个用于启动程序的绑定未被导入。要将其转换为 Plasma 快捷键，请运行: niri2kiri --apply <your config.kdl>"
+
+#: effect-cpp/config/KiriConfig.cpp:1459
+msgid ""
+"\n"
+"\n"
+"Skipped: %1 things Kiri has no use for (details below)."
+msgstr ""
+"\n"
+"\n"
+"已跳过: %1 项 Kiri 用不到的内容（详情见下文）。"
+
+#: effect-cpp/config/KiriConfig.cpp:1460
+msgid ""
+"\n"
+"\n"
+"\"Use this niri config\" was switched off, so the pasted text no longer overrides your settings."
+msgstr ""
+"\n"
+"\n"
+"“使用此 niri 配置”已关闭，因此粘贴的文本不再覆盖你的设置。"
+
+#: effect-cpp/config/KiriConfig.cpp:1464
+msgid "%1: no setting on this page"
+msgstr "%1: 此页面上没有设置"
+
+#: effect-cpp/config/KiriConfig.cpp:1488
+msgid "focus=false only for numbers up to %1"
+msgstr "focus=false 仅适用于不超过 %1 的数字"
+
+#: effect-cpp/config/KiriConfig.cpp:1492
+msgid "more than %1 different sizes"
+msgstr "超过 %1 种不同尺寸"
+
+#: effect-cpp/config/KiriConfig.cpp:1622
+msgid "The key System Settings has for this action"
+msgstr "系统设置为此操作分配的按键"
+
+#: effect-cpp/config/KiriConfig.cpp:1732
+msgid "%1 is also %2"
+msgstr "%1 同时也是 %2"
+
+#: effect-cpp/config/KiriConfig.cpp:1748
+msgid "Both actions use this key; only one of them gets it. Change one of them in System Settings > Shortcuts."
+msgstr "两个操作都使用此按键；只有其中一个会获得它。请在 系统设置 > 快捷键 中更改其中一个。"
+
+#: effect-cpp/config/KiriConfig.cpp:1840
+msgid "Reset page"
+msgstr "重置页面"
+
+#: effect-cpp/config/KiriConfig.cpp:1841
+msgid "Reset every setting on this page to its default"
+msgstr "将此页面上的每个设置重置为默认值"
+
+#: effect-cpp/config/KiriConfig.cpp:1867
+msgid "Reset to default"
+msgstr "重置为默认值"
+
+#: effect-cpp/config/ListEditorCommon.h:58
+msgid "View: scroll"
+msgstr "视图: 滚动"
+
+#: effect-cpp/config/ListEditorCommon.h:59
+msgid "Desktop: switch"
+msgstr "桌面: 切换"
+
+#: effect-cpp/config/ListEditorCommon.h:60
+msgid "Overview: follow the swipe"
+msgstr "概览: 跟随滑动"
+
+#: effect-cpp/config/ListEditorCommon.h:61
+msgid "Window: drag"
+msgstr "窗口: 拖动"
+
+#: effect-cpp/config/ListEditorCommon.h:228
+msgid "Mouse left"
+msgstr "鼠标左键"
+
+#: effect-cpp/config/ListEditorCommon.h:229
+msgid "Mouse back"
+msgstr "鼠标后退键"
+
+#: effect-cpp/config/ListEditorCommon.h:229
+msgid "Mouse forward"
+msgstr "鼠标前进键"
+
+#: effect-cpp/config/ListEditorCommon.h:229
+msgid "Mouse middle"
+msgstr "鼠标中键"
+
+#: effect-cpp/config/ListEditorCommon.h:229
+msgid "Mouse right"
+msgstr "鼠标右键"
+
+#: effect-cpp/config/ListEditorCommon.h:265
+msgid "The setting as plain text. A line the editor does not understand is kept and shown with a warning."
+msgstr "以纯文本形式显示该设置。编辑器无法理解的行会被保留，并显示警告。"
+
+#: effect-cpp/config/ListEditorCommon.h:358
+msgid "Not valid JSON: %1"
+msgstr "无效的 JSON: %1"
+
+#: effect-cpp/config/ListEditorCommon.h:392
+msgid "Edit as text"
+msgstr "以文本编辑"
+
+#: effect-cpp/config/ListEditorCommon.h:392
+msgid "Edit visually"
+msgstr "可视化编辑"
+
+#: effect-cpp/config/ListEditorCommon.h:393
+msgid "Go back to the visual editor"
+msgstr "返回可视化编辑器"
+
+#: effect-cpp/config/ListEditorCommon.h:393
+msgid "Show this setting as plain text: to read it, or to paste a whole list"
+msgstr "以纯文本显示此设置: 便于阅读，或粘贴整个列表"
+
+#: effect-cpp/config/ListEditorCommon.h:603
+msgid "No entries"
+msgstr "无条目"
+
+#: effect-cpp/config/ListEditorCommon.h:618
+msgid "Reset to defaults"
+msgstr "重置为默认值"
+
+#: effect-cpp/config/ListEditorCommon.h:789
+msgid "Remove this line"
+msgstr "移除此行"
+
+#: effect-cpp/config/OverridesEditor.h:22
+msgid "Hot corners on"
+msgstr "启用热角"
+
+#: effect-cpp/config/OverridesEditor.h:23
+msgid "Top left"
+msgstr "左上"
+
+#: effect-cpp/config/OverridesEditor.h:24
+msgid "Top right"
+msgstr "右上"
+
+#: effect-cpp/config/OverridesEditor.h:25
+msgid "Bottom left"
+msgstr "左下"
+
+#: effect-cpp/config/OverridesEditor.h:26
+msgid "Bottom right"
+msgstr "右下"
+
+#: effect-cpp/config/OverridesEditor.h:29
+msgid "Layout settings"
+msgstr "布局设置"
+
+#: effect-cpp/config/OverridesEditor.h:29
+msgid "The settings this output changes"
+msgstr "此输出所更改的设置"
+
+#: effect-cpp/config/OverridesEditor.h:30
+msgid "Overview backdrop color"
+msgstr "概览背景底色"
+
+#: effect-cpp/config/OverridesEditor.h:50
+msgid "(no name yet)"
+msgstr "（尚无名称）"
+
+#: effect-cpp/config/OverridesEditor.h:55
+msgid "%1 layout setting(s)"
+msgstr "%1 项布局设置"
+
+#: effect-cpp/config/OverridesEditor.h:58
+msgid "backdrop %1"
+msgstr "背景底色 %1"
+
+#: effect-cpp/config/OverridesEditor.h:61
+msgid "hot corners"
+msgstr "热角"
+
+#: effect-cpp/config/OverridesEditor.h:89
+msgid "Desktop name:"
+msgstr "桌面名称:"
+
+#: effect-cpp/config/OverridesEditor.h:89
+msgid "Output:"
+msgstr "输出:"
+
+#: effect-cpp/config/OverridesEditor.h:97
+msgid "The connector name (DP-1) or \"Make Model Serial\" of the screen"
+msgstr "屏幕的连接器名称（DP-1）或“Make Model Serial”"
+
+#: effect-cpp/config/OverridesEditor.h:103
+msgid "the name of the virtual desktop"
+msgstr "虚拟桌面的名称"
+
+#: effect-cpp/config/OverridesEditor.h:110
+msgid "Add layout setting"
+msgstr "添加布局设置"
+
+#: effect-cpp/config/OverridesEditor.h:110
+msgid "Add setting"
+msgstr "添加设置"
+
+#: effect-cpp/config/OverridesEditor.h:128
+msgid "Each card changes the layout, the overview backdrop color or the hot corners of one output."
+msgstr "每张卡片会更改一个输出的布局、概览背景底色或热角。"
+
+#: effect-cpp/config/OverridesEditor.h:129
+msgid "Each card changes layout settings on the virtual desktop of that name. It wins over the output's layout."
+msgstr "每张卡片会更改该名称的虚拟桌面上的布局设置。它优先于输出的布局。"
+
+#: effect-cpp/config/OverridesEditor.h:130
+msgid "Add desktop"
+msgstr "添加桌面"
+
+#: effect-cpp/config/OverridesEditor.h:130
+msgid "Add output"
+msgstr "添加输出"
+
+#: effect-cpp/config/PointerBindEditor.h:31
+msgid "Wheel down"
+msgstr "滚轮向下"
+
+#: effect-cpp/config/PointerBindEditor.h:31
+msgid "Wheel left"
+msgstr "滚轮向左"
+
+#: effect-cpp/config/PointerBindEditor.h:31
+msgid "Wheel up"
+msgstr "滚轮向上"
+
+#: effect-cpp/config/PointerBindEditor.h:32
+msgid "Left button"
+msgstr "左键"
+
+#: effect-cpp/config/PointerBindEditor.h:32
+msgid "Right button"
+msgstr "右键"
+
+#: effect-cpp/config/PointerBindEditor.h:32
+msgid "Wheel right"
+msgstr "滚轮向右"
+
+#: effect-cpp/config/PointerBindEditor.h:33
+msgid "Back button"
+msgstr "后退键"
+
+#: effect-cpp/config/PointerBindEditor.h:33
+msgid "Forward button"
+msgstr "前进键"
+
+#: effect-cpp/config/PointerBindEditor.h:33
+msgid "Middle button"
+msgstr "中键"
+
+#: effect-cpp/config/PointerBindEditor.h:296
+msgid "Each row binds the mouse wheel or a mouse button, with the keys held, to an action."
+msgstr "每一行将一个滚轮方向或鼠标按键（配合按住的按键）绑定到一个操作。"
+
+#: effect-cpp/config/PointerBindEditor.h:297
+msgid "Add bind"
+msgstr "添加绑定"
+
+#: effect-cpp/config/PointerBindEditor.h:369
+msgid "Same modifiers and trigger as a bind above: both would run."
+msgstr "与上方某个绑定具有相同的修饰键和触发方式: 两者都会执行。"
+
+#: effect-cpp/config/PointerBindEditor.h:382
+msgid "This line is not a valid mouse bind, so it does nothing. Edit it here or remove it; it is kept as it is."
+msgstr "此行不是有效的鼠标绑定，因此不会产生任何效果。可在此处编辑或移除；它将保持原样。"
+
+#: effect-cpp/config/PointerBindEditor.h:391
+msgid "Keys or mouse buttons that must be held (a held mouse button works with the wheel)"
+msgstr "必须按住的按键或鼠标按键（按住鼠标按键可与滚轮配合使用）"
+
+#: effect-cpp/config/PointerBindEditor.h:401
+msgid "No cooldown"
+msgstr "无冷却"
+
+#: effect-cpp/config/PointerBindEditor.h:402
+msgid "The bind runs at most once in this time (a wheel notch gives many events)"
+msgstr "该绑定在这段时间内最多执行一次（滚轮一格会产生多个事件）"
+
+#: effect-cpp/config/PointerBindEditor.h:403
+msgid "Remove this bind"
+msgstr "移除此绑定"
+
+#: effect-cpp/config/SimpleRuleEditors.h:42
+msgid "Add class"
+msgstr "添加类"
+
+#: effect-cpp/config/SimpleRuleEditors.h:87
+msgid "This class is listed above already."
+msgstr "此类已在上方列出。"
+
+#: effect-cpp/config/SimpleRuleEditors.h:102
+msgid "Remove this class"
+msgstr "移除此类"
+
+#: effect-cpp/config/SimpleRuleEditors.h:164
+msgid "Each row sets the width of the columns of one window class."
+msgstr "每一行设置某个窗口类的列宽。"
+
+#: effect-cpp/config/SimpleRuleEditors.h:219
+msgid "This class has a rule above already."
+msgstr "此类已在上方有一条规则。"
+
+#: effect-cpp/config/SimpleRuleEditors.h:249
+msgid "This line is not a rule of the form class=width with a width in % or px, so it does nothing. Edit it here or remove it; it is kept as it is."
+msgstr "此行不是 class=width 形式且宽度以 % 或 px 表示的规则，因此不会产生任何效果。可在此处编辑或移除；它将保持原样。"
+
+#: effect-cpp/config/SimpleRuleEditors.h:260
+msgid "Remove this rule"
+msgstr "移除此规则"
+
+#: effect-cpp/config/SimpleRuleEditors.h:335
+msgid "Add name"
+msgstr "添加名称"
+
+#: effect-cpp/config/SimpleRuleEditors.h:406
+msgid "This name is listed above already, so this one is ignored."
+msgstr "此名称已在上方列出，因此这一项会被忽略。"
+
+#: effect-cpp/config/SimpleRuleEditors.h:422
+msgid "Name"
+msgstr "名称"
+
+#: effect-cpp/config/SimpleRuleEditors.h:438
+msgid "Remove this name"
+msgstr "移除此名称"
+
+#: effect-cpp/config/WindowRulesEditor.h:18
+msgid "Regular expression for the whole window class"
+msgstr "匹配整个窗口类的正则表达式"
+
+#: effect-cpp/config/WindowRulesEditor.h:18
+msgid "Window class (regex)"
+msgstr "窗口类（正则）"
+
+#: effect-cpp/config/WindowRulesEditor.h:19
+msgid "Kiri's own regex for the whole caption"
+msgstr "Kiri 自身用于匹配整个标题的正则"
+
+#: effect-cpp/config/WindowRulesEditor.h:19
+msgid "Window title, whole (regex)"
+msgstr "窗口标题，完整匹配（正则）"
+
+#: effect-cpp/config/WindowRulesEditor.h:20
+msgid "App id (regex)"
+msgstr "App id（正则）"
+
+#: effect-cpp/config/WindowRulesEditor.h:20
+msgid "niri's app-id: a regex that matches anywhere"
+msgstr "niri 的 app-id: 一个可在任意位置匹配的正则"
+
+#: effect-cpp/config/WindowRulesEditor.h:21
+msgid "Title (regex)"
+msgstr "标题（正则）"
+
+#: effect-cpp/config/WindowRulesEditor.h:21
+msgid "niri's title: a regex that matches anywhere"
+msgstr "niri 的标题: 一个可在任意位置匹配的正则"
+
+#: effect-cpp/config/WindowRulesEditor.h:22
+msgid "Is floating"
+msgstr "是否浮动"
+
+#: effect-cpp/config/WindowRulesEditor.h:23
+msgid "Is active"
+msgstr "是否活动"
+
+#: effect-cpp/config/WindowRulesEditor.h:23
+msgid "The window of its column or desktop that is on top"
+msgstr "其列或桌面上位于顶层的窗口"
+
+#: effect-cpp/config/WindowRulesEditor.h:24
+msgid "Is focused"
+msgstr "是否聚焦"
+
+#: effect-cpp/config/WindowRulesEditor.h:25
+msgid "Is active in its column"
+msgstr "是否在其列中处于活动状态"
+
+#: effect-cpp/config/WindowRulesEditor.h:26
+msgid "Is urgent (wants attention)"
+msgstr "是否紧急（需要关注）"
+
+#: effect-cpp/config/WindowRulesEditor.h:27
+msgid "Is a screen cast target"
+msgstr "是否为屏幕投射目标"
+
+#: effect-cpp/config/WindowRulesEditor.h:28
+msgid "Only within the first 60 seconds after Kiri starts"
+msgstr "仅在 Kiri 启动后的前 60 秒内"
+
+#: effect-cpp/config/WindowRulesEditor.h:28
+msgid "Opened at startup"
+msgstr "是否在启动时打开"
+
+#: effect-cpp/config/WindowRulesEditor.h:61
+msgid "A gradient as in the Appearance tab"
+msgstr "与“外观”标签页中相同的渐变"
+
+#: effect-cpp/config/WindowRulesEditor.h:72
+msgid "Use the accent color"
+msgstr "使用强调色"
+
+#: effect-cpp/config/WindowRulesEditor.h:87
+msgid "Draw behind the window"
+msgstr "绘制在窗口后方"
+
+#: effect-cpp/config/WindowRulesEditor.h:99
+msgid "Distance from the corner or edge; a share of the screen below 1 as niri"
+msgstr "距角落或边缘的距离；小于 1 的屏幕占比，与 niri 相同"
+
+#: effect-cpp/config/WindowRulesEditor.h:99
+msgid "X"
+msgstr "X"
+
+#: effect-cpp/config/WindowRulesEditor.h:100
+msgid "Y"
+msgstr "Y"
+
+#: effect-cpp/config/WindowRulesEditor.h:101
+msgid "Relative to"
+msgstr "相对于"
+
+#: effect-cpp/config/WindowRulesEditor.h:105
+msgid "Tile it (no = open floating)"
+msgstr "将其平铺（no = 以浮动方式打开）"
+
+#: effect-cpp/config/WindowRulesEditor.h:105
+msgid "false: the window opens floating"
+msgstr "false: 窗口以浮动方式打开"
+
+#: effect-cpp/config/WindowRulesEditor.h:108
+msgid "A share (50%), pixels (800px), a fraction (1/3) or fixed"
+msgstr "占比（50%）、像素（800px）、分数（1/3）或固定"
+
+#: effect-cpp/config/WindowRulesEditor.h:109
+msgid "Like the width"
+msgstr "与宽度相同"
+
+#: effect-cpp/config/WindowRulesEditor.h:110
+msgid "Open full-screen"
+msgstr "以全屏打开"
+
+#: effect-cpp/config/WindowRulesEditor.h:111
+msgid "Open maximized (column)"
+msgstr "以最大化打开（列）"
+
+#: effect-cpp/config/WindowRulesEditor.h:112
+msgid "Open maximized to the edges"
+msgstr "最大化到边缘打开"
+
+#: effect-cpp/config/WindowRulesEditor.h:113
+msgid "Take the focus when opened"
+msgstr "打开时获得焦点"
+
+#: effect-cpp/config/WindowRulesEditor.h:114
+msgid "A virtual desktop name"
+msgstr "虚拟桌面名称"
+
+#: effect-cpp/config/WindowRulesEditor.h:114
+msgid "Open on desktop (name)"
+msgstr "在桌面（名称）上打开"
+
+#: effect-cpp/config/WindowRulesEditor.h:115
+msgid "Column display"
+msgstr "列显示"
+
+#: effect-cpp/config/WindowRulesEditor.h:116
+msgid "Floating position"
+msgstr "浮动位置"
+
+#: effect-cpp/config/WindowRulesEditor.h:116
+msgid "niri's default-floating-position"
+msgstr "niri 的 default-floating-position"
+
+#: effect-cpp/config/WindowRulesEditor.h:118
+msgid "Minimum width"
+msgstr "最小宽度"
+
+#: effect-cpp/config/WindowRulesEditor.h:119
+msgid "Minimum height"
+msgstr "最小高度"
+
+#: effect-cpp/config/WindowRulesEditor.h:120
+msgid "Maximum width"
+msgstr "最大宽度"
+
+#: effect-cpp/config/WindowRulesEditor.h:121
+msgid "Maximum height"
+msgstr "最大高度"
+
+#: effect-cpp/config/WindowRulesEditor.h:122
+msgid "Opacity (0 to 1)"
+msgstr "不透明度（0 到 1）"
+
+#: effect-cpp/config/WindowRulesEditor.h:127
+msgid "Full-screen backdrop color"
+msgstr "全屏背景颜色"
+
+#: effect-cpp/config/WindowRulesEditor.h:129
+msgid "Draw the border with a background"
+msgstr "用背景绘制边框"
+
+#: effect-cpp/config/WindowRulesEditor.h:130
+msgid "false: the border and focus ring are outlines only; true: a solid rectangle under the window"
+msgstr "false: 边框和焦点环仅为轮廓；true: 窗口下方为实心矩形"
+
+#: effect-cpp/config/WindowRulesEditor.h:131
+msgid "Bob up and down (baba is float)"
+msgstr "上下浮动（baba is float）"
+
+#: effect-cpp/config/WindowRulesEditor.h:132
+msgid "Tell the window it is tiled"
+msgstr "告知窗口它已被平铺"
+
+#: effect-cpp/config/WindowRulesEditor.h:132
+msgid "false lets the window keep its own rounded corners and shadow"
+msgstr "false 让窗口保留自己的圆角和阴影"
+
+#: effect-cpp/config/WindowRulesEditor.h:167
+msgid "Matches (all of them must hold; none = every window)"
+msgstr "匹配（必须全部满足；都不填 = 每个窗口）"
+
+#: effect-cpp/config/WindowRulesEditor.h:172
+msgid "Except (a window that fits any of these is skipped)"
+msgstr "例外（符合其中任一条件的窗口会被跳过）"
+
+#: effect-cpp/config/WindowRulesEditor.h:177
+msgid "Add exception"
+msgstr "添加例外"
+
+#: effect-cpp/config/WindowRulesEditor.h:192
+msgid "Properties"
+msgstr "属性"
+
+#: effect-cpp/config/WindowRulesEditor.h:193
+msgid "Add property"
+msgstr "添加属性"
+
+#: effect-cpp/config/WindowRulesEditor.h:230
+msgid "An exception"
+msgstr "一个例外"
+
+#: effect-cpp/config/WindowRulesEditor.h:233
+msgid "Remove this exception"
+msgstr "移除此例外"
+
+#: effect-cpp/config/WindowRulesEditor.h:287
+msgid "except %1"
+msgstr "例外 %1"
+
+#: effect-cpp/config/WindowRulesEditor.h:299
+msgid "float"
+msgstr "浮动"
+
+#: effect-cpp/config/WindowRulesEditor.h:299
+msgid "tile"
+msgstr "平铺"
+
+#: effect-cpp/config/WindowRulesEditor.h:308
+msgid "every window"
+msgstr "每个窗口"
+
+#: effect-cpp/config/WindowRulesEditor.h:330
+msgid "Each card is a rule like niri's window-rule: what it matches and what it sets. The last rule that sets a property wins."
+msgstr "每张卡片都是一条类似 niri 的 window-rule 的规则: 它匹配什么以及设置什么。最后设置某属性的规则生效。"
+
+#. i18n: the title of the list of the most important keyboard shortcuts (niri's "Important Hotkeys")
+#: package/contents/ui/HotkeyOverlay.qml:252
+msgid "Important Hotkeys"
+msgstr "重要快捷键"
+
+#. i18n: below the list when it is cut off; %1 is the number of shortcuts that are not shown
+#: package/contents/ui/HotkeyOverlay.qml:338
+msgid "%1 more, type to narrow down"
+msgid_plural "%1 more, type to narrow down"
+msgstr[0] "%1 项更多，输入以缩小范围"
+
+#. i18n: shown in the list of keyboard shortcuts when nothing is found / when there are none
+#: package/contents/ui/HotkeyOverlay.qml:346
+msgid "No hotkey matches"
+msgstr "没有匹配的快捷键"
+
+#: package/contents/ui/HotkeyOverlay.qml:346
+msgid "No hotkeys"
+msgstr "没有快捷键"
+
+#. i18n: the title of the popup in the KDE Store version of Kiri
+#: package/contents/ui/LightInstall.qml:151
+msgid "This is the light version of Kiri"
+msgstr "这是 Kiri 的轻量版"
+
+#. i18n: the popup of the KDE Store version; the full version has these effects, built for the user's KWin
+#: package/contents/ui/LightInstall.qml:160
+msgid "It has no overview, no touchpad gestures and no window decorations (focus ring, borders, rounded corners). The full version adds them."
+msgstr "它没有概览、没有触摸板手势，也没有窗口装饰（焦点环、边框、圆角）。完整版会提供这些功能。"
+
+#. i18n: the popup of the KDE Store version; %1 is a version number such as 1.3. A terminal opens, so the user sees every step
+#: package/contents/ui/LightInstall.qml:168
+msgid "A terminal opens that downloads Kiri %1 from GitHub, checks it and runs its installer."
+msgstr "会打开一个终端，从 GitHub 下载 Kiri %1，对其进行校验并运行其安装程序。"
+
+#. i18n: a button of the popup of the KDE Store version: install the full version now
+#: package/contents/ui/LightInstall.qml:177
+msgid "Install full version"
+msgstr "安装完整版"
+
+#. i18n: a button of the popup of the KDE Store version: close it, it comes back with the next version
+#: package/contents/ui/LightInstall.qml:183
+msgid "Not now"
+msgstr "暂不"
+
+#. i18n: a button of the popup of the KDE Store version: never show it again
+#: package/contents/ui/LightInstall.qml:188
+msgid "Don't ask again"
+msgstr "不再询问"
+
+#: package/contents/ui/config.ui
+msgid " units"
+msgstr " 单位"
+
+#: package/contents/ui/config.ui
+msgid "#RRGGBBAA, alpha allowed"
+msgstr "#RRGGBBAA，允许 alpha"
+
+#: package/contents/ui/config.ui
+msgid "A lone column fills the width of the screen; it goes back to its own width when another column appears. Columns you resized yourself are left alone"
+msgstr "单独一列会占满屏幕宽度；当出现另一列时，它会恢复为自身宽度。你手动调整过尺寸的列不受影响"
+
+#: package/contents/ui/config.ui
+msgid "A lone column is centered even if the other settings would not"
+msgstr "即使其他设置不会居中，单独一列也会居中"
+
+#: package/contents/ui/config.ui
+msgid "A plain wheel notch over the tab indicator of a tabbed column focuses the next (down, right) or previous (up, left) window of the column, and the window underneath does not scroll. Touchpad scrolling is not used"
+msgstr "在带标签页的列的标签指示器上滚动普通滚轮一格，会聚焦该列的下一个（向下、向右）或上一个（向上、向左）窗口，且下方窗口不会滚动。不使用触摸板滚动"
+
+#: package/contents/ui/config.ui
+msgid "A shadow under every desktop in the overview (niri's workspace-shadow)"
+msgstr "概览中每个桌面下方的阴影（niri 的 workspace-shadow）"
+
+#: package/contents/ui/config.ui
+msgid "A soft shadow under every window, like niri's"
+msgstr "每个窗口下方的柔和阴影，如同 niri 的"
+
+#: package/contents/ui/config.ui
+msgid "A strip next to a tabbed column showing its windows"
+msgstr "带标签页的列旁边的条带，显示其窗口"
+
+#: package/contents/ui/config.ui
+msgid "A strip of desktops at the right edge of the overview, shown while a window is dragged or when the pointer reaches the edge. Drop a window on a desktop there to send it to that desktop, or click one to scroll to it"
+msgstr "概览右侧边缘的一列桌面，在拖动窗口或指针到达边缘时显示。将窗口放到其中某个桌面上即可将其移到该桌面，点击某个桌面则滚动到该桌面"
+
+#: package/contents/ui/config.ui
+msgid "A thin strip beside the column, or a bar on top of it with a tab per window showing its icon and title: separate tiles in the tab indicator colors, or attached to the window like a browser's tabs, in the window's colors with the focus ring around bar and window. On the bar a click shows the window, a middle click closes it, the wheel switches tabs, and dragging a tab moves it along the bar or, dragged away, takes the window out of the column. The tab bar always sits inside the column, on top or on the left (Tab bar position), so position, length and placement below do not apply to it"
+msgstr "列旁的一条窄带，或列顶部的一条栏，每个窗口一个标签页，显示其图标和标题: 可以是使用标签指示器颜色的独立平铺块，也可以像浏览器标签页那样附着于窗口，采用窗口颜色，焦点环围绕栏和窗口。在栏上，单击显示窗口，中键单击关闭它，滚轮切换标签页，拖动标签页可沿栏移动，或将其拖出以把窗口移出该列。标签栏始终位于列内，在顶部或左侧（标签栏位置），因此位置、长度和下方放置对其不适用"
+
+#: package/contents/ui/config.ui
+msgid "Active color"
+msgstr "活动颜色"
+
+#: package/contents/ui/config.ui
+msgid "Active gradient"
+msgstr "活动渐变"
+
+#: package/contents/ui/config.ui
+msgid "Active title color"
+msgstr "活动标题颜色"
+
+#: package/contents/ui/config.ui
+msgid "Advanced"
+msgstr "高级"
+
+#: package/contents/ui/config.ui
+msgid "All animations"
+msgstr "所有动画"
+
+#: package/contents/ui/config.ui
+msgid "Also at an edge next to another monitor, after the same delay: moving across quickly still just crosses. Needs KWin's edge barrier (System Settings > Screen Edges)"
+msgstr "在邻近另一显示器的边缘也如此，经过相同的延迟: 快速越过仍然只是穿过。需要 KWin 的边缘屏障（系统设置 > 屏幕边缘）"
+
+#: package/contents/ui/config.ui
+msgid "Also at edges between screens"
+msgstr "屏幕之间的边缘也如此"
+
+#: package/contents/ui/config.ui
+msgid "Also draw the shadow under the window itself, for see-through windows"
+msgstr "对于透明窗口，也在窗口本身下方绘制阴影"
+
+#: package/contents/ui/config.ui
+msgid "Alt"
+msgstr "Alt"
+
+#: package/contents/ui/config.ui
+msgid "Alternate"
+msgstr "交替"
+
+#: package/contents/ui/config.ui
+msgid "Always"
+msgstr "始终"
+
+#: package/contents/ui/config.ui
+msgid "Always center a single column"
+msgstr "始终将单独一列居中"
+
+#: package/contents/ui/config.ui
+msgid "Always center it"
+msgstr "始终将其居中"
+
+#: package/contents/ui/config.ui
+msgid "Always float"
+msgstr "始终浮动"
+
+#: package/contents/ui/config.ui
+msgid "Always keep one empty desktop"
+msgstr "始终保留一个空桌面"
+
+#: package/contents/ui/config.ui
+msgid "Always tile"
+msgstr "始终平铺"
+
+#: package/contents/ui/config.ui
+msgid "Always-visible border, drawn inside the window frame"
+msgstr "始终可见的边框，绘制在窗口框架内侧"
+
+#: package/contents/ui/config.ui
+msgid "Animations"
+msgstr "动画"
+
+#: package/contents/ui/config.ui
+msgid "Appearance"
+msgstr "外观"
+
+#: package/contents/ui/config.ui
+msgid "Backdrop color"
+msgstr "背景底色"
+
+#: package/contents/ui/config.ui
+msgid "Background"
+msgstr "背景"
+
+#: package/contents/ui/config.ui
+msgid "Behind full screen"
+msgstr "全屏之后"
+
+#: package/contents/ui/config.ui
+msgid "Between columns"
+msgstr "列之间"
+
+#: package/contents/ui/config.ui
+msgid "Between windows"
+msgstr "窗口之间"
+
+#: package/contents/ui/config.ui
+msgid "Blur radius of the shadow"
+msgstr "阴影的模糊半径"
+
+#: package/contents/ui/config.ui
+msgid "Blurred wallpaper behind the desktops (instead of the plain backdrop color)"
+msgstr "桌面后方的模糊壁纸（代替纯背景底色）"
+
+#: package/contents/ui/config.ui
+msgid "Border"
+msgstr "边框"
+
+#: package/contents/ui/config.ui
+msgid "Border color of a window that asks for attention"
+msgstr "请求注意的窗口的边框颜色"
+
+#: package/contents/ui/config.ui
+msgid "Border color of other windows"
+msgstr "其他窗口的边框颜色"
+
+#: package/contents/ui/config.ui
+msgid "Border color of the focused window"
+msgstr "聚焦窗口的边框颜色"
+
+#: package/contents/ui/config.ui
+msgid "Bottom"
+msgstr "底部"
+
+#: package/contents/ui/config.ui
+msgid "Bottom window"
+msgstr "底部窗口"
+
+#: package/contents/ui/config.ui
+msgid "Bottom-left corner"
+msgstr "左下角"
+
+#: package/contents/ui/config.ui
+msgid "Bottom-right corner"
+msgstr "右下角"
+
+#: package/contents/ui/config.ui
+msgid "Center all columns when they fit"
+msgstr "当所有列放得下时将其居中"
+
+#: package/contents/ui/config.ui
+msgid "Center all visible columns"
+msgstr "将所有可见列居中"
+
+#: package/contents/ui/config.ui
+msgid "Center focused window"
+msgstr "将聚焦窗口居中"
+
+#: package/contents/ui/config.ui
+msgid "Center it when columns overflow"
+msgstr "当列溢出时将其居中"
+
+#: package/contents/ui/config.ui
+msgid "Center the group of columns that fit on screen"
+msgstr "将屏幕上放得下的那组列居中"
+
+#: package/contents/ui/config.ui
+msgid "Center visible columns"
+msgstr "将可见列居中"
+
+#: package/contents/ui/config.ui
+msgid "Centering"
+msgstr "居中"
+
+#: package/contents/ui/config.ui
+msgid "Close"
+msgstr "关闭"
+
+#: package/contents/ui/config.ui
+msgid "Closing windows"
+msgstr "关闭窗口"
+
+#: package/contents/ui/config.ui
+msgid "Color"
+msgstr "颜色"
+
+#: package/contents/ui/config.ui
+msgid "Color behind the desktops in the overview (niri's backdrop-color)"
+msgstr "概览中桌面后方的颜色（niri 的 backdrop-color）"
+
+#: package/contents/ui/config.ui
+msgid "Color shown around a full-screen window that does not fill the screen"
+msgstr "未填满屏幕的全屏窗口周围显示的颜色"
+
+#: package/contents/ui/config.ui
+msgid "Colors of the attached tab bar and the titles: the color scheme's window colors, or its header colors (the toolbars of KDE apps like Dolphin and Kate), so the active tab blends into their toolbar"
+msgstr "附着式标签栏和标题的颜色: 配色的窗口颜色，或其标题栏颜色（Dolphin 和 Kate 等 KDE 应用的工具栏），使活动标签页融入其工具栏"
+
+#: package/contents/ui/config.ui
+msgid "Column"
+msgstr "列"
+
+#: package/contents/ui/config.ui
+msgid "Column left"
+msgstr "列向左"
+
+#: package/contents/ui/config.ui
+msgid "Column left or last"
+msgstr "列向左或到末尾"
+
+#: package/contents/ui/config.ui
+msgid "Column left, keep focus"
+msgstr "列向左，保持焦点"
+
+#: package/contents/ui/config.ui
+msgid "Column left, keep the focus in place"
+msgstr "列向左，保持焦点不动"
+
+#: package/contents/ui/config.ui
+msgid "Column right"
+msgstr "列向右"
+
+#: package/contents/ui/config.ui
+msgid "Column right or first"
+msgstr "列向右或到开头"
+
+#: package/contents/ui/config.ui
+msgid "Column right, keep focus"
+msgstr "列向右，保持焦点"
+
+#: package/contents/ui/config.ui
+msgid "Column right, keep the focus in place"
+msgstr "列向右，保持焦点不动"
+
+#: package/contents/ui/config.ui
+msgid "Column to end"
+msgstr "列移到末尾"
+
+#: package/contents/ui/config.ui
+msgid "Column to end, keep focus"
+msgstr "列移到末尾，保持焦点"
+
+#: package/contents/ui/config.ui
+msgid "Column to end, keep the focus in place"
+msgstr "列移到末尾，保持焦点不动"
+
+#: package/contents/ui/config.ui
+#, c++-format
+msgid "Column to position {}"
+msgstr "列移到位置 {}"
+
+#: package/contents/ui/config.ui
+#, c++-format
+msgid "Column to position {}, keep focus"
+msgstr "列移到位置 {}，保持焦点"
+
+#: package/contents/ui/config.ui
+#, c++-format
+msgid "Column to position {}, keep the focus in place"
+msgstr "列移到位置 {}，保持焦点不动"
+
+#: package/contents/ui/config.ui
+msgid "Column to start"
+msgstr "列移到开头"
+
+#: package/contents/ui/config.ui
+msgid "Column to start, keep focus"
+msgstr "列移到开头，保持焦点"
+
+#: package/contents/ui/config.ui
+msgid "Column to start, keep the focus in place"
+msgstr "列移到开头，保持焦点不动"
+
+#: package/contents/ui/config.ui
+msgid "Column width"
+msgstr "列宽"
+
+#: package/contents/ui/config.ui
+#, c++-format
+msgid "Column {}"
+msgstr "列 {}"
+
+#: package/contents/ui/config.ui
+msgid "Consume or expel window left"
+msgstr "向左并入或弹出窗口"
+
+#: package/contents/ui/config.ui
+msgid "Consume or expel window right"
+msgstr "向右并入或弹出窗口"
+
+#: package/contents/ui/config.ui
+msgid "Consume window into column"
+msgstr "将窗口并入列"
+
+#: package/contents/ui/config.ui
+msgid "Corner radius"
+msgstr "圆角半径"
+
+#: package/contents/ui/config.ui
+msgid "Ctrl"
+msgstr "Ctrl"
+
+#: package/contents/ui/config.ui
+msgid "Cursor follows keyboard focus"
+msgstr "光标跟随键盘焦点"
+
+#: package/contents/ui/config.ui
+msgid "Decrease"
+msgstr "减小"
+
+#: package/contents/ui/config.ui
+msgid "Decrease to fit visible columns"
+msgstr "缩小以适应可见列"
+
+#: package/contents/ui/config.ui
+msgid "Default width"
+msgstr "默认宽度"
+
+#: package/contents/ui/config.ui
+msgid "Delay before the gap closes"
+msgstr "间隙闭合前的延迟"
+
+#: package/contents/ui/config.ui
+msgid "Desktop"
+msgstr "桌面"
+
+#: package/contents/ui/config.ui
+msgid "Desktop color"
+msgstr "桌面颜色"
+
+#: package/contents/ui/config.ui
+msgid "Desktop corner radius"
+msgstr "桌面圆角半径"
+
+#: package/contents/ui/config.ui
+msgid "Desktop shadow"
+msgstr "桌面阴影"
+
+#: package/contents/ui/config.ui
+msgid "Desktop switch"
+msgstr "桌面切换"
+
+#: package/contents/ui/config.ui
+msgid "Desktops"
+msgstr "桌面"
+
+#: package/contents/ui/config.ui
+msgid "Desktops that always exist, at the top, in this order (niri: workspace \"name\"). A JSON list, e.g. [\"web\", \"chat\"]. The niri import fills it"
+msgstr "始终存在的工作区，位于顶部，按此顺序（niri: workspace \"name\"）。一个 JSON 列表，例如 [\"web\", \"chat\"]。niri 导入会填充它"
+
+#: package/contents/ui/config.ui
+msgid "Display normal"
+msgstr "显示正常"
+
+#: package/contents/ui/config.ui
+msgid "Display tabbed"
+msgstr "显示为标签页"
+
+#: package/contents/ui/config.ui
+msgid "Distance between the column and the indicator"
+msgstr "列与指示器之间的距离"
+
+#: package/contents/ui/config.ui
+msgid "Distance moved by the scroll left/right keys"
+msgstr "滚动左/右按键移动的距离"
+
+#: package/contents/ui/config.ui
+msgid "Distance scrolled by one edge-to-edge swipe"
+msgstr "一次边缘到边缘滑动手势滚动的距离"
+
+#: package/contents/ui/config.ui
+msgid "Do not change it"
+msgstr "不要更改它"
+
+#: package/contents/ui/config.ui
+msgid "Do not show the hotkey overlay at startup"
+msgstr "启动时不显示热键提示层"
+
+#: package/contents/ui/config.ui
+msgid "Dragging a tiled window takes it out of the grid"
+msgstr "拖动平铺窗口会将其移出网格"
+
+#: package/contents/ui/config.ui
+msgid "Dragging a window this close to the left or right screen edge scrolls the columns (niri dnd-edge-view-scroll trigger-width)"
+msgstr "将窗口拖到距离屏幕左边缘或右边缘这么近时，会滚动列（niri dnd-edge-view-scroll trigger-width）"
+
+#: package/contents/ui/config.ui
+msgid "Dragging windows"
+msgstr "拖动窗口"
+
+#: package/contents/ui/config.ui
+msgid "Draw a ring around the focused window"
+msgstr "在聚焦的窗口周围绘制一个环"
+
+#: package/contents/ui/config.ui
+msgid "Draw behind the window too"
+msgstr "也在窗口后方绘制"
+
+#: package/contents/ui/config.ui
+msgid "Draw desktop shadows in the overview"
+msgstr "在概览中绘制桌面阴影"
+
+#: package/contents/ui/config.ui
+msgid "Draw window shadows"
+msgstr "绘制窗口阴影"
+
+#: package/contents/ui/config.ui
+msgid "Dynamic desktops"
+msgstr "动态桌面"
+
+#: package/contents/ui/config.ui
+msgid "Edge delay"
+msgstr "边缘延迟"
+
+#: package/contents/ui/config.ui
+msgid "Edge repeat"
+msgstr "边缘重复"
+
+#: package/contents/ui/config.ui
+msgid "Edge scrolling while dragging"
+msgstr "拖动时边缘滚动"
+
+#: package/contents/ui/config.ui
+msgid "Empty uses the focus ring colors"
+msgstr "空值时使用焦点环颜色"
+
+#: package/contents/ui/config.ui
+msgid "Enjoying Kiri? <a href=\"https://ko-fi.com/seniormatthew\">Support it on Ko-fi</a> &lt;3"
+msgstr "喜欢 Kiri 吗？<a href=\"https://ko-fi.com/seniormatthew\">在 Ko-fi 上支持它</a> &lt;3"
+
+#: package/contents/ui/config.ui
+msgid "Equalize visible columns"
+msgstr "均分可见列"
+
+#: package/contents/ui/config.ui
+msgid "Every color can be #RRGGBB[AA], a CSS color, or a role of the Plasma color scheme that follows it: accent, highlight, text, window, link, focus, positive... An opacity can follow: text 20%"
+msgstr "每种颜色可以是 #RRGGBB[AA]、CSS 颜色，或 Plasma 配色方案中紧随其后的角色: accent、highlight、text、window、link、focus、positive…… 还可以在后面附加不透明度: text 20%"
+
+#: package/contents/ui/config.ui
+msgid "Every tiled window's shadow is drawn below all tiled windows, so it falls only on the gaps and the wallpaper, not on the neighbouring windows (niri lets the focused window's shadow fall on them). Floating windows still cast onto tiled ones"
+msgstr "每个平铺窗口的阴影都绘制在所有平铺窗口之下，因此只会落在间隙和壁纸上，而不会落到相邻窗口上（niri 允许聚焦窗口的阴影落到它们上面）。浮动窗口仍会投射到平铺窗口上"
+
+#: package/contents/ui/config.ui
+msgid "Expand to available space"
+msgstr "展开到可用空间"
+
+#: package/contents/ui/config.ui
+msgid "Expel window from column"
+msgstr "将窗口从列中移出"
+
+#: package/contents/ui/config.ui
+msgid "Fine key step"
+msgstr "精细按键步进"
+
+#: package/contents/ui/config.ui
+msgid "First column"
+msgstr "第一列"
+
+#: package/contents/ui/config.ui
+msgid "Fit visible columns, keep proportions"
+msgstr "适应可见列，保持比例"
+
+#: package/contents/ui/config.ui
+msgid "Fit visible: decrease"
+msgstr "适配可见: 减小"
+
+#: package/contents/ui/config.ui
+msgid "Fit visible: increase"
+msgstr "适配可见: 增加"
+
+#: package/contents/ui/config.ui
+msgid "Float a window when it is dragged"
+msgstr "拖动时将窗口浮动"
+
+#: package/contents/ui/config.ui
+msgid "Floating or tiled"
+msgstr "浮动或平铺"
+
+#: package/contents/ui/config.ui
+msgid "Floating windows"
+msgstr "浮动窗口"
+
+#: package/contents/ui/config.ui
+msgid "Focus"
+msgstr "聚焦"
+
+#: package/contents/ui/config.ui
+msgid "Focus && Mouse"
+msgstr "聚焦 && 鼠标"
+
+#: package/contents/ui/config.ui
+msgid "Focus down"
+msgstr "向下聚焦"
+
+#: package/contents/ui/config.ui
+msgid "Focus follows mouse"
+msgstr "聚焦跟随鼠标"
+
+#: package/contents/ui/config.ui
+msgid "Focus follows the mouse only while this key is held, so that crossing a window on the way to a screen-edge bar does not change the focus. Needs the compiled effects (not in the store version): without them focus always follows the mouse. Meta alone, pressed and released, also opens Plasma's launcher"
+msgstr "仅在按住此键时聚焦才跟随鼠标，这样在前往屏幕边缘面板途中经过窗口时不会改变焦点。需要编译版特效（商店版中没有）: 没有这些特效时，聚焦始终跟随鼠标。单独按下并松开 Meta 也会打开 Plasma 的启动器"
+
+#: package/contents/ui/config.ui
+msgid "Focus left"
+msgstr "向左聚焦"
+
+#: package/contents/ui/config.ui
+msgid "Focus next"
+msgstr "聚焦下一个"
+
+#: package/contents/ui/config.ui
+msgid "Focus previous"
+msgstr "聚焦上一个"
+
+#: package/contents/ui/config.ui
+msgid "Focus right"
+msgstr "向右聚焦"
+
+#: package/contents/ui/config.ui
+msgid "Focus ring"
+msgstr "焦点环"
+
+#: package/contents/ui/config.ui
+msgid "Focus up"
+msgstr "向上聚焦"
+
+#: package/contents/ui/config.ui
+msgid "Focused column"
+msgstr "聚焦的列"
+
+#: package/contents/ui/config.ui
+msgid "Four-finger swipe up/down opens and closes the overview. Turn the gestures off to leave them to KWin or to tools such as InputActions"
+msgstr "四指上滑/下滑可打开和关闭概览。关闭这些手势可将其留给 KWin 或 InputActions 等工具"
+
+#: package/contents/ui/config.ui
+msgid "Gap between tabs"
+msgstr "标签页之间的间隙"
+
+#: package/contents/ui/config.ui
+msgid "Gap between the windows and the bottom screen edge"
+msgstr "窗口与屏幕底部边缘之间的间隙"
+
+#: package/contents/ui/config.ui
+msgid "Gap between the windows and the left screen edge"
+msgstr "窗口与屏幕左边缘之间的间隙"
+
+#: package/contents/ui/config.ui
+msgid "Gap between the windows and the right screen edge"
+msgstr "窗口与屏幕右边缘之间的间隙"
+
+#: package/contents/ui/config.ui
+msgid "Gap between the windows and the top screen edge"
+msgstr "窗口与屏幕顶部边缘之间的间隙"
+
+#: package/contents/ui/config.ui
+msgid "Gap to column"
+msgstr "到列的间隙"
+
+#: package/contents/ui/config.ui
+msgid "Gaps"
+msgstr "间隙"
+
+#: package/contents/ui/config.ui
+msgid "Gather all columns here"
+msgstr "将所有列汇集到此处"
+
+#: package/contents/ui/config.ui
+msgid "Gather all columns on this screen"
+msgstr "将此屏幕上的所有列汇集起来"
+
+#: package/contents/ui/config.ui
+msgid "Gesture binds"
+msgstr "手势绑定"
+
+#: package/contents/ui/config.ui
+msgid "Gestures && Overview"
+msgstr "手势 && 概览"
+
+#: package/contents/ui/config.ui
+msgid "Go back when switching to the current desktop"
+msgstr "切换到当前桌面时返回"
+
+#: package/contents/ui/config.ui
+msgid "Go to last used"
+msgstr "转到上次使用的"
+
+#: package/contents/ui/config.ui
+#, c++-format
+msgid "Go to named desktop {}"
+msgstr "转到命名桌面 {}"
+
+#: package/contents/ui/config.ui
+msgid "Go to next"
+msgstr "转到下一个"
+
+#: package/contents/ui/config.ui
+msgid "Go to previous"
+msgstr "转到上一个"
+
+#: package/contents/ui/config.ui
+#, c++-format
+msgid "Go to {}"
+msgstr "转到 {}"
+
+#: package/contents/ui/config.ui
+msgid "Gradient"
+msgstr "渐变"
+
+#: package/contents/ui/config.ui
+msgid "Header"
+msgstr "标题"
+
+#: package/contents/ui/config.ui
+msgid "Height"
+msgstr "高度"
+
+#: package/contents/ui/config.ui
+msgid "Height of the tab bar, or its width on the left. Thickness is used by the thin strip only"
+msgstr "标签栏的高度，或在左侧时的宽度。厚度仅由细条使用"
+
+#: package/contents/ui/config.ui
+msgid "Heights to set"
+msgstr "要设置的高度"
+
+#: package/contents/ui/config.ui
+msgid "Heights used when cycling the window height. Comma-separated, units: px and %"
+msgstr "循环切换窗口高度时使用的高度。以逗号分隔，单位: px 和 %"
+
+#: package/contents/ui/config.ui
+msgid "Hide actions without a key in the hotkey overlay"
+msgstr "在热键提示层中隐藏没有按键的操作"
+
+#: package/contents/ui/config.ui
+msgid "Hide it when the column has one window"
+msgstr "当列中只有一个窗口时隐藏它"
+
+#: package/contents/ui/config.ui
+msgid "Hide the strip when the column has only one window"
+msgstr "当列中只有一个窗口时隐藏细条"
+
+#: package/contents/ui/config.ui
+msgid "Hide tiled windows from Alt+Tab"
+msgstr "在 Alt+Tab 中隐藏平铺窗口"
+
+#: package/contents/ui/config.ui
+msgid "Hide tiled windows from the window switcher"
+msgstr "在窗口切换器中隐藏平铺窗口"
+
+#: package/contents/ui/config.ui
+msgid "Hide title bars of tiled windows"
+msgstr "隐藏平铺窗口的标题栏"
+
+#: package/contents/ui/config.ui
+msgid "Horizontal gap between neighbouring columns"
+msgstr "相邻列之间的水平间隙"
+
+#: package/contents/ui/config.ui
+msgid "Horizontal shift of the shadow"
+msgstr "阴影的水平偏移"
+
+#: package/contents/ui/config.ui
+msgid "Hot corners"
+msgstr "热角"
+
+#: package/contents/ui/config.ui
+msgid "Hot corners open the overview"
+msgstr "热角打开概览"
+
+#: package/contents/ui/config.ui
+msgid "Hotkey overlay"
+msgstr "热键提示层"
+
+#: package/contents/ui/config.ui
+msgid "How a closing window disappears"
+msgstr "关闭的窗口如何消失"
+
+#: package/contents/ui/config.ui
+msgid "How a new window appears"
+msgstr "新窗口如何出现"
+
+#: package/contents/ui/config.ui
+msgid "How far a swipe has to travel (or a pinch to scale: 100 units are a pinch to 0.7 times the size or out to 1.4 times) before letting go runs the action (about 100 is a deliberate swipe)"
+msgstr "滑动需要移动多远（或捏合缩放: 100 个单位相当于捏合到尺寸的 0.7 倍或放大到 1.4 倍）才会在松开时执行该操作（约 100 表示有意的滑动）"
+
+#: package/contents/ui/config.ui
+msgid "How far the overview zooms out: 0.5 shows every desktop at half size (niri's overview zoom, 0 to 1)"
+msgstr "概览缩小的程度: 0.5 会以一半大小显示每个桌面（niri 的概览缩放，0 到 1）"
+
+#: package/contents/ui/config.ui
+msgid "How far the shadow grows past the desktop"
+msgstr "阴影超出桌面延伸的程度"
+
+#: package/contents/ui/config.ui
+msgid "How far the shadow grows past the window"
+msgstr "阴影超出窗口延伸的程度"
+
+#: package/contents/ui/config.ui
+msgid "How long the pointer must rest at the edge before the first step"
+msgstr "指针在边缘停留多久后才开始第一步"
+
+#: package/contents/ui/config.ui
+msgid "How long the pointer must stay in the zone before the columns scroll"
+msgstr "指针在区域内停留多久后列开始滚动"
+
+#: package/contents/ui/config.ui
+msgid "How long the pointer must stay in the zone before the desktops scroll"
+msgstr "指针在区域内停留多久后桌面开始滚动"
+
+#: package/contents/ui/config.ui
+msgid "How long the view keeps following the fingers' momentum after release"
+msgstr "松开后视图继续跟随手指惯性多久"
+
+#: package/contents/ui/config.ui
+msgid "How strong the wallpaper blur is, 0 to 64 (about that many pixels at a quarter of the screen size, so 48 is a strong blur)"
+msgstr "壁纸模糊的强度，0 到 64（约为屏幕尺寸四分之一下的相应像素数，因此 48 是较强的模糊）"
+
+#: package/contents/ui/config.ui
+msgid "How the columns scroll sideways"
+msgstr "列如何横向滚动"
+
+#: package/contents/ui/config.ui
+msgid "How the desktops switch"
+msgstr "桌面如何切换"
+
+#: package/contents/ui/config.ui
+msgid "How the overview opens and closes"
+msgstr "概览如何打开和关闭"
+
+#: package/contents/ui/config.ui
+msgid "How windows change size"
+msgstr "窗口如何改变大小"
+
+#: package/contents/ui/config.ui
+msgid "How windows move to a new place"
+msgstr "窗口如何移动到新位置"
+
+#: package/contents/ui/config.ui
+msgid "If every column fits on screen, center them instead of aligning to the left"
+msgstr "如果所有列都能放在屏幕上，则将其居中而不是左对齐"
+
+#: package/contents/ui/config.ui
+msgid "Import niri config"
+msgstr "导入 niri 配置"
+
+#: package/contents/ui/config.ui
+msgid "In the overview, dragging this close to the top or bottom edge scrolls the desktops (niri dnd-edge-workspace-switch trigger-height)"
+msgstr "在概览中，将窗口拖到距离顶部或底部边缘这么近时会滚动桌面（niri dnd-edge-workspace-switch trigger-height）"
+
+#: package/contents/ui/config.ui
+msgid "Inactive color"
+msgstr "非活动颜色"
+
+#: package/contents/ui/config.ui
+msgid "Inactive gradient"
+msgstr "非活动渐变"
+
+#: package/contents/ui/config.ui
+msgid "Inactive title color"
+msgstr "非活动标题颜色"
+
+#: package/contents/ui/config.ui
+msgid "Increase"
+msgstr "增加"
+
+#: package/contents/ui/config.ui
+msgid "Increase downwards"
+msgstr "向下增大"
+
+#: package/contents/ui/config.ui
+msgid "Increase to fit visible columns"
+msgstr "增大以适配可见列"
+
+#: package/contents/ui/config.ui
+msgid "Increase upwards"
+msgstr "向上增大"
+
+#: package/contents/ui/config.ui
+msgid "Insert hint"
+msgstr "插入提示"
+
+#: package/contents/ui/config.ui
+msgid "Invert the swipe direction"
+msgstr "反转滑动方向"
+
+#: package/contents/ui/config.ui
+msgid "JSON rules"
+msgstr "JSON 规则"
+
+#: package/contents/ui/config.ui
+msgid "Keep above"
+msgstr "保持置顶"
+
+#: package/contents/ui/config.ui
+msgid "Keep an empty desktop above the first too"
+msgstr "也在第一个桌面上方保留一个空桌面"
+
+#: package/contents/ui/config.ui
+msgid "Keep below"
+msgstr "保持置底"
+
+#: package/contents/ui/config.ui
+msgid "Keep full-screen windows in the grid"
+msgstr "将全屏窗口保留在网格中"
+
+#: package/contents/ui/config.ui
+msgid "Keep maximized windows in the grid"
+msgstr "将最大化窗口保留在网格中"
+
+#: package/contents/ui/config.ui
+msgid "Keep the focused column in the middle of the screen (niri: always)"
+msgstr "将聚焦的列保持在屏幕中央（niri: always）"
+
+#: package/contents/ui/config.ui
+msgid "Key step"
+msgstr "按键步进"
+
+#: package/contents/ui/config.ui
+msgid "Keys set here override Shortcuts > Kiri in System Settings. An empty row uses the keys System Settings has for it (shown in grey)."
+msgstr "此处设置的按键会覆盖系统设置中“快捷键 > Kiri”的设置。空行使用系统设置中为其配置的按键（以灰色显示）。"
+
+#: package/contents/ui/config.ui
+msgid "Kiri"
+msgstr "Kiri"
+
+#: package/contents/ui/config.ui
+msgid "Kiri applies the pasted config on top of the other tabs."
+msgstr "Kiri 会将粘贴的配置应用在其他标签页之上。"
+
+#: package/contents/ui/config.ui
+msgid "Last column"
+msgstr "最后一列"
+
+#: package/contents/ui/config.ui
+msgid "Last used of same app"
+msgstr "上次使用的同一应用"
+
+#: package/contents/ui/config.ui
+msgid "Last used of same app, this desktop"
+msgstr "上次使用的同一应用，本桌面"
+
+#: package/contents/ui/config.ui
+msgid "Last used of same app, this screen"
+msgstr "上次使用的同一应用，本屏幕"
+
+#: package/contents/ui/config.ui
+msgid "Last used window"
+msgstr "上次使用的窗口"
+
+#: package/contents/ui/config.ui
+msgid "Last used, this desktop"
+msgstr "上次使用，此桌面"
+
+#: package/contents/ui/config.ui
+msgid "Last used, this screen"
+msgstr "上次使用，此屏幕"
+
+#: package/contents/ui/config.ui
+msgid "Layout"
+msgstr "布局"
+
+#: package/contents/ui/config.ui
+msgid "Layout per desktop"
+msgstr "每个桌面的布局"
+
+#: package/contents/ui/config.ui
+msgid "Layout settings that differ on a desktop"
+msgstr "在各桌面上有所不同的布局设置"
+
+#: package/contents/ui/config.ui
+msgid "Leave the stacking order to KWin"
+msgstr "将堆叠顺序交给 KWin"
+
+#: package/contents/ui/config.ui
+msgid "Left"
+msgstr "左"
+
+#: package/contents/ui/config.ui
+msgid "Length"
+msgstr "长度"
+
+#: package/contents/ui/config.ui
+msgid "Length of the strip as a share of the column side (1 = full)"
+msgstr "条带长度占列边的比例（1 = 全宽）"
+
+#: package/contents/ui/config.ui
+msgid "Like niri's `off` in the animations block: every animation ends at once"
+msgstr "类似 niri 的 animations 块中的 `off`: 所有动画立即结束"
+
+#: package/contents/ui/config.ui
+msgid "Like niri's `slowdown`: all animations take this many times as long. Below 1 they are faster. It comes on top of Plasma's animation speed"
+msgstr "类似 niri 的 `slowdown`: 所有动画的时长均乘以该倍数。小于 1 则更快。它叠加在 Plasma 的动画速度之上"
+
+#: package/contents/ui/config.ui
+msgid "Like niri's hotkey-overlay hide-not-bound: actions without a key are left out of the hotkey overlay instead of showing \"not bound\""
+msgstr "类似 niri 的 hotkey-overlay hide-not-bound: 未设置按键的操作不会出现在快捷键浮层中，而不是显示 \"未绑定\""
+
+#: package/contents/ui/config.ui
+msgid "Like niri's hotkey-overlay skip-at-startup: on, the list of important hotkeys (Meta+Shift+/) shows only once, at Kiri's first start; off, it shows every time Kiri starts. The overlay's \"Show at startup\" box changes this too"
+msgstr "类似 niri 的 hotkey-overlay skip-at-startup: 开启时，重要快捷键列表（Meta+Shift+/）只在 Kiri 首次启动时显示一次；关闭时，每次 Kiri 启动都会显示。浮层的 \"启动时显示\" 复选框也会改变此行为"
+
+#: package/contents/ui/config.ui
+msgid "Like niri's max-scroll-amount: do not focus a window that needs more scrolling than this to be fully shown, in percent of the screen width"
+msgstr "类似 niri 的 max-scroll-amount: 不要聚焦需要滚动超过此值才能完整显示的窗口，以屏幕宽度的百分比表示"
+
+#: package/contents/ui/config.ui
+msgid "Like niri's tiled-state: tell windows they are tiled, so apps with their own title bar (GTK, libadwaita) draw square corners and no shadow of their own, and Kiri's corners and ring look the same on every window. Needs the Kiri decorations effect; a window rule can set it per window"
+msgstr "类似 niri 的 tiled-state: 告知窗口它们已被平铺，这样带有自带标题栏的应用（GTK、libadwaita）会绘制直角且无自带阴影，Kiri 的圆角和焦点环在每个窗口上也保持一致。需要 Kiri 装饰效果；窗口规则可以为每个窗口单独设置"
+
+#: package/contents/ui/config.ui
+msgid "Like niri's workspaces: there is always one empty desktop at the bottom, and empty desktops are removed when you leave them. Moving a window or column down from the last desktop opens a new one"
+msgstr "类似 niri 的 workspaces: 底部始终有一个空桌面，离开空桌面时它们会被移除。从最后一个桌面将窗口或列向下移动会新建一个桌面"
+
+#: package/contents/ui/config.ui
+msgid "Like niri, Mod+middle button and dragging scrolls the view (horizontally) or switches the workspace (vertically). Turn off to give Mod+middle click back to Plasma's window actions"
+msgstr "类似 niri，Mod+中键拖动会滚动视图（水平方向）或切换工作区（垂直方向）。关闭后将 Mod+中键单击交还给 Plasma 的窗口操作"
+
+#: package/contents/ui/config.ui
+msgid "Like niri: a window dragged out of the grid goes back in at the gap closest to the cursor when you let go"
+msgstr "类似 niri: 拖出网格的窗口在松手时会回到最接近光标处的间隙"
+
+#: package/contents/ui/config.ui
+msgid "Like niri: pushing the pointer into a hot corner of the screen toggles the overview. Off turns every corner off"
+msgstr "类似 niri: 将指针推入屏幕的热角可切换概览。关闭则禁用所有热角"
+
+#: package/contents/ui/config.ui
+msgid "Like niri: the window under the mouse gets the focus, except while a Plasma popup such as the launcher is open. Kiri sets KWin's focus policy to \"Click to focus\" when installing"
+msgstr "类似 niri: 鼠标下的窗口获得焦点，但当启动器等 Plasma 弹出窗口打开时除外。Kiri 在安装时会将 KWin 的焦点策略设为 \"点击聚焦\""
+
+#: package/contents/ui/config.ui
+msgid "Like niri: tiled windows lose their title bar and frame (the focus ring is the outline). They get them back when they float or Kiri stops"
+msgstr "类似 niri: 平铺窗口会失去标题栏和边框（焦点环即为轮廓）。当它们浮动或 Kiri 停止时会恢复"
+
+#: package/contents/ui/config.ui
+msgid "Make a single column full width"
+msgstr "使单个列占满全宽"
+
+#: package/contents/ui/config.ui
+msgid "Max scroll"
+msgstr "最大滚动"
+
+#: package/contents/ui/config.ui
+msgid "Meta"
+msgstr "Meta"
+
+#: package/contents/ui/config.ui
+msgid "Minimize"
+msgstr "最小化"
+
+#: package/contents/ui/config.ui
+msgid "Mod+middle drag scrolls the view"
+msgstr "Mod+中键拖动滚动视图"
+
+#: package/contents/ui/config.ui
+msgid "Mouse wheel and button binds"
+msgstr "鼠标滚轮和按键绑定"
+
+#: package/contents/ui/config.ui
+msgid "Mouse wheel and buttons"
+msgstr "鼠标滚轮和按键"
+
+#: package/contents/ui/config.ui
+msgid "Move"
+msgstr "移动"
+
+#: package/contents/ui/config.ui
+msgid "Move column down"
+msgstr "将列向下移动"
+
+#: package/contents/ui/config.ui
+msgid "Move column left"
+msgstr "将列向左移动"
+
+#: package/contents/ui/config.ui
+msgid "Move column next"
+msgstr "将列移至下一个"
+
+#: package/contents/ui/config.ui
+msgid "Move column previous"
+msgstr "将列移至上一个"
+
+#: package/contents/ui/config.ui
+msgid "Move column right"
+msgstr "将列向右移动"
+
+#: package/contents/ui/config.ui
+#, c++-format
+msgid "Move column to named desktop {}"
+msgstr "将列移至命名桌面 {}"
+
+#: package/contents/ui/config.ui
+msgid "Move column to new above, stay here"
+msgstr "将列移至上方新桌面，留在此处"
+
+#: package/contents/ui/config.ui
+msgid "Move column to new above, stay on this one"
+msgstr "将列移至上方新桌面，留在当前桌面"
+
+#: package/contents/ui/config.ui
+msgid "Move column to new below, stay here"
+msgstr "将列移至下方新桌面，留在此处"
+
+#: package/contents/ui/config.ui
+msgid "Move column to new below, stay on this one"
+msgstr "将列移至下方新桌面，留在当前桌面"
+
+#: package/contents/ui/config.ui
+msgid "Move column to next"
+msgstr "将列移至下一个"
+
+#: package/contents/ui/config.ui
+msgid "Move column to next, stay here"
+msgstr "将列移至下一个，留在此处"
+
+#: package/contents/ui/config.ui
+msgid "Move column to next, stay on this one"
+msgstr "将列移至下一个，留在当前桌面"
+
+#: package/contents/ui/config.ui
+msgid "Move column to previous"
+msgstr "将列移至上一个"
+
+#: package/contents/ui/config.ui
+msgid "Move column to previous, stay here"
+msgstr "将列移至上一个，留在此处"
+
+#: package/contents/ui/config.ui
+msgid "Move column to previous, stay on this one"
+msgstr "将列移至上一个，留在当前桌面"
+
+#: package/contents/ui/config.ui
+#, c++-format
+msgid "Move column to {}"
+msgstr "将列移至 {}"
+
+#: package/contents/ui/config.ui
+#, c++-format
+msgid "Move column to {}, stay here"
+msgstr "将列移至 {}，留在此处"
+
+#: package/contents/ui/config.ui
+#, c++-format
+msgid "Move column to {}, stay on this one"
+msgstr "将列移至 {}，留在当前桌面"
+
+#: package/contents/ui/config.ui
+msgid "Move column up"
+msgstr "将列向上移动"
+
+#: package/contents/ui/config.ui
+msgid "Move down"
+msgstr "向下移动"
+
+#: package/contents/ui/config.ui
+#, c++-format
+msgid "Move the current desktop to position {}"
+msgstr "将当前桌面移至位置 {}"
+
+#: package/contents/ui/config.ui
+msgid "Move the mouse cursor to a window focused from the keyboard (niri: warp-mouse-to-focus)"
+msgstr "将鼠标光标移至通过键盘聚焦的窗口（niri: warp-mouse-to-focus）"
+
+#: package/contents/ui/config.ui
+msgid "Move the view just enough to show the focused column (niri: never)"
+msgstr "仅移动视图到刚好能显示聚焦列的程度（niri: never）"
+
+#: package/contents/ui/config.ui
+msgid "Move this and later columns to next"
+msgstr "将此列及后续列移至下一个"
+
+#: package/contents/ui/config.ui
+msgid "Move this and later columns to previous"
+msgstr "将此列及后续列移至上一个"
+
+#: package/contents/ui/config.ui
+#, c++-format
+msgid "Move this and later columns to {}"
+msgstr "将此列及后续列移至 {}"
+
+#: package/contents/ui/config.ui
+msgid "Move this and later to next"
+msgstr "将此及后续移至下一个"
+
+#: package/contents/ui/config.ui
+msgid "Move this and later to previous"
+msgstr "将此及后续移至上一个"
+
+#: package/contents/ui/config.ui
+#, c++-format
+msgid "Move this and later to {}"
+msgstr "将此及后续移至 {}"
+
+#: package/contents/ui/config.ui
+msgid "Move to floating layer"
+msgstr "移至浮动层"
+
+#: package/contents/ui/config.ui
+msgid "Move to tiled layer"
+msgstr "移至平铺层"
+
+#: package/contents/ui/config.ui
+msgid "Move up"
+msgstr "向上移动"
+
+#: package/contents/ui/config.ui
+msgid "Move window down"
+msgstr "将窗口向下移动"
+
+#: package/contents/ui/config.ui
+msgid "Move window left"
+msgstr "将窗口向左移动"
+
+#: package/contents/ui/config.ui
+msgid "Move window next"
+msgstr "将窗口移至下一个"
+
+#: package/contents/ui/config.ui
+msgid "Move window previous"
+msgstr "将窗口移至上一个"
+
+#: package/contents/ui/config.ui
+msgid "Move window right"
+msgstr "将窗口向右移动"
+
+#: package/contents/ui/config.ui
+#, c++-format
+msgid "Move window to named desktop {}"
+msgstr "将窗口移至命名桌面 {}"
+
+#: package/contents/ui/config.ui
+msgid "Move window to new above, stay here"
+msgstr "将窗口移至上方新桌面，留在此处"
+
+#: package/contents/ui/config.ui
+msgid "Move window to new above, stay on this one"
+msgstr "将窗口移至上方新桌面，留在当前桌面"
+
+#: package/contents/ui/config.ui
+msgid "Move window to new below, stay here"
+msgstr "将窗口移至下方新桌面，留在此处"
+
+#: package/contents/ui/config.ui
+msgid "Move window to new below, stay on this one"
+msgstr "将窗口移至下方新桌面，留在当前桌面"
+
+#: package/contents/ui/config.ui
+msgid "Move window to next"
+msgstr "将窗口移至下一个"
+
+#: package/contents/ui/config.ui
+msgid "Move window to next, stay here"
+msgstr "将窗口移至下一个，留在此处"
+
+#: package/contents/ui/config.ui
+msgid "Move window to next, stay on this one"
+msgstr "将窗口移至下一个，留在当前桌面"
+
+#: package/contents/ui/config.ui
+msgid "Move window to previous"
+msgstr "将窗口移至上一个"
+
+#: package/contents/ui/config.ui
+msgid "Move window to previous, stay here"
+msgstr "将窗口移至上一个，留在此处"
+
+#: package/contents/ui/config.ui
+msgid "Move window to previous, stay on this one"
+msgstr "将窗口移至上一个，留在当前桌面"
+
+#: package/contents/ui/config.ui
+#, c++-format
+msgid "Move window to {}"
+msgstr "将窗口移至 {}"
+
+#: package/contents/ui/config.ui
+#, c++-format
+msgid "Move window to {}, stay here"
+msgstr "将窗口移至 {}，留在此处"
+
+#: package/contents/ui/config.ui
+#, c++-format
+msgid "Move window to {}, stay on this one"
+msgstr "将窗口移至 {}，留在当前桌面"
+
+#: package/contents/ui/config.ui
+msgid "Move window up"
+msgstr "将窗口向上移动"
+
+#: package/contents/ui/config.ui
+#, c++-format
+msgid "Name this desktop with name {}"
+msgstr "用名称 {} 命名此桌面"
+
+#: package/contents/ui/config.ui
+msgid "Named desktops"
+msgstr "命名桌面"
+
+#: package/contents/ui/config.ui
+msgid "Names for shortcuts"
+msgstr "快捷方式名称"
+
+#: package/contents/ui/config.ui
+msgid "Natural scrolling"
+msgstr "自然滚动"
+
+#: package/contents/ui/config.ui
+msgid "Never"
+msgstr "从不"
+
+#: package/contents/ui/config.ui
+msgid "New columns are tabbed"
+msgstr "新列以标签页形式打开"
+
+#: package/contents/ui/config.ui
+msgid "New columns start in tabbed display (only the active window is visible)"
+msgstr "新列以标签页显示启动（仅活动窗口可见）"
+
+#: package/contents/ui/config.ui
+msgid "Next marked window"
+msgstr "下一个已标记的窗口"
+
+#: package/contents/ui/config.ui
+msgid "Next preset"
+msgstr "下一个预设"
+
+#: package/contents/ui/config.ui
+msgid "Next window"
+msgstr "下一个窗口"
+
+#: package/contents/ui/config.ui
+msgid "No scrolling while the focused column fits next to its neighbours, otherwise center it (niri: on-overflow)"
+msgstr "当聚焦列能与其相邻列并排放置时不滚动，否则将其居中（niri: on-overflow）"
+
+#: package/contents/ui/config.ui
+msgid "None"
+msgstr "无"
+
+#: package/contents/ui/config.ui
+msgid "Not in niri. Pushing the pointer against the left or right edge of the screen focuses the neighbouring column, so the view scrolls to windows that are off screen. Only at an edge no other monitor continues past, and not while a button is held, in the overview or with a full-screen window focused"
+msgstr "niri 中没有此功能。将指针抵住屏幕的左边缘或右边缘会聚焦相邻列，从而让视图滚动到屏幕外的窗口。仅在没有其他显示器延续过去的边缘处生效，且按住按键、处于概览或聚焦全屏窗口时不生效"
+
+#: package/contents/ui/config.ui
+msgid "Not in niri. When the mouse focuses a window that is at least this much visible, the view stays where it is instead of scrolling it fully into view. 0 always scrolls"
+msgstr "niri 中没有。鼠标聚焦的窗口至少有这么多可见时，视图保持不动，不再滚动到完全显示。0 表示总是滚动"
+
+#: package/contents/ui/config.ui
+msgid "Off-screen opacity"
+msgstr "屏幕外不透明度"
+
+#: package/contents/ui/config.ui
+msgid "Offset X"
+msgstr "X 偏移"
+
+#: package/contents/ui/config.ui
+msgid "Offset Y"
+msgstr "Y 偏移"
+
+#: package/contents/ui/config.ui
+msgid "On hover"
+msgstr "悬停时"
+
+#: package/contents/ui/config.ui
+msgid "One class=width per line, like firefox=66.667%"
+msgstr "每行一个 class=width，例如 firefox=66.667%"
+
+#: package/contents/ui/config.ui
+msgid "One column left"
+msgstr "向左一列"
+
+#: package/contents/ui/config.ui
+msgid "One column right"
+msgstr "向右一列"
+
+#: package/contents/ui/config.ui
+msgid "Only while holding"
+msgstr "仅在按住时"
+
+#: package/contents/ui/config.ui
+msgid "Opacity of windows that are not fully visible"
+msgstr "未完全可见的窗口的不透明度"
+
+#: package/contents/ui/config.ui
+msgid "Open"
+msgstr "打开"
+
+#: package/contents/ui/config.ui
+msgid "Open the overview with a four-finger vertical swipe"
+msgstr "四指垂直滑动打开概览"
+
+#: package/contents/ui/config.ui
+msgid "Other"
+msgstr "其他"
+
+#: package/contents/ui/config.ui
+msgid "Outer gaps"
+msgstr "外间隙"
+
+#: package/contents/ui/config.ui
+msgid "Overlay"
+msgstr "浮层"
+
+#: package/contents/ui/config.ui
+msgid "Overrides the active color with a gradient"
+msgstr "用渐变覆盖活动颜色"
+
+#: package/contents/ui/config.ui
+msgid "Overrides the color. Format: from=COLOR to=COLOR [angle=DEG]"
+msgstr "覆盖颜色。格式: from=COLOR to=COLOR [angle=DEG]"
+
+#: package/contents/ui/config.ui
+msgid "Overrides the inactive color with a gradient"
+msgstr "用渐变覆盖非活动颜色"
+
+#: package/contents/ui/config.ui
+msgid "Overrides the urgent color with a gradient"
+msgstr "用渐变覆盖紧急颜色"
+
+#: package/contents/ui/config.ui
+msgid "Overview"
+msgstr "概览"
+
+#: package/contents/ui/config.ui
+msgid "Overview opens and closes"
+msgstr "概览打开与关闭"
+
+#: package/contents/ui/config.ui
+msgid "Paints the desktop in one color instead of the wallpaper. Empty keeps the wallpaper"
+msgstr "用一种颜色取代壁纸绘制桌面。留空则保留壁纸"
+
+#: package/contents/ui/config.ui
+msgid "Paste your niri config.kdl; Kiri applies it on top of the other tabs"
+msgstr "粘贴你的 niri config.kdl；Kiri 会将其叠加到其他标签页之上"
+
+#: package/contents/ui/config.ui
+msgid "Pin to the left edge"
+msgstr "固定到左边缘"
+
+#: package/contents/ui/config.ui
+msgid "Pin to the right edge"
+msgstr "固定到右边缘"
+
+#: package/contents/ui/config.ui
+msgid "Place it inside the column"
+msgstr "将其放入列内"
+
+#: package/contents/ui/config.ui
+msgid "Position"
+msgstr "位置"
+
+#: package/contents/ui/config.ui
+msgid "Preset heights"
+msgstr "预设高度"
+
+#: package/contents/ui/config.ui
+msgid "Preset widths"
+msgstr "预设宽度"
+
+#: package/contents/ui/config.ui
+#, c++-format
+msgid "Preset {}"
+msgstr "预设 {}"
+
+#: package/contents/ui/config.ui
+msgid "Previous marked window"
+msgstr "上一个已标记的窗口"
+
+#: package/contents/ui/config.ui
+msgid "Previous preset"
+msgstr "上一个预设"
+
+#: package/contents/ui/config.ui
+msgid "Previous window"
+msgstr "上一个窗口"
+
+#: package/contents/ui/config.ui
+msgid "Previous-used window"
+msgstr "上一个使用过的窗口"
+
+#: package/contents/ui/config.ui
+msgid "Previous-used window of the same app"
+msgstr "同一应用上次使用的窗口"
+
+#: package/contents/ui/config.ui
+msgid "Previous-used window of the same app on this desktop"
+msgstr "此桌面上同一应用上次使用的窗口"
+
+#: package/contents/ui/config.ui
+msgid "Previous-used window of the same app on this screen"
+msgstr "此屏幕上同一应用上次使用的窗口"
+
+#: package/contents/ui/config.ui
+msgid "Previous-used window on this desktop"
+msgstr "此桌面上上次使用的窗口"
+
+#: package/contents/ui/config.ui
+msgid "Previous-used window on this screen"
+msgstr "此屏幕上上次使用的窗口"
+
+#: package/contents/ui/config.ui
+msgid "Re-maximize and re-fullscreen tiled windows when they are focused again"
+msgstr "平铺窗口再次聚焦时重新最大化并重新全屏"
+
+#: package/contents/ui/config.ui
+msgid "Regular expression matched against the virtual desktop names. Only matching desktops are tiled"
+msgstr "与虚拟桌面名称匹配的正则表达式。仅匹配的桌面会平铺"
+
+#: package/contents/ui/config.ui
+msgid "Remember column width per app"
+msgstr "按应用记住列宽"
+
+#: package/contents/ui/config.ui
+msgid "Remove the name of the current desktop"
+msgstr "移除当前桌面的名称"
+
+#: package/contents/ui/config.ui
+msgid "Reset"
+msgstr "重置"
+
+#: package/contents/ui/config.ui
+msgid "Resize the neighbouring column too"
+msgstr "同时调整相邻列的大小"
+
+#: package/contents/ui/config.ui
+msgid "Restore maximized and full-screen state on focus"
+msgstr "聚焦时恢复最大化和全屏状态"
+
+#: package/contents/ui/config.ui
+msgid "Right"
+msgstr "右"
+
+#: package/contents/ui/config.ui
+msgid "Ring color of a window that asks for attention"
+msgstr "请求注意的窗口的焦点环颜色"
+
+#: package/contents/ui/config.ui
+msgid "Ring color on the active screen"
+msgstr "活动屏幕上的焦点环颜色"
+
+#: package/contents/ui/config.ui
+msgid "Ring color when the screen is not active"
+msgstr "屏幕非活动时的焦点环颜色"
+
+#: package/contents/ui/config.ui
+msgid "Rounding of each tab. At 0 the tab bar is rounded like the windows"
+msgstr "每个标签页的圆角。为 0 时标签栏与窗口一样圆角"
+
+#: package/contents/ui/config.ui
+msgid "Rounds the corners of each desktop in the overview: its wallpaper and its shadow, and a full-screen window on it. In pixels of the normal view, so it shrinks with the zoom like the windows' corners; 0 keeps them square"
+msgstr "将概览中每个桌面的角变圆: 其壁纸和阴影，以及其上的全屏窗口。以正常视图的像素为单位，因此会像窗口的角一样随缩放而缩小；0 保持直角"
+
+#: package/contents/ui/config.ui
+msgid "Rounds window corners, needs the Kiri decorations effect (0 = square, like niri's default)"
+msgstr "将窗口角变圆，需要 Kiri 装饰效果（0 = 直角，与 niri 的默认相同）"
+
+#: package/contents/ui/config.ui
+msgid "Rules"
+msgstr "规则"
+
+#: package/contents/ui/config.ui
+msgid "Rules like niri's window-rule: what a window matches, and what it gets."
+msgstr "类似 niri 的 window-rule 的规则: 窗口匹配什么，以及得到什么。"
+
+#: package/contents/ui/config.ui
+msgid "Screen"
+msgstr "屏幕"
+
+#: package/contents/ui/config.ui
+msgid "Scroll"
+msgstr "滚动"
+
+#: package/contents/ui/config.ui
+msgid "Scroll at the screen edges"
+msgstr "在屏幕边缘滚动"
+
+#: package/contents/ui/config.ui
+msgid "Scroll key distance"
+msgstr "滚动按键距离"
+
+#: package/contents/ui/config.ui
+msgid "Scroll on the tab indicator switches tabs"
+msgstr "在标签指示器上滚动可切换标签页"
+
+#: package/contents/ui/config.ui
+msgid "Scroll only as needed (niri)"
+msgstr "仅在需要时滚动（niri）"
+
+#: package/contents/ui/config.ui
+msgid "Scroll only if hidden"
+msgstr "仅在被遮挡时滚动"
+
+#: package/contents/ui/config.ui
+msgid "Scroll speed at the very edge"
+msgstr "最边缘处的滚动速度"
+
+#: package/contents/ui/config.ui
+msgid "Scroll the columns with a three-finger horizontal swipe"
+msgstr "用三指水平滑动滚动列"
+
+#: package/contents/ui/config.ui
+msgid "Scrolling"
+msgstr "滚动"
+
+#: package/contents/ui/config.ui
+msgid "Search shortcuts by name or key"
+msgstr "按名称或按键搜索快捷键"
+
+#: package/contents/ui/config.ui
+msgid "Set full-screen"
+msgstr "设为全屏"
+
+#: package/contents/ui/config.ui
+msgid "Set maximized to edges"
+msgstr "设为贴边最大化"
+
+#: package/contents/ui/config.ui
+msgid "Set windowed full-screen"
+msgstr "设为窗口化全屏"
+
+#: package/contents/ui/config.ui
+msgid "Sets \"Keep Above\" on floating windows"
+msgstr "对浮动窗口设置“保持在其他窗口之上”"
+
+#: package/contents/ui/config.ui
+msgid "Sets \"Keep Below\" on tiled windows so floating ones stay on top"
+msgstr "对平铺窗口设置“保持在其他窗口之下”，使浮动窗口保持在顶层"
+
+#: package/contents/ui/config.ui
+msgid "Settings per output"
+msgstr "各输出的设置"
+
+#: package/contents/ui/config.ui
+msgid "Settings that differ on a screen"
+msgstr "在某个屏幕上不同的设置"
+
+#: package/contents/ui/config.ui
+msgid "Settle time"
+msgstr "稳定时间"
+
+#: package/contents/ui/config.ui
+msgid "Shadow"
+msgstr "阴影"
+
+#: package/contents/ui/config.ui
+msgid "Shadow of unfocused windows. Empty uses the color above"
+msgstr "未聚焦窗口的阴影。留空则使用上面的颜色"
+
+#: package/contents/ui/config.ui
+msgid "Shadows stay under tiled windows"
+msgstr "阴影保持在平铺窗口下方"
+
+#: package/contents/ui/config.ui
+msgid "Share of the screen a column grows or shrinks by with the width keys (niri: set-column-width \"+10%\")"
+msgstr "用宽度键时列增减占屏幕的比例（niri: set-column-width \"+10%\"）"
+
+#: package/contents/ui/config.ui
+msgid "Share of the screen a window grows or shrinks by with the height keys"
+msgstr "用高度键时窗口增减占屏幕的比例"
+
+#: package/contents/ui/config.ui
+msgid "Shift"
+msgstr "Shift"
+
+#: package/contents/ui/config.ui
+msgid "Shortcut"
+msgstr "快捷键"
+
+#: package/contents/ui/config.ui
+msgid "Shortcuts"
+msgstr "快捷键"
+
+#: package/contents/ui/config.ui
+msgid "Show a border around every window"
+msgstr "在每个窗口周围显示边框"
+
+#: package/contents/ui/config.ui
+msgid "Show a desktop minimap at the right edge"
+msgstr "在右侧边缘显示桌面小地图"
+
+#: package/contents/ui/config.ui
+msgid "Show a focus ring around the focused window"
+msgstr "在聚焦的窗口周围显示焦点环"
+
+#: package/contents/ui/config.ui
+msgid "Show app icons on windows"
+msgstr "在窗口上显示应用图标"
+
+#: package/contents/ui/config.ui
+msgid "Show hotkey overlay"
+msgstr "显示热键浮层"
+
+#: package/contents/ui/config.ui
+msgid "Show in the hotkey overlay (Meta+Shift+/)"
+msgstr "在热键浮层中显示（Meta+Shift+/）"
+
+#: package/contents/ui/config.ui
+msgid "Show the insert hint"
+msgstr "显示插入提示"
+
+#: package/contents/ui/config.ui
+msgid "Show the tab indicator next to tabbed columns"
+msgstr "在带标签页的列旁显示标签指示器"
+
+#: package/contents/ui/config.ui
+msgid "Shows this screen's wallpaper, blurred and enlarged to fill the screen, behind the desktops. The backdrop color then tints it when it has an alpha (#RRGGBBAA). The wallpaper is blurred once, at a quarter of the screen size, and kept while the overview is open; the cost is one small texture per screen and one blur each time the overview opens"
+msgstr "在桌面后方显示此屏幕的壁纸，模糊并放大以填满屏幕。当背景底色带有 alpha（#RRGGBBAA）时，它会为其着色。壁纸只在屏幕四分之一大小处模糊一次，并在概览打开期间保留；代价是每个屏幕一张小纹理，以及每次打开概览时的一次模糊"
+
+#: package/contents/ui/config.ui
+msgid "Shows where a dragged window will land"
+msgstr "显示拖动的窗口将落在何处"
+
+#: package/contents/ui/config.ui
+msgid "Shrink the windows so the indicator fits inside the column"
+msgstr "缩小窗口，使指示器能放入列内"
+
+#: package/contents/ui/config.ui
+msgid "Side delay"
+msgstr "边缘延迟"
+
+#: package/contents/ui/config.ui
+msgid "Side max speed"
+msgstr "边缘最大速度"
+
+#: package/contents/ui/config.ui
+msgid "Side of the column where the indicator is drawn"
+msgstr "指示器绘制在列的一侧"
+
+#: package/contents/ui/config.ui
+msgid "Side of the column where the tab bar sits. On the left the tabs share the column's height and their titles read upwards"
+msgstr "标签栏位于列的一侧。在左侧时，标签页共享列的高度，其标题向上阅读"
+
+#: package/contents/ui/config.ui
+msgid "Side width"
+msgstr "边缘宽度"
+
+#: package/contents/ui/config.ui
+msgid "Simple rules"
+msgstr "简单规则"
+
+#: package/contents/ui/config.ui
+msgid "Sizes for the \"Height: preset N\" keys"
+msgstr "用于“Height: preset N”键的尺寸"
+
+#: package/contents/ui/config.ui
+msgid "Sizes for the \"Width: preset N\" keys"
+msgstr "用于“Width: preset N”键的尺寸"
+
+#: package/contents/ui/config.ui
+msgid "Slide the wallpaper with the desktops"
+msgstr "壁纸随桌面一起滑动"
+
+#: package/contents/ui/config.ui
+msgid "Slow down by"
+msgstr "减速倍数"
+
+#: package/contents/ui/config.ui
+msgid "Softness"
+msgstr "柔和度"
+
+#: package/contents/ui/config.ui
+msgid "Space between the tabs of the indicator"
+msgstr "指示器标签页之间的间距"
+
+#: package/contents/ui/config.ui
+msgid "Spread"
+msgstr "扩散"
+
+#: package/contents/ui/config.ui
+msgid "Squeeze left column"
+msgstr "压缩左侧列"
+
+#: package/contents/ui/config.ui
+msgid "Squeeze left column onto screen"
+msgstr "将左侧列压缩到屏幕内"
+
+#: package/contents/ui/config.ui
+msgid "Squeeze right column"
+msgstr "压缩右侧列"
+
+#: package/contents/ui/config.ui
+msgid "Squeeze right column onto screen"
+msgstr "将右侧列压缩到屏幕内"
+
+#: package/contents/ui/config.ui
+msgid "Stacking order"
+msgstr "堆叠顺序"
+
+#: package/contents/ui/config.ui
+msgid "Step when making a window taller or shorter with the up/down resize keys"
+msgstr "用向上/向下调整大小键使窗口变高或变矮时的步进"
+
+#: package/contents/ui/config.ui
+msgid "Style"
+msgstr "样式"
+
+#: package/contents/ui/config.ui
+msgid "Swap window left"
+msgstr "向左交换窗口"
+
+#: package/contents/ui/config.ui
+msgid "Swap window left, keep focus"
+msgstr "向左交换窗口，保持焦点"
+
+#: package/contents/ui/config.ui
+msgid "Swap window left, keep the focus in place"
+msgstr "向左交换窗口，保持焦点不动"
+
+#: package/contents/ui/config.ui
+msgid "Swap window right"
+msgstr "向右交换窗口"
+
+#: package/contents/ui/config.ui
+msgid "Swap window right, keep focus"
+msgstr "向右交换窗口，保持焦点"
+
+#: package/contents/ui/config.ui
+msgid "Swap window right, keep the focus in place"
+msgstr "向右交换窗口，保持焦点不动"
+
+#: package/contents/ui/config.ui
+msgid "Swipe distance"
+msgstr "滑动距离"
+
+#: package/contents/ui/config.ui
+msgid "Swipe threshold"
+msgstr "滑动阈值"
+
+#: package/contents/ui/config.ui
+msgid "Switch between floating and tiled"
+msgstr "在浮动和平铺之间切换"
+
+#: package/contents/ui/config.ui
+msgid "Switch desktops with a three-finger vertical swipe"
+msgstr "用三指垂直滑动切换桌面"
+
+#: package/contents/ui/config.ui
+msgid "Switching to the desktop you are on goes back to the previous one (niri: workspace-auto-back-and-forth)"
+msgstr "切换到当前所在桌面时会返回上一个桌面（niri: workspace-auto-back-and-forth）"
+
+#: package/contents/ui/config.ui
+msgid "Tab bar attached to the window"
+msgstr "标签栏附着于窗口"
+
+#: package/contents/ui/config.ui
+msgid "Tab bar colors"
+msgstr "标签栏颜色"
+
+#: package/contents/ui/config.ui
+msgid "Tab bar height"
+msgstr "标签栏高度"
+
+#: package/contents/ui/config.ui
+msgid "Tab bar position"
+msgstr "标签栏位置"
+
+#: package/contents/ui/config.ui
+msgid "Tab bar with titles"
+msgstr "带标题的标签栏"
+
+#: package/contents/ui/config.ui
+msgid "Tab indicator"
+msgstr "标签指示器"
+
+#: package/contents/ui/config.ui
+msgid "Tell tiled windows they are tiled (square corners, no app shadows)"
+msgstr "告知平铺窗口它们已被平铺（直角，无应用阴影）"
+
+#: package/contents/ui/config.ui
+msgid "The active color follows the accent color chosen in System Settings. A gradient below still wins"
+msgstr "活动颜色跟随系统设置中选择的强调色。下方的渐变仍然优先"
+
+#: package/contents/ui/config.ui
+msgid "The app's icon at the bottom of every window in the overview"
+msgstr "在概览中每个窗口底部显示应用图标"
+
+#: package/contents/ui/config.ui
+msgid "The color follows the accent color chosen in System Settings, keeping the transparency set below. A gradient below still wins"
+msgstr "颜色跟随系统设置中选择的强调色，并保留下方设置的透明度。下方的渐变仍然优先"
+
+#: package/contents/ui/config.ui
+msgid "The gesture binds below also work with three or more fingers on a touchscreen: the view follows the fingers one to one. niri has no such swipes, so this is off by default; touches of three fingers then no longer reach the windows"
+msgstr "下方的手势绑定也可在触摸屏上用三指或更多手指使用: 视图与手指一比一跟随。niri 没有这类滑动手势，所以默认关闭；开启后三指触摸不再传给窗口"
+
+#: package/contents/ui/config.ui
+msgid "The names the \"Desktop: focus named N\" shortcuts go to, Nth name for N (a JSON list). The niri import fills it"
+msgstr "“Desktop: focus named N”快捷键所跳转的名称，N 对应第 N 个名称（一个 JSON 列表）。niri 导入会填充它"
+
+#: package/contents/ui/config.ui
+msgid "The window's title at the bottom of every window in the overview: never, only on the window under the pointer, or on every window"
+msgstr "在概览中每个窗口底部显示窗口标题: 从不、仅指针下的窗口，或所有窗口"
+
+#: package/contents/ui/config.ui
+msgid "They stay in their column and fill the screen; you can scroll past them"
+msgstr "它们留在各自的列中并填满屏幕；你可以滚动越过它们"
+
+#: package/contents/ui/config.ui
+msgid "They stay in their column and fill the work area; they stay maximized when focus moves away"
+msgstr "它们留在各自的列中并填满工作区；焦点移开时仍保持最大化"
+
+#: package/contents/ui/config.ui
+msgid "Thickness"
+msgstr "厚度"
+
+#: package/contents/ui/config.ui
+msgid "Thickness of the border"
+msgstr "边框厚度"
+
+#: package/contents/ui/config.ui
+msgid "Thickness of the indicator strip"
+msgstr "指示条厚度"
+
+#: package/contents/ui/config.ui
+msgid "Thickness of the ring"
+msgstr "焦点环厚度"
+
+#: package/contents/ui/config.ui
+msgid "Thin strip"
+msgstr "细条"
+
+#: package/contents/ui/config.ui
+msgid "Three-finger swipe up/down changes the virtual desktop"
+msgstr "三指向上/向下滑动可更改虚拟桌面"
+
+#: package/contents/ui/config.ui
+msgid "Tile a window where it is dropped"
+msgstr "将窗口平铺到其放置的位置"
+
+#: package/contents/ui/config.ui
+msgid "Tile to the full width"
+msgstr "平铺到全宽"
+
+#: package/contents/ui/config.ui
+msgid "Tile to the left half"
+msgstr "平铺到左半"
+
+#: package/contents/ui/config.ui
+msgid "Tile to the right half"
+msgstr "平铺到右半"
+
+#: package/contents/ui/config.ui
+msgid "Tiled desktops"
+msgstr "平铺的桌面"
+
+#: package/contents/ui/config.ui
+msgid "Tiled windows"
+msgstr "平铺的窗口"
+
+#: package/contents/ui/config.ui
+msgid "Time between further steps while the pointer stays at the edge"
+msgstr "指针停留在边缘时后续步进之间的时间"
+
+#: package/contents/ui/config.ui
+msgid "Title of the shown window on the tab bar. Empty uses Plasma's text color"
+msgstr "标签栏上显示的窗口标题。留空则使用 Plasma 的文本颜色"
+
+#: package/contents/ui/config.ui
+msgid "Titles of the other windows on the tab bar. Empty uses Plasma's text color"
+msgstr "标签栏上其他窗口的标题。留空则使用 Plasma 的文本颜色"
+
+#: package/contents/ui/config.ui
+msgid "To end"
+msgstr "到末尾"
+
+#: package/contents/ui/config.ui
+msgid "To start"
+msgstr "到开头"
+
+#: package/contents/ui/config.ui
+msgid "Toggle"
+msgstr "切换"
+
+#: package/contents/ui/config.ui
+msgid "Toggle floating"
+msgstr "切换浮动"
+
+#: package/contents/ui/config.ui
+msgid "Toggle full-screen"
+msgstr "切换全屏"
+
+#: package/contents/ui/config.ui
+msgid "Toggle mark"
+msgstr "切换标记"
+
+#: package/contents/ui/config.ui
+msgid "Toggle maximized"
+msgstr "切换最大化"
+
+#: package/contents/ui/config.ui
+msgid "Toggle maximized to edges"
+msgstr "切换贴边最大化"
+
+#: package/contents/ui/config.ui
+msgid "Toggle rule opacity"
+msgstr "切换规则不透明度"
+
+#: package/contents/ui/config.ui
+msgid "Toggle settings"
+msgstr "切换设置"
+
+#: package/contents/ui/config.ui
+msgid "Toggle tabbed"
+msgstr "切换标签页模式"
+
+#: package/contents/ui/config.ui
+msgid "Toggle windowed full-screen"
+msgstr "切换窗口化全屏"
+
+#: package/contents/ui/config.ui
+msgid "Top"
+msgstr "顶部"
+
+#: package/contents/ui/config.ui
+msgid "Top window"
+msgstr "顶部窗口"
+
+#: package/contents/ui/config.ui
+msgid "Top-left corner"
+msgstr "左上角"
+
+#: package/contents/ui/config.ui
+msgid "Top-right corner"
+msgstr "右上角"
+
+#: package/contents/ui/config.ui
+msgid "Top/bottom delay"
+msgstr "顶部/底部延迟"
+
+#: package/contents/ui/config.ui
+msgid "Top/bottom height"
+msgstr "顶部/底部高度"
+
+#: package/contents/ui/config.ui
+msgid "Top/bottom max speed"
+msgstr "顶部/底部最大速度"
+
+#: package/contents/ui/config.ui
+msgid "Touchpad"
+msgstr "触摸板"
+
+#: package/contents/ui/config.ui
+msgid "Touchpad gesture binds"
+msgstr "触摸板手势绑定"
+
+#: package/contents/ui/config.ui
+msgid "Turn off all animations"
+msgstr "关闭所有动画"
+
+#: package/contents/ui/config.ui
+msgid "Unset full-screen"
+msgstr "取消全屏"
+
+#: package/contents/ui/config.ui
+msgid "Unset maximized to edges"
+msgstr "取消边缘最大化"
+
+#: package/contents/ui/config.ui
+msgid "Unset windowed full-screen"
+msgstr "取消窗口化全屏"
+
+#: package/contents/ui/config.ui
+msgid "Untile"
+msgstr "取消平铺"
+
+#: package/contents/ui/config.ui
+msgid "Urgent color"
+msgstr "紧急颜色"
+
+#: package/contents/ui/config.ui
+msgid "Urgent gradient"
+msgstr "紧急渐变"
+
+#: package/contents/ui/config.ui
+msgid "Use the Plasma accent color"
+msgstr "使用 Plasma 强调色"
+
+#: package/contents/ui/config.ui
+msgid "Use the gestures on a touchscreen too"
+msgstr "在触摸屏上也使用手势"
+
+#: package/contents/ui/config.ui
+msgid "Use this niri config"
+msgstr "使用此 niri 配置"
+
+#: package/contents/ui/config.ui
+msgid "Vertical gap between windows in a column"
+msgstr "同一列中窗口之间的垂直间隙"
+
+#: package/contents/ui/config.ui
+msgid "Vertical shift of the shadow"
+msgstr "阴影的垂直偏移"
+
+#: package/contents/ui/config.ui
+msgid "View and desktops"
+msgstr "视图与桌面"
+
+#: package/contents/ui/config.ui
+msgid "View scrolls"
+msgstr "视图滚动"
+
+#: package/contents/ui/config.ui
+msgid "Wait this long before the other columns close the gap, so the closing animation can finish"
+msgstr "等待此时长后其他列才合拢间隙，以便关闭动画能够完成"
+
+#: package/contents/ui/config.ui
+msgid "Wallpaper blur radius"
+msgstr "壁纸模糊半径"
+
+#: package/contents/ui/config.ui
+msgid "When dragging a column's edge, inversely resize the column on the other side"
+msgstr "拖动列的边缘时，反向调整另一侧列的大小"
+
+#: package/contents/ui/config.ui
+msgid "When off, the pasted text is kept but not used"
+msgstr "关闭时，粘贴的文本会保留但不使用"
+
+#: package/contents/ui/config.ui
+msgid "When off, the wallpaper stays still and only the windows slide while the desktops switch"
+msgstr "关闭时，切换桌面期间壁纸保持不动，只有窗口滑动"
+
+#: package/contents/ui/config.ui
+msgid "When on, an app's column reopens at the width it was closed with, including a column expanded with Meta+F. A window rule's width or maximized setting takes precedence"
+msgstr "开启后，应用的列会以关闭时的宽度重新打开，包括用 Meta+F 展开的列。窗口规则中的 width 或 maximized 设置优先。"
+
+#: package/contents/ui/config.ui
+msgid "Width"
+msgstr "宽度"
+
+#: package/contents/ui/config.ui
+msgid "Width of new columns, like 50% or 800px. Empty keeps the window's own width"
+msgstr "新列的宽度，例如 50% 或 800px。留空则保持窗口自身宽度"
+
+#: package/contents/ui/config.ui
+msgid "Widths to set"
+msgstr "要设置的宽度"
+
+#: package/contents/ui/config.ui
+msgid "Widths used when cycling the column width. Comma-separated, units: px and %"
+msgstr "循环切换列宽时使用的宽度。以逗号分隔，单位: px 和 %"
+
+#: package/contents/ui/config.ui
+msgid "Window"
+msgstr "窗口"
+
+#: package/contents/ui/config.ui
+msgid "Window Rules"
+msgstr "窗口规则"
+
+#: package/contents/ui/config.ui
+msgid "Window classes can be regular expressions. To find a window's class, run: qdbus6 org.kde.KWin /KWin org.kde.KWin.queryWindowInfo and click the window"
+msgstr "窗口类可以是正则表达式。要查看某个窗口的类名，请运行: qdbus6 org.kde.KWin /KWin org.kde.KWin.queryWindowInfo，然后点击该窗口。"
+
+#: package/contents/ui/config.ui
+msgid "Window classes that are always tiled, even if Kiri would float them. One per line"
+msgstr "始终平铺的窗口类，即使 Kiri 会让其浮动也是如此。每行一个"
+
+#: package/contents/ui/config.ui
+msgid "Window classes that are never tiled. One per line, regular expressions are allowed"
+msgstr "从不平铺的窗口类。每行一个，允许使用正则表达式"
+
+#: package/contents/ui/config.ui
+msgid "Window closes"
+msgstr "窗口关闭"
+
+#: package/contents/ui/config.ui
+msgid "Window down"
+msgstr "窗口向下"
+
+#: package/contents/ui/config.ui
+msgid "Window down or column left"
+msgstr "窗口向下或列向左"
+
+#: package/contents/ui/config.ui
+msgid "Window down or column right"
+msgstr "窗口向下或列向右"
+
+#: package/contents/ui/config.ui
+msgid "Window down or to desktop below"
+msgstr "窗口向下或切换至下方桌面"
+
+#: package/contents/ui/config.ui
+msgid "Window down or top"
+msgstr "窗口向下或顶部"
+
+#: package/contents/ui/config.ui
+msgid "Window down, keep focus"
+msgstr "窗口向下，保持聚焦"
+
+#: package/contents/ui/config.ui
+msgid "Window down, keep the focus in place"
+msgstr "窗口向下，将焦点保持在原位"
+
+#: package/contents/ui/config.ui
+msgid "Window height"
+msgstr "窗口高度"
+
+#: package/contents/ui/config.ui
+msgid "Window left"
+msgstr "窗口向左"
+
+#: package/contents/ui/config.ui
+msgid "Window opens"
+msgstr "窗口打开"
+
+#: package/contents/ui/config.ui
+msgid "Window or desktop down"
+msgstr "窗口或桌面向下"
+
+#: package/contents/ui/config.ui
+msgid "Window or desktop up"
+msgstr "窗口或桌面向上"
+
+#: package/contents/ui/config.ui
+msgid "Window right"
+msgstr "窗口向右"
+
+#: package/contents/ui/config.ui
+msgid "Window rules like niri's window-rule"
+msgstr "类似 niri 的 window-rule 的窗口规则"
+
+#: package/contents/ui/config.ui
+msgid "Window state"
+msgstr "窗口状态"
+
+#: package/contents/ui/config.ui
+msgid "Window titles"
+msgstr "窗口标题"
+
+#: package/contents/ui/config.ui
+#, c++-format
+msgid "Window to column {}"
+msgstr "窗口移至列 {}"
+
+#: package/contents/ui/config.ui
+msgid "Window to end"
+msgstr "窗口移至末尾"
+
+#: package/contents/ui/config.ui
+msgid "Window to next position"
+msgstr "窗口移至下一位置"
+
+#: package/contents/ui/config.ui
+msgid "Window to previous position"
+msgstr "窗口移至上一位置"
+
+#: package/contents/ui/config.ui
+msgid "Window to start"
+msgstr "窗口移至开头"
+
+#: package/contents/ui/config.ui
+msgid "Window up"
+msgstr "窗口向上"
+
+#: package/contents/ui/config.ui
+msgid "Window up or bottom"
+msgstr "窗口向上或底部"
+
+#: package/contents/ui/config.ui
+msgid "Window up or column left"
+msgstr "窗口向上或列向左"
+
+#: package/contents/ui/config.ui
+msgid "Window up or column right"
+msgstr "窗口向上或列向右"
+
+#: package/contents/ui/config.ui
+msgid "Window up or to desktop above"
+msgstr "窗口向上或切换至上方桌面"
+
+#: package/contents/ui/config.ui
+msgid "Window up, keep focus"
+msgstr "窗口向上，保持聚焦"
+
+#: package/contents/ui/config.ui
+msgid "Window up, keep the focus in place"
+msgstr "窗口向上，将焦点保持在原位"
+
+#: package/contents/ui/config.ui
+#, c++-format
+msgid "Window {} in column"
+msgstr "列中的窗口 {}"
+
+#: package/contents/ui/config.ui
+msgid "Windows"
+msgstr "窗口"
+
+#: package/contents/ui/config.ui
+msgid "Windows move"
+msgstr "窗口移动"
+
+#: package/contents/ui/config.ui
+msgid "Windows resize"
+msgstr "窗口调整大小"
+
+#: package/contents/ui/config.ui
+msgid "With dynamic desktops: also keep an empty desktop above the first one (niri: empty-workspace-above-first)"
+msgstr "使用动态桌面时: 还在第一个桌面上方保留一个空桌面 (niri: empty-workspace-above-first)"
+
+#: package/contents/ui/config.ui
+msgid "Zoom"
+msgstr "缩放"
+
+#: package/contents/ui/config.ui
+msgid "also windowed full-screen"
+msgstr "还包括窗口化全屏"
+
+#: package/contents/ui/config.ui
+msgid "focus ring color"
+msgstr "焦点环颜色"
+
+#: package/contents/ui/config.ui
+msgid "niri's default corner. niri turns it off when other corners are named and top-left is not"
+msgstr "niri 的默认圆角。当指定了其他圆角且未指定左上角时，niri 会将其关闭"
+
+#: package/contents/ui/config.ui
+msgid "niri's focus-workspace \"name\""
+msgstr "niri 的 focus-workspace \"name\""
+
+#: package/contents/ui/config.ui
+msgid "niri's move-column-to-workspace \"name\""
+msgstr "niri 的 move-column-to-workspace \"name\""
+
+#: package/contents/ui/config.ui
+msgid "niri's move-window-to-workspace \"name\""
+msgstr "niri 的 move-window-to-workspace \"name\""
+
+#: package/contents/ui/config.ui
+msgid "niri's move-workspace-to-index"
+msgstr "niri 的 move-workspace-to-index"
+
+#: package/contents/ui/config.ui
+msgid "niri's set-workspace-name"
+msgstr "niri 的 set-workspace-name"
+
+#: package/contents/ui/config.ui
+msgid "niri's unset-workspace-name"
+msgstr "niri 的 unset-workspace-name"
+
+#: package/contents/ui/config.ui
+msgid "same as color"
+msgstr "与颜色相同"
+
+#: package/contents/ui/config.ui
+msgid "the \"Heights to set\" list in Kiri's Layout settings"
+msgstr "Kiri 布局设置中的“要设置的高度”列表"
+
+#: package/contents/ui/config.ui
+msgid "the \"Widths to set\" list in Kiri's Layout settings"
+msgstr "Kiri 布局设置中的“要设置的宽度”列表"
+
+#: package/contents/ui/config.ui
+msgid "wallpaper"
+msgstr "壁纸"
+
+#: package/contents/ui/config.ui
+msgid "window's own width"
+msgstr "窗口自身宽度"
+
+#. i18n: a notification; the name in the text is the setting of the same name in Kiri's settings, translate it the same way
+#: package/contents/ui/main.qml:1198
+msgid "Your Tiled Desktops regex is malformed, please review your Kiri configuration"
+msgstr "你的平铺桌面正则表达式格式有误，请检查你的 Kiri 配置"
+
+#. i18n: a notification; the name in the text is the setting of the same name in Kiri's settings, translate it the same way
+#: package/contents/ui/main.qml:1209
+msgid "Your Window Rules JSON is malformed, please review your Kiri configuration"
+msgstr "你的窗口规则 JSON 格式有误，请检查你的 Kiri 配置"
+
+#. i18n: a notification; the name in the text is the setting of the same name in Kiri's settings, translate it the same way
+#: package/contents/ui/main.qml:1220
+msgid "Your preset widths are malformed, please review your Kiri configuration"
+msgstr "你的预设宽度格式有误，请检查你的 Kiri 配置"
+
+#: src/lib/hotkeyOverlay/hotkeyOverlay.ts:25
+msgid "Show Important Hotkeys"
+msgstr "显示重要快捷键"
+
+#: src/lib/hotkeyOverlay/hotkeyOverlay.ts:26
+msgid "Close Focused Window"
+msgstr "关闭聚焦的窗口"
+
+#: src/lib/hotkeyOverlay/hotkeyOverlay.ts:27
+msgid "Focus Column to the Left"
+msgstr "聚焦左侧列"
+
+#: src/lib/hotkeyOverlay/hotkeyOverlay.ts:28
+msgid "Focus Column to the Right"
+msgstr "聚焦右侧列"
+
+#: src/lib/hotkeyOverlay/hotkeyOverlay.ts:29
+msgid "Move Column Left"
+msgstr "向左移动列"
+
+#: src/lib/hotkeyOverlay/hotkeyOverlay.ts:30
+msgid "Move Column Right"
+msgstr "向右移动列"
+
+#: src/lib/hotkeyOverlay/hotkeyOverlay.ts:31
+msgid "Switch Desktop Down"
+msgstr "切换到下方桌面"
+
+#: src/lib/hotkeyOverlay/hotkeyOverlay.ts:32
+msgid "Switch Desktop Up"
+msgstr "切换到上方桌面"
+
+#: src/lib/hotkeyOverlay/hotkeyOverlay.ts:33
+msgid "Move Column to Desktop Down"
+msgstr "将列移至下方桌面"
+
+#: src/lib/hotkeyOverlay/hotkeyOverlay.ts:34
+msgid "Move Column to Desktop Up"
+msgstr "将列移至上方桌面"
+
+#: src/lib/hotkeyOverlay/hotkeyOverlay.ts:35
+msgid "Switch Preset Column Widths"
+msgstr "切换预设列宽"
+
+#: src/lib/hotkeyOverlay/hotkeyOverlay.ts:36
+msgid "Maximize Column"
+msgstr "最大化列"
+
+#: src/lib/hotkeyOverlay/hotkeyOverlay.ts:37
+msgid "Consume or Expel Window Left"
+msgstr "向左合并或移出窗口"
+
+#: src/lib/hotkeyOverlay/hotkeyOverlay.ts:38
+msgid "Consume or Expel Window Right"
+msgstr "向右合并或移出窗口"
+
+#: src/lib/hotkeyOverlay/hotkeyOverlay.ts:39
+msgid "Move Window Between Floating and Tiling"
+msgstr "在浮动与平铺之间移动窗口"
+
+#: src/lib/hotkeyOverlay/hotkeyOverlay.ts:40
+msgid "Switch Focus Between Floating and Tiling"
+msgstr "在浮动与平铺之间切换焦点"
+
+#: src/lib/hotkeyOverlay/hotkeyOverlay.ts:41
+msgid "Open the Overview"
+msgstr "打开概览"
+
+#: src/lib/hotkeyOverlay/hotkeyOverlay.ts:185
+msgctxt "The title of a program's key in the hotkey overlay, like niri's \"Spawn\"; %1 is the name of the program"
+msgid "Spawn %1"
+msgstr "启动 %1"
+
+#: src/lib/keyBindings/definition.ts:7
+msgid "Window: toggle floating"
+msgstr "窗口: 切换浮动"
+
+#: src/lib/keyBindings/definition.ts:13
+msgid "Kiri internal: insert hint of a gesture (consume left, don't bind)"
+msgstr "Kiri 内部: 插入手势提示（向左消耗，不绑定）"
+
+#: src/lib/keyBindings/definition.ts:18
+msgid "Kiri internal: insert hint of a gesture (consume right, don't bind)"
+msgstr "Kiri 内部: 插入手势提示（向右消耗，不绑定）"
+
+#: src/lib/keyBindings/definition.ts:23
+msgid "Kiri internal: insert hint of a gesture (move up, don't bind)"
+msgstr "Kiri 内部: 插入手势提示（向上移动，不绑定）"
+
+#: src/lib/keyBindings/definition.ts:28
+msgid "Kiri internal: insert hint of a gesture (move down, don't bind)"
+msgstr "Kiri 内部: 插入手势提示（向下移动，不绑定）"
+
+#: src/lib/keyBindings/definition.ts:33
+msgid "Kiri internal: insert hint of a gesture (clear, don't bind)"
+msgstr "Kiri 内部: 插入手势提示（清除，不绑定）"
+
+#: src/lib/keyBindings/definition.ts:38
+msgid "Kiri internal: toggle floating while dragging (don't bind)"
+msgstr "Kiri 内部: 拖动时切换浮动（不绑定）"
+
+#: src/lib/keyBindings/definition.ts:43
+msgid "Kiri internal: a click on an output focuses it (don't bind)"
+msgstr "Kiri 内部: 点击显示器会使其获得焦点（不绑定）"
+
+#: src/lib/keyBindings/definition.ts:48
+msgid "Kiri internal: pointer drag of the view (don't bind)"
+msgstr "Kiri 内部: 指针拖动视图（不绑定）"
+
+#: src/lib/keyBindings/definition.ts:53
+msgid "Focus: switch between floating and tiled"
+msgstr "聚焦: 在浮动与平铺之间切换"
+
+#: src/lib/keyBindings/definition.ts:59
+msgid "Focus: column left"
+msgstr "聚焦: 列向左"
+
+#: src/lib/keyBindings/definition.ts:65
+msgid "Focus: column right"
+msgstr "聚焦: 列向右"
+
+#: src/lib/keyBindings/definition.ts:71
+msgid "Focus: window up"
+msgstr "聚焦: 窗口向上"
+
+#: src/lib/keyBindings/definition.ts:77
+msgid "Focus: window down"
+msgstr "聚焦: 窗口向下"
+
+#: src/lib/keyBindings/definition.ts:83
+msgid "Focus: next window"
+msgstr "聚焦: 下一个窗口"
+
+#: src/lib/keyBindings/definition.ts:88
+msgid "Focus: previous window"
+msgstr "聚焦: 上一个窗口"
+
+#: src/lib/keyBindings/definition.ts:93
+msgid "Focus: first column"
+msgstr "聚焦: 第一列"
+
+#: src/lib/keyBindings/definition.ts:99
+msgid "Focus: last column"
+msgstr "聚焦: 最后一列"
+
+#: src/lib/keyBindings/definition.ts:105
+msgid "Focus: column right or first"
+msgstr "聚焦: 右列或第一列"
+
+#: src/lib/keyBindings/definition.ts:110
+msgid "Focus: column left or last"
+msgstr "聚焦: 左列或最后一列"
+
+#: src/lib/keyBindings/definition.ts:115
+msgid "Focus: window down or column left"
+msgstr "聚焦: 下方窗口或左列"
+
+#: src/lib/keyBindings/definition.ts:120
+msgid "Focus: window down or column right"
+msgstr "聚焦: 下方窗口或右列"
+
+#: src/lib/keyBindings/definition.ts:125
+msgid "Focus: window up or column left"
+msgstr "聚焦: 上方窗口或左列"
+
+#: src/lib/keyBindings/definition.ts:130
+msgid "Focus: window up or column right"
+msgstr "聚焦: 上方窗口或右列"
+
+#: src/lib/keyBindings/definition.ts:135
+msgid "Focus: top window"
+msgstr "聚焦: 顶部窗口"
+
+#: src/lib/keyBindings/definition.ts:140
+msgid "Focus: bottom window"
+msgstr "聚焦: 底部窗口"
+
+#: src/lib/keyBindings/definition.ts:145
+msgid "Focus: window down or top"
+msgstr "聚焦: 下方窗口或顶部"
+
+#: src/lib/keyBindings/definition.ts:150
+msgid "Focus: window up or bottom"
+msgstr "聚焦: 上方窗口或底部"
+
+#: src/lib/keyBindings/definition.ts:155
+msgid "Focus: window or desktop down"
+msgstr "聚焦: 下方窗口或桌面"
+
+#: src/lib/keyBindings/definition.ts:160
+msgid "Focus: window or desktop up"
+msgstr "聚焦: 上方窗口或桌面"
+
+#: src/lib/keyBindings/definition.ts:165
+msgid "Focus: previous-used window"
+msgstr "聚焦: 上次使用的窗口"
+
+#: src/lib/keyBindings/definition.ts:170
+msgid "Focus: previous-used window on this desktop"
+msgstr "聚焦: 此桌面上次使用的窗口"
+
+#: src/lib/keyBindings/definition.ts:175
+msgid "Focus: previous-used window on this screen"
+msgstr "聚焦: 此屏幕上上次使用的窗口"
+
+#: src/lib/keyBindings/definition.ts:180
+msgid "Focus: previous-used window of the same app"
+msgstr "聚焦: 同一应用上次使用的窗口"
+
+#: src/lib/keyBindings/definition.ts:185
+msgid "Focus: previous-used window of the same app on this desktop"
+msgstr "聚焦: 同一应用在此桌面上次使用的窗口"
+
+#: src/lib/keyBindings/definition.ts:190
+msgid "Focus: previous-used window of the same app on this screen"
+msgstr "聚焦: 同一应用在此屏幕上上次使用的窗口"
+
+#: src/lib/keyBindings/definition.ts:195
+msgid "Window: toggle mark"
+msgstr "窗口: 切换标记"
+
+#: src/lib/keyBindings/definition.ts:200
+msgid "Focus: next marked window"
+msgstr "焦点: 下一个已标记的窗口"
+
+#: src/lib/keyBindings/definition.ts:205
+msgid "Focus: previous marked window"
+msgstr "焦点: 上一个已标记的窗口"
+
+#: src/lib/keyBindings/definition.ts:210
+msgid "Focus: floating windows"
+msgstr "聚焦: 浮动窗口"
+
+#: src/lib/keyBindings/definition.ts:215
+msgid "Focus: tiled windows"
+msgstr "聚焦: 平铺窗口"
+
+#: src/lib/keyBindings/definition.ts:220
+msgid "Move: window left"
+msgstr "移动: 窗口左移"
+
+#: src/lib/keyBindings/definition.ts:225
+msgid "Move: window right"
+msgstr "移动: 窗口右移"
+
+#: src/lib/keyBindings/definition.ts:230
+msgid "Move: consume or expel window left"
+msgstr "移动: 向左吸收或排出窗口"
+
+#: src/lib/keyBindings/definition.ts:236
+msgid "Move: consume or expel window right"
+msgstr "移动: 向右吸收或排出窗口"
+
+#: src/lib/keyBindings/definition.ts:242
+msgid "Move: consume window into column"
+msgstr "移动: 将窗口吸收进列"
+
+#: src/lib/keyBindings/definition.ts:248
+msgid "Move: expel window from column"
+msgstr "移动: 将窗口从列中排出"
+
+#: src/lib/keyBindings/definition.ts:254
+msgid "Move: window up"
+msgstr "移动: 窗口上移"
+
+#: src/lib/keyBindings/definition.ts:260
+msgid "Move: window down"
+msgstr "移动: 窗口下移"
+
+#: src/lib/keyBindings/definition.ts:266
+msgid "Move: window up, keep the focus in place"
+msgstr "移动: 窗口上移, 焦点保持不动"
+
+#: src/lib/keyBindings/definition.ts:271
+msgid "Move: window down, keep the focus in place"
+msgstr "移动: 窗口下移, 焦点保持不动"
+
+#: src/lib/keyBindings/definition.ts:276
+msgid "Move: window down or to desktop below"
+msgstr "移动: 窗口下移或移至下方桌面"
+
+#: src/lib/keyBindings/definition.ts:281
+msgid "Move: window up or to desktop above"
+msgstr "移动: 窗口上移或移至上方桌面"
+
+#: src/lib/keyBindings/definition.ts:286
+msgid "Move: swap window left"
+msgstr "移动: 向左交换窗口"
+
+#: src/lib/keyBindings/definition.ts:291
+msgid "Move: swap window right"
+msgstr "移动: 向右交换窗口"
+
+#: src/lib/keyBindings/definition.ts:296
+msgid "Move: swap window left, keep the focus in place"
+msgstr "移动: 向左交换窗口, 焦点保持不动"
+
+#: src/lib/keyBindings/definition.ts:301
+msgid "Move: swap window right, keep the focus in place"
+msgstr "移动: 向右交换窗口, 焦点保持不动"
+
+#: src/lib/keyBindings/definition.ts:306
+msgid "Window: move to floating layer"
+msgstr "窗口: 移至浮动层"
+
+#: src/lib/keyBindings/definition.ts:311
+msgid "Window: move to tiled layer"
+msgstr "窗口: 移至平铺层"
+
+#: src/lib/keyBindings/definition.ts:316
+msgid "Column: display normal"
+msgstr "列: 普通显示"
+
+#: src/lib/keyBindings/definition.ts:321
+msgid "Column: display tabbed"
+msgstr "列: 标签页显示"
+
+#: src/lib/keyBindings/definition.ts:326
+msgid "Scroll: center visible columns"
+msgstr "滚动: 居中可见列"
+
+#: src/lib/keyBindings/definition.ts:332
+msgid "Height: increase"
+msgstr "高度: 增加"
+
+#: src/lib/keyBindings/definition.ts:338
+msgid "Height: decrease"
+msgstr "高度: 减小"
+
+#: src/lib/keyBindings/definition.ts:344
+msgid "Desktop: go to last used"
+msgstr "桌面: 前往上次使用的桌面"
+
+#: src/lib/keyBindings/definition.ts:349
+msgid "Move: window to next position"
+msgstr "移动: 窗口至下一位置"
+
+#: src/lib/keyBindings/definition.ts:354
+msgid "Move: window to previous position"
+msgstr "移动: 窗口至上一位置"
+
+#: src/lib/keyBindings/definition.ts:359
+msgid "Move: window to start"
+msgstr "移动: 窗口至开头"
+
+#: src/lib/keyBindings/definition.ts:364
+msgid "Move: window to end"
+msgstr "移动: 窗口至末尾"
+
+#: src/lib/keyBindings/definition.ts:369
+msgid "Height: increase upwards"
+msgstr "高度: 向上增加"
+
+#: src/lib/keyBindings/definition.ts:374
+msgid "Height: increase downwards"
+msgstr "高度: 向下增加"
+
+#: src/lib/keyBindings/definition.ts:379
+msgid "Column: toggle tabbed"
+msgstr "列: 切换标签页"
+
+#: src/lib/keyBindings/definition.ts:385
+msgid "Column: pin to the left edge"
+msgstr "列: 固定到左边缘"
+
+#: src/lib/keyBindings/definition.ts:390
+msgid "Column: pin to the right edge"
+msgstr "列: 固定到右边缘"
+
+#: src/lib/keyBindings/definition.ts:395
+msgid "Move: column left"
+msgstr "移动: 列左移"
+
+#: src/lib/keyBindings/definition.ts:401
+msgid "Move: column right"
+msgstr "移动: 列右移"
+
+#: src/lib/keyBindings/definition.ts:407
+msgid "Move: column to start"
+msgstr "移动: 列至开头"
+
+#: src/lib/keyBindings/definition.ts:413
+msgid "Move: column to end"
+msgstr "移动: 列至末尾"
+
+#: src/lib/keyBindings/definition.ts:419
+msgid "Move: column left, keep the focus in place"
+msgstr "移动: 列左移, 焦点保持不动"
+
+#: src/lib/keyBindings/definition.ts:424
+msgid "Move: column right, keep the focus in place"
+msgstr "移动: 列右移, 焦点保持不动"
+
+#: src/lib/keyBindings/definition.ts:429
+msgid "Move: column to start, keep the focus in place"
+msgstr "移动: 列至开头, 焦点保持不动"
+
+#: src/lib/keyBindings/definition.ts:434
+msgid "Move: column to end, keep the focus in place"
+msgstr "移动: 列至末尾, 焦点保持不动"
+
+#: src/lib/keyBindings/definition.ts:439
+msgid "Desktop: move column to next"
+msgstr "桌面: 将列移至下一个"
+
+#: src/lib/keyBindings/definition.ts:445
+msgid "Desktop: move column to previous"
+msgstr "桌面: 将列移至上一个"
+
+#: src/lib/keyBindings/definition.ts:451
+msgid "Desktop: move column to next, stay on this one"
+msgstr "桌面: 将列移至下一个, 停留在当前桌面"
+
+#: src/lib/keyBindings/definition.ts:456
+msgid "Desktop: move column to previous, stay on this one"
+msgstr "桌面: 将列移至上一个, 停留在当前桌面"
+
+#: src/lib/keyBindings/definition.ts:461
+msgid "Desktop: move window to next"
+msgstr "桌面: 将窗口移至下一个"
+
+#: src/lib/keyBindings/definition.ts:467
+msgid "Desktop: move window to previous"
+msgstr "桌面: 将窗口移至上一个"
+
+#: src/lib/keyBindings/definition.ts:473
+msgid "Desktop: move window to next, stay on this one"
+msgstr "桌面: 将窗口移至下一个, 停留在当前桌面"
+
+#: src/lib/keyBindings/definition.ts:478
+msgid "Desktop: move window to previous, stay on this one"
+msgstr "桌面: 将窗口移至上一个, 停留在当前桌面"
+
+#: src/lib/keyBindings/definition.ts:483
+msgid "Width: increase"
+msgstr "宽度: 增加"
+
+#: src/lib/keyBindings/definition.ts:489
+msgid "Width: decrease"
+msgstr "宽度: 减小"
+
+#: src/lib/keyBindings/definition.ts:495
+msgid "Width: increase to fit visible columns"
+msgstr "宽度: 增大以适配可见列"
+
+#: src/lib/keyBindings/definition.ts:500
+msgid "Width: decrease to fit visible columns"
+msgstr "宽度: 减小以适配可见列"
+
+#: src/lib/keyBindings/definition.ts:505
+msgid "Width: toggle maximized"
+msgstr "宽度: 切换最大化"
+
+#: src/lib/keyBindings/definition.ts:511
+msgid "Window: tile to the left half"
+msgstr "窗口: 平铺至左半部分"
+
+#: src/lib/keyBindings/definition.ts:516
+msgid "Window: tile to the right half"
+msgstr "窗口: 平铺至右半部分"
+
+#: src/lib/keyBindings/definition.ts:521
+msgid "Window: tile to the full width"
+msgstr "窗口: 平铺至全宽"
+
+#: src/lib/keyBindings/definition.ts:526
+msgid "Window: untile"
+msgstr "窗口: 取消平铺"
+
+#: src/lib/keyBindings/definition.ts:531
+msgid "Window: toggle maximized to edges"
+msgstr "窗口: 切换贴边最大化"
+
+#: src/lib/keyBindings/definition.ts:537
+msgid "Width: minimize"
+msgstr "宽度: 最小化"
+
+#: src/lib/keyBindings/definition.ts:542
+msgid "Width: next preset"
+msgstr "宽度: 下一个预设"
+
+#: src/lib/keyBindings/definition.ts:548
+msgid "Width: previous preset"
+msgstr "宽度: 上一个预设"
+
+#: src/lib/keyBindings/definition.ts:554
+msgid "Width: expand to available space"
+msgstr "宽度: 扩展至可用空间"
+
+#: src/lib/keyBindings/definition.ts:560
+msgid "Height: next preset"
+msgstr "高度: 下一个预设"
+
+#: src/lib/keyBindings/definition.ts:566
+msgid "Height: previous preset"
+msgstr "高度: 上一个预设"
+
+#: src/lib/keyBindings/definition.ts:571
+msgid "Height: reset"
+msgstr "高度: 重置"
+
+#: src/lib/keyBindings/definition.ts:577
+msgid "Width: equalize visible columns"
+msgstr "宽度: 均衡可见列"
+
+#: src/lib/keyBindings/definition.ts:582
+msgid "Width: fit visible columns, keep proportions"
+msgstr "宽度: 让可见列适应屏幕并保持比例"
+
+#: src/lib/keyBindings/definition.ts:587
+msgid "Scroll: squeeze left column onto screen"
+msgstr "滚动: 将左列挤入屏幕"
+
+#: src/lib/keyBindings/definition.ts:592
+msgid "Scroll: squeeze right column onto screen"
+msgstr "滚动: 将右列挤入屏幕"
+
+#: src/lib/keyBindings/definition.ts:597
+msgid "Scroll: center focused window"
+msgstr "滚动: 居中聚焦的窗口"
+
+#: src/lib/keyBindings/definition.ts:603
+msgid "Scroll: one column left"
+msgstr "滚动: 向左一列"
+
+#: src/lib/keyBindings/definition.ts:608
+msgid "Scroll: one column right"
+msgstr "滚动: 向右一列"
+
+#: src/lib/keyBindings/definition.ts:613
+msgid "Scroll: left"
+msgstr "滚动: 向左"
+
+#: src/lib/keyBindings/definition.ts:618
+msgid "Scroll: right"
+msgstr "滚动: 向右"
+
+#: src/lib/keyBindings/definition.ts:623
+msgid "Scroll: to start"
+msgstr "滚动: 至开头"
+
+#: src/lib/keyBindings/definition.ts:628
+msgid "Scroll: to end"
+msgstr "滚动: 至末尾"
+
+#: src/lib/keyBindings/definition.ts:633
+msgid "Screen: gather all columns on this screen"
+msgstr "屏幕: 汇集此屏幕上的所有列"
+
+#: src/lib/keyBindings/definition.ts:638
+msgid "Screen: focus left"
+msgstr "屏幕: 聚焦左侧"
+
+#: src/lib/keyBindings/definition.ts:644
+msgid "Screen: move column left"
+msgstr "屏幕: 列左移"
+
+#: src/lib/keyBindings/definition.ts:650
+msgid "Screen: move window left"
+msgstr "屏幕: 窗口左移"
+
+#: src/lib/keyBindings/definition.ts:658
+msgid "Screen: focus right"
+msgstr "屏幕: 聚焦右侧"
+
+#: src/lib/keyBindings/definition.ts:664
+msgid "Screen: move column right"
+msgstr "屏幕: 列右移"
+
+#: src/lib/keyBindings/definition.ts:670
+msgid "Screen: move window right"
+msgstr "屏幕: 窗口右移"
+
+#: src/lib/keyBindings/definition.ts:678
+msgid "Screen: focus up"
+msgstr "屏幕: 聚焦上方"
+
+#: src/lib/keyBindings/definition.ts:684
+msgid "Screen: move column up"
+msgstr "屏幕: 列上移"
+
+#: src/lib/keyBindings/definition.ts:690
+msgid "Screen: move window up"
+msgstr "屏幕: 窗口上移"
+
+#: src/lib/keyBindings/definition.ts:698
+msgid "Screen: focus down"
+msgstr "屏幕: 聚焦下方"
+
+#: src/lib/keyBindings/definition.ts:704
+msgid "Screen: move column down"
+msgstr "屏幕: 列下移"
+
+#: src/lib/keyBindings/definition.ts:710
+msgid "Screen: move window down"
+msgstr "屏幕: 窗口下移"
+
+#: src/lib/keyBindings/definition.ts:718
+msgid "Screen: focus next"
+msgstr "屏幕: 聚焦下一个"
+
+#: src/lib/keyBindings/definition.ts:723
+msgid "Screen: move column next"
+msgstr "屏幕: 列移至下一个"
+
+#: src/lib/keyBindings/definition.ts:728
+msgid "Screen: move window next"
+msgstr "屏幕: 窗口移至下一个"
+
+#: src/lib/keyBindings/definition.ts:736
+msgid "Screen: focus previous"
+msgstr "屏幕: 聚焦上一个"
+
+#: src/lib/keyBindings/definition.ts:741
+msgid "Screen: move column previous"
+msgstr "屏幕: 列移至上一个"
+
+#: src/lib/keyBindings/definition.ts:746
+msgid "Screen: move window previous"
+msgstr "屏幕: 窗口移至上一个"
+
+#: src/lib/keyBindings/definition.ts:754
+msgid "Desktop: move this and later columns to next"
+msgstr "桌面: 将此列及后续列移至下一个"
+
+#: src/lib/keyBindings/definition.ts:759
+msgid "Desktop: move this and later columns to previous"
+msgstr "桌面: 将此列及后续列移至上一个"
+
+#: src/lib/keyBindings/definition.ts:764
+msgid "Desktop: go to next"
+msgstr "桌面: 前往下一个"
+
+#: src/lib/keyBindings/definition.ts:770
+msgid "Desktop: go to previous"
+msgstr "桌面: 前往上一个"
+
+#: src/lib/keyBindings/definition.ts:776
+msgid "Desktop: move down"
+msgstr "桌面: 下移"
+
+#: src/lib/keyBindings/definition.ts:782
+msgid "Desktop: move up"
+msgstr "桌面: 上移"
+
+#: src/lib/keyBindings/definition.ts:788
+msgid "Move column to a new desktop below this one"
+msgstr "将列移至下方的新桌面"
+
+#: src/lib/keyBindings/definition.ts:794
+msgid "Move column to a new desktop above this one"
+msgstr "将列移动到上方的新桌面"
+
+#: src/lib/keyBindings/definition.ts:800
+msgid "Move window to a new desktop below this one"
+msgstr "将窗口移动到下方的新桌面"
+
+#: src/lib/keyBindings/definition.ts:805
+msgid "Move window to a new desktop above this one"
+msgstr "将窗口移动到上方的新桌面"
+
+#: src/lib/keyBindings/definition.ts:810
+msgid "Desktop: move column to new below, stay on this one"
+msgstr "桌面: 将列移动到下方的新桌面，停留在当前桌面"
+
+#: src/lib/keyBindings/definition.ts:815
+msgid "Desktop: move column to new above, stay on this one"
+msgstr "桌面: 将列移动到上方的新桌面，停留在当前桌面"
+
+#: src/lib/keyBindings/definition.ts:820
+msgid "Desktop: move window to new below, stay on this one"
+msgstr "桌面: 将窗口移动到下方的新桌面，停留在当前桌面"
+
+#: src/lib/keyBindings/definition.ts:825
+msgid "Desktop: move window to new above, stay on this one"
+msgstr "桌面: 将窗口移动到上方的新桌面，停留在当前桌面"
+
+#: src/lib/keyBindings/definition.ts:830
+msgid "Remove the name of the current desktop (niri's unset-workspace-name)"
+msgstr "移除当前桌面的名称 (niri 的 unset-workspace-name)"
+
+#: src/lib/keyBindings/definition.ts:835
+msgid "Window: close"
+msgstr "窗口: 关闭"
+
+#: src/lib/keyBindings/definition.ts:841
+msgid "Window: toggle rule opacity"
+msgstr "窗口: 切换规则不透明度"
+
+#: src/lib/keyBindings/definition.ts:850
+msgid "Window: toggle full-screen"
+msgstr "窗口: 切换全屏"
+
+#: src/lib/keyBindings/definition.ts:870
+msgid "Window: toggle windowed full-screen"
+msgstr "窗口: 切换窗口化全屏"
+
+#: src/lib/keyBindings/definition.ts:876
+msgid "Window: set full-screen"
+msgstr "窗口: 设置为全屏"
+
+#: src/lib/keyBindings/definition.ts:881
+msgid "Window: unset full-screen (also windowed full-screen)"
+msgstr "窗口: 取消全屏 (也包括窗口化全屏)"
+
+#: src/lib/keyBindings/definition.ts:886
+msgid "Window: set windowed full-screen"
+msgstr "窗口: 设置为窗口化全屏"
+
+#: src/lib/keyBindings/definition.ts:891
+msgid "Window: unset windowed full-screen"
+msgstr "窗口: 取消窗口化全屏"
+
+#: src/lib/keyBindings/definition.ts:896
+msgid "Window: set maximized to edges"
+msgstr "窗口: 设置为贴边最大化"
+
+#: src/lib/keyBindings/definition.ts:901
+msgid "Window: unset maximized to edges"
+msgstr "窗口: 取消贴边最大化"
+
+#: src/lib/keyBindings/definition.ts:906
+msgid "Overview: toggle"
+msgstr "概览: 切换"
+
+#: src/lib/keyBindings/definition.ts:912
+msgid "Kiri: Toggle settings"
+msgstr "Kiri: 切换设置"
+
+#: src/lib/keyBindings/definition.ts:918
+msgid "Kiri: Show hotkey overlay"
+msgstr "Kiri: 显示快捷键浮层"
+
+#: src/lib/keyBindings/definition.ts:924
+msgid "Overview: open"
+msgstr "概览: 打开"
+
+#: src/lib/keyBindings/definition.ts:929
+msgid "Overview: close"
+msgstr "概览: 关闭"
+
+#: src/lib/keyBindings/definition.ts:1006
+msgid "Desktop: go to {}"
+msgstr "桌面: 前往 {}"
+
+#: src/lib/keyBindings/definition.ts:1012
+msgid "Focus: column {}"
+msgstr "聚焦: 列 {}"
+
+#: src/lib/keyBindings/definition.ts:1017
+msgid "Focus: window {} in column"
+msgstr "聚焦: 列中的窗口 {}"
+
+#: src/lib/keyBindings/definition.ts:1022
+msgid "Move: window to column {}"
+msgstr "移动: 将窗口移动到列 {}"
+
+#: src/lib/keyBindings/definition.ts:1027
+msgid "Move: column to position {}"
+msgstr "移动: 将列移动到位置 {}"
+
+#: src/lib/keyBindings/definition.ts:1033
+msgid "Desktop: move column to {}"
+msgstr "桌面: 将列移动到 {}"
+
+#: src/lib/keyBindings/definition.ts:1038
+msgid "Desktop: move window to {}"
+msgstr "桌面: 将窗口移动到 {}"
+
+#: src/lib/keyBindings/definition.ts:1043
+msgid "Width: preset {} (the \"Widths to set\" list in Kiri's Layout settings)"
+msgstr "宽度: 预设 {} (Kiri 布局设置中的 \"Widths to set\" 列表)"
+
+#: src/lib/keyBindings/definition.ts:1053
+msgid "Height: preset {} (the \"Heights to set\" list in Kiri's Layout settings)"
+msgstr "高度: 预设 {} (Kiri 布局设置中的 \"Heights to set\" 列表)"
+
+#: src/lib/keyBindings/definition.ts:1063
+msgid "Move: column to position {}, keep the focus in place"
+msgstr "移动: 将列移动到位置 {}，保持焦点位置不变"
+
+#: src/lib/keyBindings/definition.ts:1068
+msgid "Desktop: move column to {}, stay on this one"
+msgstr "桌面: 将列移动到 {}，停留在当前桌面"
+
+#: src/lib/keyBindings/definition.ts:1073
+msgid "Desktop: move window to {}, stay on this one"
+msgstr "桌面: 将窗口移动到 {}，停留在当前桌面"
+
+#: src/lib/keyBindings/definition.ts:1078
+msgid "Desktop: move this and later columns to {}"
+msgstr "桌面: 将此列及后续列移动到 {}"
+
+#: src/lib/keyBindings/definition.ts:1083
+msgid "Move the current desktop to position {} (niri's move-workspace-to-index)"
+msgstr "将当前桌面移动到位置 {} (niri 的 move-workspace-to-index)"
+
+#: src/lib/keyBindings/definition.ts:1088
+msgid "Go to named desktop {} (niri's focus-workspace \"name\")"
+msgstr "前往命名桌面 {} (niri 的 focus-workspace \"name\")"
+
+#: src/lib/keyBindings/definition.ts:1098
+msgid "Move column to named desktop {} (niri's move-column-to-workspace \"name\")"
+msgstr "将列移动到命名桌面 {} (niri 的 move-column-to-workspace \"name\")"
+
+#: src/lib/keyBindings/definition.ts:1108
+msgid "Move window to named desktop {} (niri's move-window-to-workspace \"name\")"
+msgstr "将窗口移动到命名桌面 {} (niri 的 move-window-to-workspace \"name\")"
+
+#: src/lib/keyBindings/definition.ts:1118
+msgid "Name this desktop with name {} (niri's set-workspace-name)"
+msgstr "将此桌面命名为 {} (niri 的 set-workspace-name)"
+
+#: src/lib/utils/i18n.ts:42
+msgctxt "The ISO code of the language of this translation, two letters, keep it as it is in English only"
+msgid "en"
+msgstr "en"
+
+#: tools/kiri-mode:1096
+msgid "Kiri mode"
+msgstr "Kiri 模式"
+
+#: tools/kiri-mode:1132
+msgid "Plasma mode"
+msgstr "Plasma 模式"
+
+#: tools/kiri-update:524
+msgid "Support"
+msgstr "支持"
+
+#: tools/kiri-update:526
+msgid "Later"
+msgstr "稍后"
+
+#: tools/kiri-update:526
+msgid "Update"
+msgstr "更新"
+
+#: tools/kiri-update:532
+msgid "Run: kiri-update install"
+msgstr "运行: kiri-update install"
+
+#: tools/kiri-update:593
+msgid "%1. Log: %2"
+msgstr "%1. 日志: %2"
+
+#: tools/kiri-update:593
+msgid "Kiri update failed"
+msgstr "Kiri 更新失败"
+
+#: tools/kiri-update:617
+msgid "Kiri %1 needs install.sh"
+msgstr "Kiri %1 需要 install.sh"
+
+#: tools/kiri-update:617
+msgid "Kiri %1 needs packages or a one-time cleanup that takes sudo. Run: cd %2 && ./install.sh"
+msgstr "Kiri %1 需要软件包或需要 sudo 的一次性清理。运行: cd %2 && ./install.sh"
+
+#: tools/kiri-update:624
+msgid "Kiri %1 is installed. Log out and in so KWin loads the new effects."
+msgstr "Kiri %1 已安装。请注销并重新登录，以便 KWin 加载新的特效。"
+
+#: tools/kiri-update:624
+msgid "Kiri updated"
+msgstr "Kiri 已更新"
+
+#: tools/kiri-update:643
+msgid "KWin %1 needs packages that take sudo. Run: %2"
+msgstr "KWin %1 需要安装需要 sudo 的软件包。运行: %2"
+
+#: tools/kiri-update:643
+msgid "Kiri's effects need a rebuild"
+msgstr "Kiri 的特效需要重新构建"
+
+#: tools/kiri-update:648
+msgid "Kiri's effects were not rebuilt"
+msgstr "Kiri 的特效未重新构建"
+
+#: tools/kiri-update:648
+msgid "Rebuilding for KWin %1 failed. Log: %2"
+msgstr "为 KWin %1 重新构建失败。日志: %2"
+
+#: tools/kiri-update:657
+msgid "Kiri's effects were rebuilt"
+msgstr "Kiri 的特效已重新构建"
+
+#: tools/kiri-update:657
+msgid "Kiri's effects were rebuilt for KWin %1, log out and in"
+msgstr "Kiri 的特效已为 KWin %1 重新构建，请注销并重新登录"
+
+#: tools/kiri-update:672
+msgid "Its script is gone, so Kiri's effects, commands and updater are being removed too."
+msgstr "其脚本已不存在，因此 Kiri 的特效、命令和更新器也将一并移除。"
+
+#: tools/kiri-update:672
+msgid "Kiri was removed"
+msgstr "Kiri 已被移除"
+
+#: tools/kiri-update:679
+msgid "Kiri could not be removed completely"
+msgstr "Kiri 未能完全移除"
+
+#: tools/kiri-update:679
+msgid "Run the uninstaller yourself. Log: %1"
+msgstr "请自行运行卸载程序。日志: %1"
+
+#: tools/kiri-update:683
+msgid "Kiri was removed completely"
+msgstr "Kiri 已完全移除"
+
+#: tools/kiri-update:683
+msgid "Log out and in so KWin lets go of Kiri's effects."
+msgstr "请注销并重新登录，以便 KWin 释放 Kiri 的特效。"
+
+#: tools/kiri-update:704
+msgid "If you enjoyed using Kiri, consider supporting us! <3"
+msgstr "如果你喜欢使用 Kiri，欢迎支持我们！<3"
+
+#: tools/kiri-update:733
+msgid "Kiri %1 is out"
+msgstr "Kiri %1 已发布"
+
+#: tools/kiri-update:733
+msgid "You have Kiri %1. Update now?"
+msgstr "你当前使用 Kiri %1。要立即更新吗？"
+
+#: tools/niri2kiri.py:231
+msgid "starts a program: a Plasma command shortcut (tools/niri2kiri.py --apply makes them)"
+msgstr "启动程序: Plasma 命令快捷键 (由 tools/niri2kiri.py --apply 生成)"
+
+#: tools/niri2kiri.py:232 tools/niri2kiri.py:1148
+msgid "screenshots are Spectacle's"
+msgstr "截图为 Spectacle 的"
+
+#: tools/niri2kiri.py:233
+msgid "session and hardware actions are Plasma's"
+msgstr "会话和硬件操作属于 Plasma"
+
+#: tools/niri2kiri.py:234
+msgid "keyboard layouts are Plasma's"
+msgstr "键盘布局属于 Plasma"
+
+#: tools/niri2kiri.py:235
+msgid "KWin has its own shortcut inhibit key"
+msgstr "KWin 有自己的快捷键抑制键"
+
+#: tools/niri2kiri.py:236
+msgid "screencast targets are Plasma's"
+msgstr "投屏目标属于 Plasma"
+
+#: tools/niri2kiri.py:237
+msgid "niri renderer debugging"
+msgstr "niri 渲染器调试"
+
+#: tools/niri2kiri.py:238
+msgid "monitors are numbered by position, not named, and workspaces are not tied to a monitor (the nearest are focus-monitor-*, move-*-to-monitor-* and screen-switch)"
+msgstr "显示器按位置编号而非命名，工作区也不绑定到某个显示器 (最接近的是 focus-monitor-*、move-*-to-monitor-* 和 screen-switch)"
+
+#: tools/niri2kiri.py:239
+msgid "this workspace reference is not mapped (a name with focus=false, or more than 12 names)"
+msgstr "此工作区引用未映射 (带有 focus=false 的名称，或超过 12 个名称)"
+
+#: tools/niri2kiri.py:240
+msgid "IPC and window switcher actions cannot be bound"
+msgstr "IPC 和窗口切换器操作无法绑定"
+
+#: tools/niri2kiri.py:245
+msgid "Kiri has no such action"
+msgstr "Kiri 没有此操作"
+
+#: tools/niri2kiri.py:251
+msgid "touchpad scrolling gives KWin no ticks to bind"
+msgstr "触控板滚动不会给 KWin 提供可绑定的刻度"
+
+#: tools/niri2kiri.py:253
+msgid "stylus buttons have no KWin hook"
+msgstr "触控笔按键没有 KWin 钩子"
+
+#: tools/niri2kiri.py:255
+msgid "a modifier on its own cannot be bound"
+msgstr "单独的修饰键无法绑定"
+
+#: tools/niri2kiri.py:257
+msgid "media and hardware keys are Plasma's (tools/niri2kiri.py --apply makes command shortcuts of the spawn ones)"
+msgstr "媒体和硬件按键属于 Plasma (tools/niri2kiri.py --apply 会为 spawn 类的按键创建命令快捷键)"
+
+#: tools/niri2kiri.py:258
+msgid "key or modifier Kiri does not know"
+msgstr "Kiri 不认识的按键或修饰键"
+
+#: tools/niri2kiri.py:501
+msgid "release actions cannot be bound (kglobalaccel gets no key release)"
+msgstr "释放操作无法绑定 (kglobalaccel 收不到按键释放事件)"
+
+#: tools/niri2kiri.py:1144
+msgid "KWin scripts cannot read files (tools/niri2kiri.py follows includes)"
+msgstr "KWin 脚本无法读取文件 (tools/niri2kiri.py 会跟随 include)"
+
+#: tools/niri2kiri.py:1145
+msgid "only its layout, background-color, backdrop-color and hot-corners are mapped; the display setup is Plasma's (Display settings)"
+msgstr "仅映射其 layout、background-color、backdrop-color 和 hot-corners；显示设置属于 Plasma (显示设置)"
+
+#: tools/niri2kiri.py:1146 tools/niri2kiri.py:1147
+msgid "programs start with Plasma's autostart"
+msgstr "程序通过 Plasma 的自启动启动"
+
+#: tools/niri2kiri.py:1149
+msgid "layer-shell surfaces (panels, wallpapers) are Plasma's"
+msgstr "layer-shell 表面 (面板、壁纸) 属于 Plasma"
+
+#: tools/niri2kiri.py:1150
+msgid "niri debug options"
+msgstr "niri 调试选项"
+
+#: tools/niri2kiri.py:1151
+msgid "environment variables belong to Plasma (~/.config/plasma-workspace/env)"
+msgstr "环境变量属于 Plasma (~/.config/plasma-workspace/env)"
+
+#: tools/niri2kiri.py:1152
+msgid "the cursor theme is Plasma's"
+msgstr "光标主题属于 Plasma"
+
+#: tools/niri2kiri.py:1153
+msgid "the clipboard is Klipper's"
+msgstr "剪贴板属于 Klipper"
+
+#: tools/niri2kiri.py:1154
+msgid "KWin runs XWayland itself"
+msgstr "KWin 自行运行 XWayland"
+
+#: tools/niri2kiri.py:1155
+msgid "KWin scripts get no switch events"
+msgstr "KWin 脚本收不到切换事件"
+
+#: tools/niri2kiri.py:1156 tools/niri2kiri.py:1172
+msgid "Alt+Tab is KWin's Task Switcher"
+msgstr "Alt+Tab 是 KWin 的任务切换器"
+
+#: tools/niri2kiri.py:1157
+msgid "KWin scripts have no config reload notice"
+msgstr "KWin 脚本没有配置重载通知"
+
+#: tools/niri2kiri.py:1158
+msgid "Plasma's Keyboard settings (tools/niri2kiri.py --input writes them)"
+msgstr "Plasma 的键盘设置 (由 tools/niri2kiri.py --input 写入)"
+
+#: tools/niri2kiri.py:1159
+msgid "Plasma's Touchpad settings (tools/niri2kiri.py --input writes them)"
+msgstr "Plasma 的触控板设置 (由 tools/niri2kiri.py --input 写入)"
+
+#: tools/niri2kiri.py:1160 tools/niri2kiri.py:1161 tools/niri2kiri.py:1162
+msgid "Plasma's Mouse settings"
+msgstr "Plasma 的鼠标设置"
+
+#: tools/niri2kiri.py:1163
+msgid "Plasma's Touchscreen settings"
+msgstr "Plasma 的触摸屏设置"
+
+#: tools/niri2kiri.py:1164
+msgid "Plasma's Drawing Tablet settings"
+msgstr "Plasma 的数位板设置"
+
+#: tools/niri2kiri.py:1165
+msgid "only used when niri runs inside another window"
+msgstr "仅在 niri 运行于另一个窗口内时使用"
+
+#: tools/niri2kiri.py:1166 tools/niri2kiri.py:1167 tools/niri2kiri.py:1168
+msgid "not configurable yet"
+msgstr "尚不可配置"
+
+#: tools/niri2kiri.py:1169
+msgid "KWin scripts have no config reload notice to animate"
+msgstr "KWin 脚本没有可执行动画的配置重载通知"
+
+#: tools/niri2kiri.py:1170
+msgid "Kiri has no exit confirmation dialog"
+msgstr "Kiri 没有退出确认对话框"
+
+#: tools/niri2kiri.py:1171
+msgid "the screenshot UI is Spectacle's"
+msgstr "截图界面属于 Spectacle"
+
+#: tools/niri2kiri.py:1173
+msgid "Kiri has one layout for all screens"
+msgstr "Kiri 对所有屏幕使用同一个布局"
+
+#: tools/niri2kiri.py:1174
+msgid "KWin's focus stealing prevention decides"
+msgstr "由 KWin 的焦点防抢占机制决定"
+
+#: tools/niri2kiri.py:1175
+msgid "KWin cannot hide a window from screen casts"
+msgstr "KWin 无法在投屏中隐藏窗口"
+
+#: tools/niri2kiri.py:1176
+msgid "adaptive sync is set per output in Plasma's Display settings"
+msgstr "自适应同步在 Plasma 的显示设置中按输出单独设置"
+
+#: tools/niri2kiri.py:1177
+msgid "Plasma's input settings; KWin has no per-window scroll scaling"
+msgstr "Plasma 的输入设置；KWin 没有按窗口的滚动缩放"
+
+#: tools/niri2kiri.py:1178
+msgid "Plasma's input settings"
+msgstr "Plasma 的输入设置"
+
+#: tools/niri2kiri.py:1179
+msgid "KWin gives scripts no xdg tiled state"
+msgstr "KWin 不会向脚本提供 xdg 平铺状态"
+
+#: tools/niri2kiri.py:1180
+msgid "the blur effect has no per-window script setting"
+msgstr "模糊特效没有按窗口的脚本设置"
+
+#: tools/niri2kiri.py:1181
+msgid "KWin draws popups itself"
+msgstr "KWin 自行绘制弹出窗口"
+
+#: tools/niri2kiri.py:1191
+msgid "not supported by Kiri"
+msgstr "Kiri 不支持"
+
+#: tools/niri2kiri.py:1298
+msgid "layout/struts: ignored without gaps (Kiri's gaps default is 16, niri's too, so add 'gaps 16' to use them)"
+msgstr "layout/struts: 在没有间隙时忽略 (Kiri 的 gaps 默认值为 16，niri 也是如此，因此添加 'gaps 16' 以使用它们)"
+
+#: tools/niri2kiri.py:1378
+msgid "workspace blocks: open-on-output is not mapped (the names are)"
+msgstr "工作区块: open-on-output 未映射 (名称已映射)"
+
+#: tools/niri2kiri.py:1500
+msgid "could not read Kiri's default windowRules, yours replace them"
+msgstr "无法读取 Kiri 的默认 windowRules，你的配置将替换它们"
