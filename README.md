@@ -1,6 +1,9 @@
 # Kiri
 
+**He is back on [GITLAB](https://gitlab.com/SeniorMatthew/kiri)**
+
 This is an incomplete fork based on my own COPR from when the creator SeniorMatt was suspended from github for spam, he is back soon (probably) https://www.reddit.com/r/kde/s/SPfd3E8QvL, no need to use it. 
+
 
 [niri](https://github.com/YaLTeR/niri)'s scrolling tiling for KDE Plasma 6. Use with [this](https://github.com/xarblu/kwin-effects-better-blur-dx) for blur.
 
